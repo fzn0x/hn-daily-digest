@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T07:27:55+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-11-29T17:56:57+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50676723,
@@ -28,20 +28,44 @@
       "by": "tosh"
     },
     {
-      "id": 50681616,
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "points": 436,
-      "comments": 126,
-      "by": "eiiot"
-    },
-    {
       "id": 50681509,
       "title": "Gmail \"Send as\" ends January 2027",
       "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "points": 383,
-      "comments": 216,
+      "points": 548,
+      "comments": 292,
       "by": "tombakerbuilds"
+    },
+    {
+      "id": 50681616,
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "points": 540,
+      "comments": 163,
+      "by": "eiiot"
+    },
+    {
+      "id": 50686688,
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "points": 466,
+      "comments": 226,
+      "by": "bloopernova"
+    },
+    {
+      "id": 50684400,
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "points": 435,
+      "comments": 128,
+      "by": "ChrisArchitect"
+    },
+    {
+      "id": 50682659,
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "points": 382,
+      "comments": 208,
+      "by": "p2detar"
     },
     {
       "id": 50682381,
@@ -52,14 +76,6 @@
       "by": "notfried"
     },
     {
-      "id": 50682659,
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "points": 289,
-      "comments": 121,
-      "by": "p2detar"
-    },
-    {
       "id": 50679708,
       "title": "Computer Disease (2020)",
       "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
@@ -68,12 +84,20 @@
       "by": "jvanderbot"
     },
     {
-      "id": 50684400,
-      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "points": 213,
-      "comments": 59,
-      "by": "ChrisArchitect"
+      "id": 50683972,
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "points": 221,
+      "comments": 104,
+      "by": "xadz"
+    },
+    {
+      "id": 50641990,
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "points": 194,
+      "comments": 29,
+      "by": "g0xA52A2A"
     },
     {
       "id": 50680175,
@@ -82,6 +106,62 @@
       "points": 188,
       "comments": 119,
       "by": "dboreham"
+    },
+    {
+      "id": 50685643,
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "points": 183,
+      "comments": 55,
+      "by": "peter_d_sherman"
+    },
+    {
+      "id": 50687538,
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "points": 180,
+      "comments": 64,
+      "by": "robin_reala"
+    },
+    {
+      "id": 50629853,
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "points": 138,
+      "comments": 88,
+      "by": "speckx"
+    },
+    {
+      "id": 50686078,
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "points": 137,
+      "comments": 70,
+      "by": "romania1"
+    },
+    {
+      "id": 50687448,
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "points": 124,
+      "comments": 40,
+      "by": "frostbyte7"
+    },
+    {
+      "id": 50678153,
+      "title": "Disk Utility needs loving care and attention",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "points": 121,
+      "comments": 76,
+      "by": "zdw"
+    },
+    {
+      "id": 50665337,
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "points": 114,
+      "comments": 19,
+      "by": "v3gas"
     },
     {
       "id": 50637487,
@@ -100,6 +180,14 @@
       "by": "WumboSpasm"
     },
     {
+      "id": 50652028,
+      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "url": "https://akkartik.name/post/straumli",
+      "points": 96,
+      "comments": 50,
+      "by": "akkartik"
+    },
+    {
       "id": 50658063,
       "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
       "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
@@ -108,12 +196,12 @@
       "by": "rgoomar"
     },
     {
-      "id": 50641990,
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "points": 89,
-      "comments": 6,
-      "by": "g0xA52A2A"
+      "id": 50678242,
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "points": 87,
+      "comments": 11,
+      "by": "bpierre"
     },
     {
       "id": 50681878,
@@ -124,12 +212,28 @@
       "by": "simonebrunozzi"
     },
     {
+      "id": 50685334,
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "points": 82,
+      "comments": 28,
+      "by": "xenophonf"
+    },
+    {
       "id": 50642567,
       "title": "Tilapia are multi-jawed monsters",
       "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
       "points": 77,
       "comments": 22,
       "by": "surprisetalk"
+    },
+    {
+      "id": 50688934,
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "points": 71,
+      "comments": 46,
+      "by": "mishana4life"
     },
     {
       "id": 50682897,
@@ -140,12 +244,12 @@
       "by": "uptownhr"
     },
     {
-      "id": 50683972,
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "id": 50689903,
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
       "points": 64,
-      "comments": 24,
-      "by": "xadz"
+      "comments": 11,
+      "by": "hvp1621"
     },
     {
       "id": 50683565,
@@ -164,12 +268,44 @@
       "by": "heavensteeth"
     },
     {
+      "id": 50687017,
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "points": 55,
+      "comments": 22,
+      "by": "mpweiher"
+    },
+    {
+      "id": 50689389,
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "points": 55,
+      "comments": 9,
+      "by": "DeepLogin"
+    },
+    {
       "id": 50659844,
       "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
       "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
       "points": 46,
       "comments": 7,
       "by": "dverlaeckt80"
+    },
+    {
+      "id": 50686603,
+      "title": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "points": 36,
+      "comments": 11,
+      "by": "tosh"
+    },
+    {
+      "id": 50667154,
+      "title": "Torqwave \u2013 Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "url": "https://github.com/BobClawblaw/torqwave",
+      "points": 30,
+      "comments": 11,
+      "by": "hjm"
     },
     {
       "id": 50651289,
@@ -188,12 +324,12 @@
       "by": "m-hodges"
     },
     {
-      "id": 50685334,
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "id": 50689816,
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "points": 25,
-      "comments": 5,
-      "by": "xenophonf"
+      "comments": 4,
+      "by": "madflojo"
     },
     {
       "id": 50636799,
@@ -236,12 +372,60 @@
       "by": "devbytes"
     },
     {
+      "id": 50689469,
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "url": "https://bbenchoff.com/pages/Salesforce.html",
+      "points": 17,
+      "comments": 10,
+      "by": "wanderingjew"
+    },
+    {
+      "id": 50689083,
+      "title": "A portable SCTP userland stack",
+      "url": "https://github.com/sctplab/usrsctp",
+      "points": 12,
+      "comments": 7,
+      "by": "mococa"
+    },
+    {
+      "id": 50651729,
+      "title": "Study explains why radiation-triggered failures occur in electronics",
+      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+      "points": 10,
+      "comments": 2,
+      "by": "giuliomagnifico"
+    },
+    {
       "id": 50684905,
       "title": "Show HN: Interactive model benchmarks from routing real development work",
       "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
       "points": 6,
       "comments": 0,
       "by": "vedmed"
+    },
+    {
+      "id": 50687944,
+      "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
+      "url": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+      "points": 6,
+      "comments": 0,
+      "by": "edent"
+    },
+    {
+      "id": 50689523,
+      "title": "Spectral imaging through time \u2013 Elad Orbach",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "points": 5,
+      "comments": 0,
+      "by": "rbanffy"
+    },
+    {
+      "id": 50688360,
+      "title": "I Like Working on Hard Problems",
+      "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+      "points": 4,
+      "comments": 0,
+      "by": "HipstaJules"
     }
   ]
 }
