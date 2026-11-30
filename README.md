@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-11-29](archive/2026/11/2026-11-29.md)
+### Latest: [2026-11-30](archive/2026/11/2026-11-30.md)
 
-Top 10 of 53 stories so far, last updated 2026-11-29 17:56 UTC. **31** days archived.
+Top 10 of 30 stories so far, last updated 2026-11-30 00:21 UTC. **32** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) <sub>consumerrights.wiki</sub> | 1286 | [479](https://news.ycombinator.com/item?id=50676723) |
-| 2 | [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) <sub>xinyadu.github.io</sub> | 961 | [375](https://news.ycombinator.com/item?id=50676390) |
-| 3 | [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) <sub>twitter.com</sub> | 788 | [319](https://news.ycombinator.com/item?id=50678901) |
-| 4 | [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) <sub>emailfa.st</sub> | 548 | [292](https://news.ycombinator.com/item?id=50681509) |
-| 5 | [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) <sub>tinysfo.com</sub> | 540 | [163](https://news.ycombinator.com/item?id=50681616) |
-| 6 | [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) <sub>github.com</sub> | 466 | [226](https://news.ycombinator.com/item?id=50686688) |
-| 7 | [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) <sub>attentionshoppers.net</sub> | 435 | [128](https://news.ycombinator.com/item?id=50684400) |
-| 8 | [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) <sub>github.com</sub> | 382 | [208](https://news.ycombinator.com/item?id=50682659) |
-| 9 | [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) <sub>blog.jsbarretto.com</sub> | 310 | [186](https://news.ycombinator.com/item?id=50682381) |
-| 10 | [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) <sub>blog.adafruit.com</sub> | 233 | [89](https://news.ycombinator.com/item?id=50679708) |
+| 1 | [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) <sub>jannis.io</sub> | 621 | [301](https://news.ycombinator.com/item?id=50690685) |
+| 2 | [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) <sub>github.com</sub> | 585 | [291](https://news.ycombinator.com/item?id=50686688) |
+| 3 | [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) <sub>shkspr.mobi</sub> | 336 | [117](https://news.ycombinator.com/item?id=50687538) |
+| 4 | [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) <sub>torrentfreak.com</sub> | 290 | [81](https://news.ycombinator.com/item?id=50689389) |
+| 5 | [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing) <sub>healeycodes.com</sub> | 271 | [43](https://news.ycombinator.com/item?id=50665337) |
+| 6 | [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) <sub>bencane.com</sub> | 270 | [68](https://news.ycombinator.com/item?id=50689816) |
+| 7 | [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) <sub>github.com</sub> | 257 | [150](https://news.ycombinator.com/item?id=50692564) |
+| 8 | ["This message has been on the screen for almost two hours now."](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/) <sub>unsung.aresluna.org</sub> | 207 | [132](https://news.ycombinator.com/item?id=50680841) |
+| 9 | [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) <sub>ailately.com</sub> | 195 | [84](https://news.ycombinator.com/item?id=50690625) |
+| 10 | [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) <sub>github.com</sub> | 191 | [75](https://news.ycombinator.com/item?id=50687448) |
 <!-- digest:end -->
