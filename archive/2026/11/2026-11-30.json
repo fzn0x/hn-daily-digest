@@ -1,14 +1,14 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T00:21:43+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-11-30T08:40:19+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50690685,
       "title": "Why I can't sell you a \u20ac1 email inbox",
       "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "points": 621,
-      "comments": 301,
+      "points": 810,
+      "comments": 347,
       "by": "amaccuish"
     },
     {
@@ -20,12 +20,52 @@
       "by": "bloopernova"
     },
     {
+      "id": 50693315,
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "points": 517,
+      "comments": 261,
+      "by": "ondas"
+    },
+    {
+      "id": 50691466,
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "points": 412,
+      "comments": 362,
+      "by": "bifftastic"
+    },
+    {
+      "id": 50689816,
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "points": 396,
+      "comments": 89,
+      "by": "madflojo"
+    },
+    {
+      "id": 50665337,
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "points": 368,
+      "comments": 61,
+      "by": "v3gas"
+    },
+    {
       "id": 50687538,
       "title": "Your family should have a shared two-factor authentication code",
       "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
       "points": 336,
       "comments": 117,
       "by": "robin_reala"
+    },
+    {
+      "id": 50693649,
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "points": 332,
+      "comments": 137,
+      "by": "nhatcher"
     },
     {
       "id": 50689389,
@@ -36,20 +76,12 @@
       "by": "DeepLogin"
     },
     {
-      "id": 50665337,
-      "title": "The Math Behind Counter-Strike Surfing",
-      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "points": 271,
-      "comments": 43,
-      "by": "v3gas"
-    },
-    {
-      "id": 50689816,
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "points": 270,
-      "comments": 68,
-      "by": "madflojo"
+      "id": 50680841,
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "points": 269,
+      "comments": 165,
+      "by": "firloop"
     },
     {
       "id": 50692564,
@@ -60,12 +92,36 @@
       "by": "nettlin"
     },
     {
-      "id": 50680841,
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "points": 207,
-      "comments": 132,
-      "by": "firloop"
+      "id": 50693569,
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "points": 242,
+      "comments": 113,
+      "by": "mfiguiere"
+    },
+    {
+      "id": 50690043,
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "points": 236,
+      "comments": 118,
+      "by": "basilgohar"
+    },
+    {
+      "id": 50687448,
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "points": 232,
+      "comments": 84,
+      "by": "frostbyte7"
+    },
+    {
+      "id": 50689903,
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "points": 226,
+      "comments": 72,
+      "by": "hvp1621"
     },
     {
       "id": 50690625,
@@ -76,28 +132,36 @@
       "by": "ryanedennis"
     },
     {
-      "id": 50687448,
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "points": 191,
-      "comments": 75,
-      "by": "frostbyte7"
+      "id": 50693701,
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "points": 188,
+      "comments": 141,
+      "by": "illidan1000"
     },
     {
-      "id": 50689903,
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "points": 183,
-      "comments": 67,
-      "by": "hvp1621"
+      "id": 50690267,
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "points": 182,
+      "comments": 195,
+      "by": "randycupertino"
     },
     {
-      "id": 50690043,
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "points": 177,
-      "comments": 88,
-      "by": "basilgohar"
+      "id": 50690404,
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "points": 182,
+      "comments": 60,
+      "by": "Curiositry"
+    },
+    {
+      "id": 50695539,
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "points": 174,
+      "comments": 72,
+      "by": "multifasciatus"
     },
     {
       "id": 50678242,
@@ -108,28 +172,36 @@
       "by": "bpierre"
     },
     {
-      "id": 50690267,
-      "title": "Microplastics in household dust",
-      "url": "https://idw-online.de/en/news881452",
-      "points": 126,
-      "comments": 140,
-      "by": "randycupertino"
+      "id": 50694304,
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "points": 168,
+      "comments": 94,
+      "by": "extasetoi12"
     },
     {
-      "id": 50693315,
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "points": 119,
-      "comments": 54,
-      "by": "ondas"
+      "id": 50693617,
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "points": 163,
+      "comments": 70,
+      "by": "ingve"
     },
     {
-      "id": 50690404,
-      "title": "Underrated reasons to be thankful VI",
-      "url": "https://dynomight.net/thanks-6/",
-      "points": 116,
-      "comments": 38,
-      "by": "Curiositry"
+      "id": 50635246,
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "points": 136,
+      "comments": 89,
+      "by": "DeepLogin"
+    },
+    {
+      "id": 50671342,
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "points": 115,
+      "comments": 19,
+      "by": "lerno"
     },
     {
       "id": 50692780,
@@ -148,6 +220,46 @@
       "by": "andreynering"
     },
     {
+      "id": 50693623,
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "points": 89,
+      "comments": 25,
+      "by": "hackthemack"
+    },
+    {
+      "id": 50694650,
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "points": 73,
+      "comments": 17,
+      "by": "umerf"
+    },
+    {
+      "id": 50617489,
+      "title": "Mass Destruction of Weapons",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "points": 69,
+      "comments": 29,
+      "by": "Sniffnoy"
+    },
+    {
+      "id": 50676130,
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "points": 67,
+      "comments": 15,
+      "by": "fanf2"
+    },
+    {
+      "id": 50669096,
+      "title": "How to Brew Solar Powered Coffee",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "points": 60,
+      "comments": 36,
+      "by": "Sir_Twist"
+    },
+    {
       "id": 50693326,
       "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
       "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
@@ -156,11 +268,27 @@
       "by": "simonebrunozzi"
     },
     {
+      "id": 50673082,
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "points": 42,
+      "comments": 3,
+      "by": "DonHopkins"
+    },
+    {
       "id": 50670180,
       "title": "A Completely Useless Instruction?",
       "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
       "points": 35,
       "comments": 1,
+      "by": "ingve"
+    },
+    {
+      "id": 50693631,
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "points": 34,
+      "comments": 7,
       "by": "ingve"
     },
     {
@@ -172,28 +300,28 @@
       "by": "gmays"
     },
     {
-      "id": 50693649,
-      "title": "Claude and I Found a Dwarf Planet Candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "points": 21,
-      "comments": 9,
-      "by": "nhatcher"
+      "id": 50695689,
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "points": 24,
+      "comments": 3,
+      "by": "p_l"
     },
     {
-      "id": 50693623,
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "points": 19,
-      "comments": 1,
-      "by": "hackthemack"
+      "id": 50673375,
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "points": 18,
+      "comments": 5,
+      "by": "hermitdev"
     },
     {
-      "id": 50693617,
-      "title": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "points": 13,
-      "comments": 4,
-      "by": "ingve"
+      "id": 50676907,
+      "title": "Why MySQL OR is slower than IN",
+      "url": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
+      "points": 17,
+      "comments": 6,
+      "by": "millspore"
     },
     {
       "id": 50667361,
@@ -220,28 +348,12 @@
       "by": "oxydizer"
     },
     {
-      "id": 50693569,
-      "title": "Post-Quantum Encryption Adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "points": 8,
+      "id": 50675526,
+      "title": "So, how fast is numerical computation in Lean?",
+      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+      "points": 7,
       "comments": 0,
-      "by": "mfiguiere"
-    },
-    {
-      "id": 50671342,
-      "title": "So, I rewrote my game in C3",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-      "points": 8,
-      "comments": 0,
-      "by": "lerno"
-    },
-    {
-      "id": 50693631,
-      "title": "Porting Old Llamasoft Games to iOS",
-      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-      "points": 4,
-      "comments": 0,
-      "by": "ingve"
+      "by": "matt_d"
     }
   ]
 }
