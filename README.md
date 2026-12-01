@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-11-30](archive/2026/11/2026-11-30.md)
+### Latest: [2026-12-01](archive/2026/12/2026-12-01.md)
 
-Top 10 of 73 stories so far, last updated 2026-11-30 22:36 UTC. **32** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-01 16:10 UTC. **33** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) <sub>jannis.io</sub> | 810 | [347](https://news.ycombinator.com/item?id=50690685) |
-| 2 | [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) <sub>github.com</sub> | 737 | [381](https://news.ycombinator.com/item?id=50698903) |
-| 3 | [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) <sub>github.com</sub> | 585 | [291](https://news.ycombinator.com/item?id=50686688) |
-| 4 | [Banned from Google?](https://bannedfromgoogle.com/) <sub>bannedfromgoogle.com</sub> | 517 | [261](https://news.ycombinator.com/item?id=50693315) |
-| 5 | [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) <sub>weights-as-code.pages.dev</sub> | 454 | [146](https://news.ycombinator.com/item?id=50699217) |
-| 6 | [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) <sub>cyrusjavan.com</sub> | 450 | [205](https://news.ycombinator.com/item?id=50695539) |
-| 7 | [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) <sub>twitter.com</sub> | 430 | [567](https://news.ycombinator.com/item?id=50701252) |
-| 8 | [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0) <sub>rtfeldman.com</sub> | 415 | [107](https://news.ycombinator.com/item?id=50698834) |
-| 9 | [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) <sub>twitter.com</sub> | 412 | [362](https://news.ycombinator.com/item?id=50691466) |
-| 10 | [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) <sub>bencane.com</sub> | 396 | [89](https://news.ycombinator.com/item?id=50689816) |
+| 1 | [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) <sub>cirg.org</sub> | 748 | [396](https://news.ycombinator.com/item?id=50707834) |
+| 2 | [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) <sub>mediaplaynews.com</sub> | 588 | [436](https://news.ycombinator.com/item?id=50707866) |
+| 3 | [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) <sub>crowdgpt.net</sub> | 549 | [208](https://news.ycombinator.com/item?id=50705136) |
+| 4 | [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) <sub>hetzner.com</sub> | 410 | [139](https://news.ycombinator.com/item?id=50712416) |
+| 5 | [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) <sub>newsletter.maartengrootendorst.com</sub> | 407 | [66](https://news.ycombinator.com/item?id=50702171) |
+| 6 | [Advent of Code 2026](https://adventofcode.com/2026) <sub>adventofcode.com</sub> | 381 | [173](https://news.ycombinator.com/item?id=50714945) |
+| 7 | [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) <sub>lucumr.pocoo.org</sub> | 366 | [207](https://news.ycombinator.com/item?id=50712373) |
+| 8 | [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) <sub>lemire.me</sub> | 345 | [270](https://news.ycombinator.com/item?id=50706635) |
+| 9 | [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/) <sub>usb2shell.com</sub> | 334 | [147](https://news.ycombinator.com/item?id=50706614) |
+| 10 | [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/) <sub>adventofpuzzles.io</sub> | 325 | [75](https://news.ycombinator.com/item?id=50708657) |
 <!-- digest:end -->
