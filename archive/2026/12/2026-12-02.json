@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T15:15:33+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50718402,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "points": 1653,
+      "comments": 646,
+      "by": "mtw14"
+    },
+    {
+      "id": 50716305,
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "points": 698,
+      "comments": 380,
+      "by": "_delirium"
+    },
+    {
+      "id": 50717444,
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "points": 654,
+      "comments": 148,
+      "by": "burntsushi"
+    },
+    {
+      "id": 50698717,
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "points": 624,
+      "comments": 627,
+      "by": "saisundar"
+    },
+    {
+      "id": 50717029,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "points": 432,
+      "comments": 194,
+      "by": "danvdb"
+    },
+    {
+      "id": 50715275,
+      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "points": 397,
+      "comments": 204,
+      "by": "montenegrohugo"
+    },
+    {
+      "id": 50726701,
+      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "points": 381,
+      "comments": 85,
+      "by": "estebandalelr"
+    },
+    {
+      "id": 50719485,
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "points": 372,
+      "comments": 154,
+      "by": "pfraze"
+    },
+    {
+      "id": 50724017,
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "points": 347,
+      "comments": 167,
+      "by": "gmays"
+    },
+    {
+      "id": 50728302,
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "points": 335,
+      "comments": 158,
+      "by": "baud147258"
+    },
+    {
+      "id": 50720734,
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "points": 325,
+      "comments": 109,
+      "by": "gmays"
+    },
+    {
+      "id": 50717614,
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "points": 285,
+      "comments": 73,
+      "by": "carlesonielfa"
+    },
+    {
+      "id": 50724381,
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "points": 283,
+      "comments": 87,
+      "by": "hn-aarvin"
+    },
+    {
+      "id": 50724771,
+      "title": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "points": 254,
+      "comments": 32,
+      "by": "iaaan"
+    },
+    {
+      "id": 50695740,
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "points": 243,
+      "comments": 62,
+      "by": "dabinat"
+    },
+    {
+      "id": 50718594,
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "points": 238,
+      "comments": 180,
+      "by": "ivell"
+    },
+    {
+      "id": 50723105,
+      "title": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "points": 224,
+      "comments": 87,
+      "by": "8organicbits"
+    },
+    {
+      "id": 50721809,
+      "title": "The Moat Is Sinking",
+      "url": "https://sharamp.com/personal/moat/",
+      "points": 205,
+      "comments": 231,
+      "by": "BrokenMirror"
+    },
+    {
+      "id": 50687515,
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "points": 194,
+      "comments": 28,
+      "by": "otto-mate"
+    },
+    {
+      "id": 50727922,
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "points": 183,
+      "comments": 173,
+      "by": "adtovkat"
+    },
+    {
+      "id": 50721160,
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "points": 140,
+      "comments": 18,
+      "by": "cobychapple"
+    },
+    {
+      "id": 50729515,
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "points": 139,
+      "comments": 117,
+      "by": "speckx"
+    },
+    {
+      "id": 50690132,
+      "title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "url": "https://p.migdal.pl/kanly/",
+      "points": 139,
+      "comments": 61,
+      "by": "stared"
+    },
+    {
+      "id": 50721509,
+      "title": "Microcontr\u00f4land: A fictional country simulated by 7 ESP32 microcontrollers",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "points": 103,
+      "comments": 24,
+      "by": "dverlaeckt80"
+    },
+    {
+      "id": 50690049,
+      "title": "Paprika Powers This Village in Serbia",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "points": 96,
+      "comments": 47,
+      "by": "mooreds"
+    },
+    {
+      "id": 50728799,
+      "title": "Economist finds locking up students' phones adds 1\u20132 weeks of learning a year",
+      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+      "points": 58,
+      "comments": 20,
+      "by": "geox"
+    },
+    {
+      "id": 50727375,
+      "title": "Show HN: Code like a Viking (H\u00e1vam\u00e1l programming language)",
+      "url": "https://joisig.com/code-like-a-viking",
+      "points": 37,
+      "comments": 13,
+      "by": "joisig"
+    },
+    {
+      "id": 50721507,
+      "title": "Writing a primitive Forth in JavaScript (2024)",
+      "url": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+      "points": 33,
+      "comments": 11,
+      "by": "dverlaeckt80"
+    },
+    {
+      "id": 50729675,
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "points": 7,
+      "comments": 1,
+      "by": "ivorius"
+    },
+    {
+      "id": 50727977,
+      "title": "Autostep (YC P26) Is Hiring \u2013 AI/Software Engineering Contractor",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "points": 0,
+      "comments": 0,
+      "by": "adawg4"
+    }
+  ]
+}
