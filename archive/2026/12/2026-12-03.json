@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T17:20:14+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50730738,
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "points": 2601,
+      "comments": 1237,
+      "by": "intunderflow"
+    },
+    {
+      "id": 50744748,
+      "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "points": 1024,
+      "comments": 567,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50736464,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "points": 956,
+      "comments": 216,
+      "by": "cpach"
+    },
+    {
+      "id": 50744609,
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "points": 500,
+      "comments": 234,
+      "by": "jupenur"
+    },
+    {
+      "id": 50742477,
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "points": 454,
+      "comments": 322,
+      "by": "tastyface"
+    },
+    {
+      "id": 50746447,
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "points": 322,
+      "comments": 97,
+      "by": "randycupertino"
+    },
+    {
+      "id": 50736864,
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "points": 309,
+      "comments": 380,
+      "by": "flimp"
+    },
+    {
+      "id": 50745275,
+      "title": "Workers' share of economic pie has slid to less than 50%",
+      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "points": 306,
+      "comments": 263,
+      "by": "ceejayoz"
+    },
+    {
+      "id": 50719276,
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "points": 277,
+      "comments": 330,
+      "by": "NaOH"
+    },
+    {
+      "id": 50705804,
+      "title": "The E-ink Computing Challenge",
+      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "points": 249,
+      "comments": 134,
+      "by": "wilabroard"
+    },
+    {
+      "id": 50740535,
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "points": 246,
+      "comments": 65,
+      "by": "ronyw7"
+    },
+    {
+      "id": 50739205,
+      "title": "Why the NSA Wants You to Hurry",
+      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+      "points": 197,
+      "comments": 103,
+      "by": "hasheddan"
+    },
+    {
+      "id": 50742379,
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "points": 185,
+      "comments": 62,
+      "by": "nonadhocproblem"
+    },
+    {
+      "id": 50711763,
+      "title": "HTML esoterica \u2013 en-GB vs. en_GB",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "points": 129,
+      "comments": 35,
+      "by": "edent"
+    },
+    {
+      "id": 50745164,
+      "title": "All Software Sucks",
+      "url": "https://harmful.cat-v.org/software/",
+      "points": 126,
+      "comments": 112,
+      "by": "archargelod"
+    },
+    {
+      "id": 50745210,
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "points": 119,
+      "comments": 54,
+      "by": "pioborgelt"
+    },
+    {
+      "id": 50747624,
+      "title": "Introducing MiniMax M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "points": 86,
+      "comments": 22,
+      "by": "cmrdporcupine"
+    },
+    {
+      "id": 50706368,
+      "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "points": 82,
+      "comments": 29,
+      "by": "chanmeng"
+    },
+    {
+      "id": 50706875,
+      "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+      "url": "https://github.com/someben/dungeon-bang",
+      "points": 82,
+      "comments": 25,
+      "by": "someben"
+    },
+    {
+      "id": 50747415,
+      "title": "Adobe nukes lifetime Acrobat Pro 2020 licenses",
+      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "points": 66,
+      "comments": 30,
+      "by": "JamesHist"
+    },
+    {
+      "id": 50748433,
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "points": 66,
+      "comments": 18,
+      "by": "choult"
+    },
+    {
+      "id": 50748168,
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "points": 57,
+      "comments": 26,
+      "by": "ModelForge"
+    },
+    {
+      "id": 50703394,
+      "title": "Tiny UV light chip could help shrink quantum computers",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+      "points": 45,
+      "comments": 15,
+      "by": "gmays"
+    },
+    {
+      "id": 50713045,
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "points": 44,
+      "comments": 8,
+      "by": "zeristor"
+    },
+    {
+      "id": 50701229,
+      "title": "Creating Logic Using Waves: Photonic Gates [video]",
+      "url": "https://www.youtube.com/watch?v=ln0zZcQXv38",
+      "points": 40,
+      "comments": 2,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50746009,
+      "title": "Show HN: Nixorium \u2013 NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "points": 39,
+      "comments": 20,
+      "by": "zener79"
+    },
+    {
+      "id": 50736409,
+      "title": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
+      "url": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/",
+      "points": 16,
+      "comments": 12,
+      "by": "jjba23"
+    },
+    {
+      "id": 50711310,
+      "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+      "url": "https://publicdomainreview.org/essay/bickering-buildings/",
+      "points": 9,
+      "comments": 0,
+      "by": "diodorus"
+    },
+    {
+      "id": 50745638,
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "points": 7,
+      "comments": 2,
+      "by": "carteragecat"
+    },
+    {
+      "id": 50741799,
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "url": "https://jiga.io/about-us/",
+      "points": 0,
+      "comments": 0,
+      "by": "grmmph"
+    }
+  ]
+}
