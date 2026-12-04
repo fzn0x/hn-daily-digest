@@ -18,7 +18,7 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-04](archive/2026/12/2026-12-04.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-04 09:42 UTC. **36** days archived.
+Top 10 of 56 stories so far, last updated 2026-12-04 20:52 UTC. **36** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
@@ -28,8 +28,8 @@ Top 10 of 30 stories so far, last updated 2026-12-04 09:42 UTC. **36** days arch
 | 4 | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) <sub>huggingface.co</sub> | 680 | [148](https://news.ycombinator.com/item?id=50755448) |
 | 5 | [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) <sub>sebastianraschka.com</sub> | 668 | [529](https://news.ycombinator.com/item?id=50748168) |
 | 6 | [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) <sub>drawsolve.com</sub> | 576 | [278](https://news.ycombinator.com/item?id=50754860) |
-| 7 | [MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4) <sub>github.com</sub> | 495 | [169](https://news.ycombinator.com/item?id=50747624) |
-| 8 | [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) <sub>github.com</sub> | 435 | [137](https://news.ycombinator.com/item?id=50748433) |
-| 9 | [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) <sub>tailscale.com</sub> | 426 | [72](https://news.ycombinator.com/item?id=50750276) |
-| 10 | [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) <sub>axel-labs.com</sub> | 329 | [69](https://news.ycombinator.com/item?id=50751970) |
+| 7 | [US banks are sharing Social Security numbers with advertising giants Reddit, X](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) <sub>melurna.com</sub> | 561 | [216](https://news.ycombinator.com/item?id=50759957) |
+| 8 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) <sub>an.dywa.ng</sub> | 544 | [355](https://news.ycombinator.com/item?id=50762585) |
+| 9 | [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) <sub>reddit.com</sub> | 498 | [298](https://news.ycombinator.com/item?id=50760520) |
+| 10 | [MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4) <sub>github.com</sub> | 495 | [169](https://news.ycombinator.com/item?id=50747624) |
 <!-- digest:end -->

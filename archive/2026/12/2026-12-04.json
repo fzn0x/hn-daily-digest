@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T09:42:18+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-04T20:52:30+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50749376,
@@ -52,12 +52,44 @@
       "by": "James_Stryker_D"
     },
     {
+      "id": 50759957,
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "points": 561,
+      "comments": 216,
+      "by": "DeepLogin"
+    },
+    {
+      "id": 50762585,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "points": 544,
+      "comments": 355,
+      "by": "cbeuw"
+    },
+    {
+      "id": 50760520,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "points": 498,
+      "comments": 298,
+      "by": "sheep1165"
+    },
+    {
       "id": 50747624,
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "points": 495,
       "comments": 169,
       "by": "cmrdporcupine"
+    },
+    {
+      "id": 50756729,
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "points": 476,
+      "comments": 264,
+      "by": "arwt"
     },
     {
       "id": 50748433,
@@ -76,12 +108,36 @@
       "by": "tatersolid"
     },
     {
+      "id": 50757548,
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "points": 394,
+      "comments": 235,
+      "by": "tornikeo"
+    },
+    {
+      "id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "points": 358,
+      "comments": 285,
+      "by": "theanonymousone"
+    },
+    {
       "id": 50751970,
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
       "points": 329,
       "comments": 69,
       "by": "bobbitybobob"
+    },
+    {
+      "id": 50758376,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "points": 321,
+      "comments": 61,
+      "by": "hannob"
     },
     {
       "id": 50752861,
@@ -92,6 +148,30 @@
       "by": "latexr"
     },
     {
+      "id": 50759568,
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "points": 264,
+      "comments": 140,
+      "by": "owenthejumper"
+    },
+    {
+      "id": 50758542,
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "points": 256,
+      "comments": 137,
+      "by": "ingve"
+    },
+    {
+      "id": 50762368,
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "points": 251,
+      "comments": 104,
+      "by": "kls0e"
+    },
+    {
       "id": 50706368,
       "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
@@ -100,20 +180,20 @@
       "by": "chanmeng"
     },
     {
+      "id": 50762554,
+      "title": "HN Jobs Trends",
+      "url": "https://hnjobs.mathieularose.com/",
+      "points": 231,
+      "comments": 143,
+      "by": "rzk"
+    },
+    {
       "id": 50736151,
       "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
       "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
       "points": 221,
       "comments": 118,
       "by": "thehoff"
-    },
-    {
-      "id": 50756729,
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "points": 219,
-      "comments": 107,
-      "by": "arwt"
     },
     {
       "id": 50753804,
@@ -148,6 +228,22 @@
       "by": "zeristor"
     },
     {
+      "id": 50764235,
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "points": 169,
+      "comments": 104,
+      "by": "rachelshu"
+    },
+    {
+      "id": 50764475,
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "points": 166,
+      "comments": 79,
+      "by": "speckx"
+    },
+    {
       "id": 50754549,
       "title": "Personal Finance in Claude",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -172,6 +268,22 @@
       "by": "leumon"
     },
     {
+      "id": 50762625,
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "points": 151,
+      "comments": 70,
+      "by": "deyvium"
+    },
+    {
+      "id": 50761885,
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "points": 136,
+      "comments": 32,
+      "by": "theanonymousone"
+    },
+    {
       "id": 50747426,
       "title": "Fingerprinting Chess Players by Their Move Timings",
       "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
@@ -180,12 +292,28 @@
       "by": "healeycodes"
     },
     {
-      "id": 50757517,
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "id": 50763626,
+      "title": "Icewind Dale",
+      "url": "https://www.filfre.net/2026/12/icewind-dale/",
       "points": 127,
-      "comments": 88,
-      "by": "theanonymousone"
+      "comments": 79,
+      "by": "doppp"
+    },
+    {
+      "id": 50763308,
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "points": 122,
+      "comments": 36,
+      "by": "futurecat"
+    },
+    {
+      "id": 50764364,
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "points": 117,
+      "comments": 34,
+      "by": "gnabgib"
     },
     {
       "id": 50752625,
@@ -196,12 +324,28 @@
       "by": "_____k"
     },
     {
+      "id": 50764602,
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "points": 91,
+      "comments": 35,
+      "by": "abraham"
+    },
+    {
       "id": 50756380,
       "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
       "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
       "points": 87,
       "comments": 3,
       "by": "FiderHi"
+    },
+    {
+      "id": 50746915,
+      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+      "points": 80,
+      "comments": 15,
+      "by": "dverlaeckt80"
     },
     {
       "id": 50755297,
@@ -212,12 +356,60 @@
       "by": "bariumbitmap"
     },
     {
+      "id": 50763084,
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "points": 76,
+      "comments": 57,
+      "by": "dimonomid"
+    },
+    {
+      "id": 50764816,
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "points": 74,
+      "comments": 12,
+      "by": "LubosD"
+    },
+    {
       "id": 50757204,
       "title": "Future of Software Is Open Source",
       "url": "https://bexx.io/post/future-of-software-is-open-source/",
       "points": 66,
       "comments": 34,
       "by": "bexxmodd"
+    },
+    {
+      "id": 50765700,
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "points": 44,
+      "comments": 12,
+      "by": "georgehill"
+    },
+    {
+      "id": 50764457,
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "points": 38,
+      "comments": 0,
+      "by": "bongoherbert"
+    },
+    {
+      "id": 50763966,
+      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+      "points": 36,
+      "comments": 22,
+      "by": "bpierre"
+    },
+    {
+      "id": 50765708,
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "points": 35,
+      "comments": 3,
+      "by": "cyril-crutches"
     },
     {
       "id": 50741720,
@@ -228,20 +420,36 @@
       "by": "adrianbyte"
     },
     {
-      "id": 50757548,
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "points": 21,
-      "comments": 3,
-      "by": "tornikeo"
+      "id": 50765213,
+      "title": "Rust is being rewritten in C#",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "points": 31,
+      "comments": 21,
+      "by": "flykespice"
     },
     {
-      "id": 50758376,
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "points": 4,
+      "id": 50765576,
+      "title": "Hafenbaron \u2013 an economic simulation in the style of 'Ports of Call'",
+      "url": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+      "points": 11,
       "comments": 0,
-      "by": "hannob"
+      "by": "doener"
+    },
+    {
+      "id": 50765531,
+      "title": "Who Is Accountable for the Acts of AI Systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "points": 7,
+      "comments": 2,
+      "by": "nadis"
+    },
+    {
+      "id": 50765469,
+      "title": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "points": 7,
+      "comments": 1,
+      "by": "qtk8"
     }
   ]
 }
