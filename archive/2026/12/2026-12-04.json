@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T09:42:18+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50749376,
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "points": 891,
+      "comments": 229,
+      "by": "magru"
+    },
+    {
+      "id": 50749139,
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "points": 866,
+      "comments": 295,
+      "by": "kylebarron"
+    },
+    {
+      "id": 50744609,
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "points": 848,
+      "comments": 425,
+      "by": "jupenur"
+    },
+    {
+      "id": 50755448,
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "points": 680,
+      "comments": 148,
+      "by": "Philpax"
+    },
+    {
+      "id": 50748168,
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "points": 668,
+      "comments": 529,
+      "by": "ModelForge"
+    },
+    {
+      "id": 50754860,
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "points": 576,
+      "comments": 278,
+      "by": "James_Stryker_D"
+    },
+    {
+      "id": 50747624,
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "points": 495,
+      "comments": 169,
+      "by": "cmrdporcupine"
+    },
+    {
+      "id": 50748433,
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "points": 435,
+      "comments": 137,
+      "by": "choult"
+    },
+    {
+      "id": 50750276,
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "points": 426,
+      "comments": 72,
+      "by": "tatersolid"
+    },
+    {
+      "id": 50751970,
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "points": 329,
+      "comments": 69,
+      "by": "bobbitybobob"
+    },
+    {
+      "id": 50752861,
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "points": 304,
+      "comments": 211,
+      "by": "latexr"
+    },
+    {
+      "id": 50706368,
+      "title": "Show HN: ArchLang \u2013 floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "points": 232,
+      "comments": 61,
+      "by": "chanmeng"
+    },
+    {
+      "id": 50736151,
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "points": 221,
+      "comments": 118,
+      "by": "thehoff"
+    },
+    {
+      "id": 50756729,
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "points": 219,
+      "comments": 107,
+      "by": "arwt"
+    },
+    {
+      "id": 50753804,
+      "title": "Jensen Huang\u2019s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "points": 215,
+      "comments": 616,
+      "by": "JumpCrisscross"
+    },
+    {
+      "id": 50736311,
+      "title": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "points": 209,
+      "comments": 59,
+      "by": "lewww"
+    },
+    {
+      "id": 50756365,
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "points": 188,
+      "comments": 171,
+      "by": "ryan_j_naughton"
+    },
+    {
+      "id": 50713045,
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "points": 179,
+      "comments": 60,
+      "by": "zeristor"
+    },
+    {
+      "id": 50754549,
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "points": 165,
+      "comments": 158,
+      "by": "alwillis"
+    },
+    {
+      "id": 50751763,
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "points": 164,
+      "comments": 63,
+      "by": "olaird25"
+    },
+    {
+      "id": 50750293,
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "points": 151,
+      "comments": 46,
+      "by": "leumon"
+    },
+    {
+      "id": 50747426,
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "points": 129,
+      "comments": 41,
+      "by": "healeycodes"
+    },
+    {
+      "id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "points": 127,
+      "comments": 88,
+      "by": "theanonymousone"
+    },
+    {
+      "id": 50752625,
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "points": 92,
+      "comments": 25,
+      "by": "_____k"
+    },
+    {
+      "id": 50756380,
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "points": 87,
+      "comments": 3,
+      "by": "FiderHi"
+    },
+    {
+      "id": 50755297,
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "points": 78,
+      "comments": 34,
+      "by": "bariumbitmap"
+    },
+    {
+      "id": 50757204,
+      "title": "Future of Software Is Open Source",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "points": 66,
+      "comments": 34,
+      "by": "bexxmodd"
+    },
+    {
+      "id": 50741720,
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "url": "https://github.com/adriantips/boltossource",
+      "points": 33,
+      "comments": 16,
+      "by": "adrianbyte"
+    },
+    {
+      "id": 50757548,
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "points": 21,
+      "comments": 3,
+      "by": "tornikeo"
+    },
+    {
+      "id": 50758376,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "points": 4,
+      "comments": 0,
+      "by": "hannob"
+    }
+  ]
+}
