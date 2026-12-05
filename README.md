@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-05](archive/2026/12/2026-12-05.md)
 
-Top 10 of 45 stories so far, last updated 2026-12-05 11:57 UTC. **37** days archived.
+Top 10 of 68 stories so far, last updated 2026-12-05 20:34 UTC. **37** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
 | 1 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) <sub>an.dywa.ng</sub> | 917 | [627](https://news.ycombinator.com/item?id=50762585) |
-| 2 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) <sub>echo.ls</sub> | 641 | [309](https://news.ycombinator.com/item?id=50768834) |
-| 3 | [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) <sub>noemamag.com</sub> | 596 | [405](https://news.ycombinator.com/item?id=50757517) |
-| 4 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) <sub>cleanyour.tv</sub> | 538 | [181](https://news.ycombinator.com/item?id=50762368) |
-| 5 | [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) <sub>blesswrong.com</sub> | 504 | [360](https://news.ycombinator.com/item?id=50764235) |
-| 6 | [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) <sub>schneier.com</sub> | 458 | [195](https://news.ycombinator.com/item?id=50767100) |
-| 7 | [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) <sub>spectrum.ieee.org</sub> | 371 | [219](https://news.ycombinator.com/item?id=50764475) |
-| 8 | [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) <sub>blog.hboeck.de</sub> | 352 | [74](https://news.ycombinator.com/item?id=50758376) |
-| 9 | [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) <sub>timdbg.com</sub> | 338 | [150](https://news.ycombinator.com/item?id=50758542) |
-| 10 | [Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon) <sub>github.com</sub> | 315 | [137](https://news.ycombinator.com/item?id=50762625) |
+| 2 | [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) <sub>tornikeo.com</sub> | 915 | [410](https://news.ycombinator.com/item?id=50772169) |
+| 3 | [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) <sub>consumerrights.wiki</sub> | 701 | [339](https://news.ycombinator.com/item?id=50770970) |
+| 4 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) <sub>echo.ls</sub> | 641 | [309](https://news.ycombinator.com/item?id=50768834) |
+| 5 | [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) <sub>noemamag.com</sub> | 596 | [405](https://news.ycombinator.com/item?id=50757517) |
+| 6 | [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278) <sub>calmatters.digitaldemocracy.org</sub> | 570 | [344](https://news.ycombinator.com/item?id=50771319) |
+| 7 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) <sub>cleanyour.tv</sub> | 538 | [181](https://news.ycombinator.com/item?id=50762368) |
+| 8 | [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) <sub>blesswrong.com</sub> | 504 | [360](https://news.ycombinator.com/item?id=50764235) |
+| 9 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) <sub>anthropic.com</sub> | 500 | [419](https://news.ycombinator.com/item?id=50775641) |
+| 10 | [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) <sub>schneier.com</sub> | 458 | [195](https://news.ycombinator.com/item?id=50767100) |
 <!-- digest:end -->
