@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-04](archive/2026/12/2026-12-04.md)
+### Latest: [2026-12-05](archive/2026/12/2026-12-05.md)
 
-Top 10 of 56 stories so far, last updated 2026-12-04 20:52 UTC. **36** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-05 03:03 UTC. **37** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) <sub>openeurollm.eu</sub> | 891 | [229](https://news.ycombinator.com/item?id=50749376) |
-| 2 | [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) <sub>superlogical.com</sub> | 866 | [295](https://news.ycombinator.com/item?id=50749139) |
-| 3 | [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) <sub>blog.cloudflare.com</sub> | 848 | [425](https://news.ycombinator.com/item?id=50744609) |
-| 4 | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) <sub>huggingface.co</sub> | 680 | [148](https://news.ycombinator.com/item?id=50755448) |
-| 5 | [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) <sub>sebastianraschka.com</sub> | 668 | [529](https://news.ycombinator.com/item?id=50748168) |
-| 6 | [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) <sub>drawsolve.com</sub> | 576 | [278](https://news.ycombinator.com/item?id=50754860) |
-| 7 | [US banks are sharing Social Security numbers with advertising giants Reddit, X](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/) <sub>melurna.com</sub> | 561 | [216](https://news.ycombinator.com/item?id=50759957) |
-| 8 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) <sub>an.dywa.ng</sub> | 544 | [355](https://news.ycombinator.com/item?id=50762585) |
-| 9 | [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) <sub>reddit.com</sub> | 498 | [298](https://news.ycombinator.com/item?id=50760520) |
-| 10 | [MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4) <sub>github.com</sub> | 495 | [169](https://news.ycombinator.com/item?id=50747624) |
+| 1 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) <sub>an.dywa.ng</sub> | 792 | [558](https://news.ycombinator.com/item?id=50762585) |
+| 2 | [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) <sub>noemamag.com</sub> | 497 | [346](https://news.ycombinator.com/item?id=50757517) |
+| 3 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) <sub>cleanyour.tv</sub> | 431 | [158](https://news.ycombinator.com/item?id=50762368) |
+| 4 | [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) <sub>blesswrong.com</sub> | 386 | [289](https://news.ycombinator.com/item?id=50764235) |
+| 5 | [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) <sub>blog.hboeck.de</sub> | 352 | [74](https://news.ycombinator.com/item?id=50758376) |
+| 6 | [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) <sub>spectrum.ieee.org</sub> | 318 | [180](https://news.ycombinator.com/item?id=50764475) |
+| 7 | [Got PQC?](https://www.gotpqc.com) <sub>gotpqc.com</sub> | 309 | [157](https://news.ycombinator.com/item?id=50759568) |
+| 8 | [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) <sub>schneier.com</sub> | 308 | [140](https://news.ycombinator.com/item?id=50767100) |
+| 9 | [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) <sub>timdbg.com</sub> | 305 | [141](https://news.ycombinator.com/item?id=50758542) |
+| 10 | [Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX](https://github.com/weavon/weavon) <sub>github.com</sub> | 231 | [105](https://news.ycombinator.com/item?id=50762625) |
 <!-- digest:end -->
