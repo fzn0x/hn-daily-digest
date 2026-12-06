@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-06](archive/2026/12/2026-12-06.md)
 
-Top 10 of 47 stories so far, last updated 2026-12-06 11:58 UTC. **38** days archived.
+Top 10 of 66 stories so far, last updated 2026-12-06 20:34 UTC. **38** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
 | 1 | [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) <sub>tornikeo.com</sub> | 1163 | [478](https://news.ycombinator.com/item?id=50772169) |
 | 2 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) <sub>anthropic.com</sub> | 1126 | [751](https://news.ycombinator.com/item?id=50775641) |
-| 3 | [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) <sub>github.com</sub> | 559 | [285](https://news.ycombinator.com/item?id=50772977) |
-| 4 | [Owls in Towels](https://owlsintowels.org/) <sub>owlsintowels.org</sub> | 506 | [50](https://news.ycombinator.com/item?id=50761662) |
-| 5 | [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) <sub>mistral.ai</sub> | 431 | [149](https://news.ycombinator.com/item?id=50774578) |
-| 6 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 367 | [117](https://news.ycombinator.com/item?id=50779419) |
-| 7 | [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) <sub>int08h.com</sub> | 339 | [183](https://news.ycombinator.com/item?id=50775795) |
-| 8 | [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) <sub>openbridge.no</sub> | 336 | [71](https://news.ycombinator.com/item?id=50778049) |
-| 9 | [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) <sub>blog.ovalerio.net</sub> | 308 | [244](https://news.ycombinator.com/item?id=50776982) |
-| 10 | [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) <sub>lesswrong.com</sub> | 296 | [195](https://news.ycombinator.com/item?id=50777628) |
+| 3 | [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) <sub>hy.tencent.ai</sub> | 599 | [226](https://news.ycombinator.com/item?id=50784883) |
+| 4 | [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) <sub>github.com</sub> | 559 | [285](https://news.ycombinator.com/item?id=50772977) |
+| 5 | [Owls in Towels](https://owlsintowels.org/) <sub>owlsintowels.org</sub> | 506 | [50](https://news.ycombinator.com/item?id=50761662) |
+| 6 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 504 | [153](https://news.ycombinator.com/item?id=50779419) |
+| 7 | [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) <sub>openbridge.no</sub> | 472 | [110](https://news.ycombinator.com/item?id=50778049) |
+| 8 | [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) <sub>gist.github.com</sub> | 460 | [209](https://news.ycombinator.com/item?id=50783703) |
+| 9 | [Snakes can cartwheel, hilarious new slow-motion footage shows](https://www.sciencefocus.com/news/snakes-cartwheel-footage) <sub>sciencefocus.com</sub> | 436 | [74](https://news.ycombinator.com/item?id=50722008) |
+| 10 | [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) <sub>blog.ovalerio.net</sub> | 432 | [388](https://news.ycombinator.com/item?id=50776982) |
 <!-- digest:end -->

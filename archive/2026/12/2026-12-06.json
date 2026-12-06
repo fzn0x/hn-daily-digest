@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T11:58:09+00:00",
-  "snapshots": 2,
+  "updated_at": "2026-12-06T20:34:54+00:00",
+  "snapshots": 3,
   "stories": [
     {
       "id": 50772169,
@@ -20,6 +20,14 @@
       "by": "aghuang"
     },
     {
+      "id": 50784883,
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "points": 599,
+      "comments": 226,
+      "by": "iamjs"
+    },
+    {
       "id": 50772977,
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
@@ -36,6 +44,46 @@
       "by": "jjgreen"
     },
     {
+      "id": 50779419,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "points": 504,
+      "comments": 153,
+      "by": "tosh"
+    },
+    {
+      "id": 50778049,
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "points": 472,
+      "comments": 110,
+      "by": "starkparker"
+    },
+    {
+      "id": 50783703,
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "points": 460,
+      "comments": 209,
+      "by": "supermatt"
+    },
+    {
+      "id": 50722008,
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "points": 436,
+      "comments": 74,
+      "by": "ColinWright"
+    },
+    {
+      "id": 50776982,
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "points": 432,
+      "comments": 388,
+      "by": "brazukadev"
+    },
+    {
       "id": 50774578,
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
@@ -44,12 +92,28 @@
       "by": "doener"
     },
     {
-      "id": 50779419,
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "points": 367,
-      "comments": 117,
-      "by": "tosh"
+      "id": 50783316,
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "points": 426,
+      "comments": 358,
+      "by": "potluri"
+    },
+    {
+      "id": 50780836,
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "points": 387,
+      "comments": 118,
+      "by": "gmays"
+    },
+    {
+      "id": 50781297,
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "points": 385,
+      "comments": 131,
+      "by": "weeha"
     },
     {
       "id": 50775795,
@@ -60,20 +124,12 @@
       "by": "int08h"
     },
     {
-      "id": 50778049,
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "points": 336,
-      "comments": 71,
-      "by": "starkparker"
-    },
-    {
-      "id": 50776982,
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "points": 308,
-      "comments": 244,
-      "by": "brazukadev"
+      "id": 50780204,
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "points": 310,
+      "comments": 109,
+      "by": "rexbee"
     },
     {
       "id": 50777628,
@@ -84,6 +140,30 @@
       "by": "eatitraw"
     },
     {
+      "id": 50784182,
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "points": 292,
+      "comments": 157,
+      "by": "Noaidi"
+    },
+    {
+      "id": 50781892,
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "points": 273,
+      "comments": 128,
+      "by": "lucamark"
+    },
+    {
+      "id": 50785014,
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "points": 259,
+      "comments": 44,
+      "by": "thetrustworthy"
+    },
+    {
       "id": 50778105,
       "title": "RSS Still Works",
       "url": "https://toolbox.rss.here.now/",
@@ -92,12 +172,12 @@
       "by": "DeepLogin"
     },
     {
-      "id": 50780836,
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "points": 254,
-      "comments": 76,
-      "by": "gmays"
+      "id": 50716565,
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "points": 242,
+      "comments": 91,
+      "by": "mleighton"
     },
     {
       "id": 50773224,
@@ -106,14 +186,6 @@
       "points": 239,
       "comments": 216,
       "by": "ksec"
-    },
-    {
-      "id": 50781297,
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "points": 219,
-      "comments": 43,
-      "by": "weeha"
     },
     {
       "id": 50778976,
@@ -140,12 +212,12 @@
       "by": "christophetd"
     },
     {
-      "id": 50780204,
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "points": 194,
-      "comments": 74,
-      "by": "rexbee"
+      "id": 50781605,
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "points": 184,
+      "comments": 21,
+      "by": "chmaynard"
     },
     {
       "id": 50780145,
@@ -156,20 +228,20 @@
       "by": "gregsadetsky"
     },
     {
+      "id": 50784058,
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "points": 168,
+      "comments": 94,
+      "by": "martin_hansen"
+    },
+    {
       "id": 50777949,
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
       "points": 162,
       "comments": 56,
       "by": "gnabgib"
-    },
-    {
-      "id": 50722008,
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "points": 155,
-      "comments": 32,
-      "by": "ColinWright"
     },
     {
       "id": 50779630,
@@ -180,12 +252,36 @@
       "by": "hochmartinez"
     },
     {
+      "id": 50716851,
+      "title": "I Randomly Started Caring About Coconut Water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "points": 140,
+      "comments": 92,
+      "by": "mcbobgorge"
+    },
+    {
+      "id": 50728683,
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "points": 135,
+      "comments": 20,
+      "by": "tsaki"
+    },
+    {
       "id": 50772881,
       "title": "OpenEMR Electronic Health Record Platform Under Siege",
       "url": "https://www.vulncheck.com/blog/openemr-under-siege",
       "points": 134,
       "comments": 54,
       "by": "ersinesen"
+    },
+    {
+      "id": 50785772,
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "points": 126,
+      "comments": 30,
+      "by": "grittygrease"
     },
     {
       "id": 50777858,
@@ -204,12 +300,12 @@
       "by": "rbanffy"
     },
     {
-      "id": 50781892,
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "points": 115,
-      "comments": 51,
-      "by": "lucamark"
+      "id": 50737051,
+      "title": "Making It Easier to Build and Ship Games on Xbox",
+      "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+      "points": 108,
+      "comments": 40,
+      "by": "msephton"
     },
     {
       "id": 50773827,
@@ -218,14 +314,6 @@
       "points": 107,
       "comments": 13,
       "by": "jonbaer"
-    },
-    {
-      "id": 50781605,
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "points": 87,
-      "comments": 10,
-      "by": "chmaynard"
     },
     {
       "id": 50717499,
@@ -242,6 +330,14 @@
       "points": 86,
       "comments": 13,
       "by": "froh"
+    },
+    {
+      "id": 50785118,
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "points": 84,
+      "comments": 31,
+      "by": "jruohonen"
     },
     {
       "id": 50780294,
@@ -268,6 +364,22 @@
       "by": "tobr"
     },
     {
+      "id": 50785466,
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "points": 62,
+      "comments": 19,
+      "by": "gmays"
+    },
+    {
+      "id": 50783448,
+      "title": "An Antikythera Field Trip",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "points": 59,
+      "comments": 9,
+      "by": "jkly"
+    },
+    {
       "id": 50778103,
       "title": "Royal Society Publishing Photography Competition Finalists 2026",
       "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
@@ -276,12 +388,12 @@
       "by": "gnabgib"
     },
     {
-      "id": 50728683,
-      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "points": 44,
-      "comments": 4,
-      "by": "tsaki"
+      "id": 50785178,
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "points": 53,
+      "comments": 37,
+      "by": "issei"
     },
     {
       "id": 50743213,
@@ -298,6 +410,14 @@
       "points": 41,
       "comments": 2,
       "by": "oliverkwebb"
+    },
+    {
+      "id": 50785139,
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "points": 40,
+      "comments": 10,
+      "by": "modinfo"
     },
     {
       "id": 50777717,
@@ -348,12 +468,28 @@
       "by": "dverlaeckt80"
     },
     {
+      "id": 50786310,
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "points": 17,
+      "comments": 21,
+      "by": "mushstory"
+    },
+    {
       "id": 50779417,
       "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
       "url": "https://ghollbeck.github.io/claude-coke-blog/",
       "points": 11,
       "comments": 2,
       "by": "flawn"
+    },
+    {
+      "id": 50787332,
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "points": 8,
+      "comments": 0,
+      "by": "cdrnsf"
     },
     {
       "id": 50782250,
@@ -372,12 +508,28 @@
       "by": "metfan"
     },
     {
+      "id": 50787125,
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "points": 5,
+      "comments": 0,
+      "by": "konnora"
+    },
+    {
       "id": 50765632,
       "title": "The Busy Beaver Frontier (2020) [pdf]",
       "url": "https://www.scottaaronson.com/papers/bb.pdf",
       "points": 4,
       "comments": 0,
       "by": "srcreigh"
+    },
+    {
+      "id": 50785408,
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "url": "https://artie.com/careers",
+      "points": 0,
+      "comments": 0,
+      "by": "j-cheong"
     }
   ]
 }
