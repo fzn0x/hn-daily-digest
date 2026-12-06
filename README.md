@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-05](archive/2026/12/2026-12-05.md)
+### Latest: [2026-12-06](archive/2026/12/2026-12-06.md)
 
-Top 10 of 68 stories so far, last updated 2026-12-05 20:34 UTC. **37** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-06 02:30 UTC. **38** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) <sub>an.dywa.ng</sub> | 917 | [627](https://news.ycombinator.com/item?id=50762585) |
-| 2 | [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) <sub>tornikeo.com</sub> | 915 | [410](https://news.ycombinator.com/item?id=50772169) |
-| 3 | [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) <sub>consumerrights.wiki</sub> | 701 | [339](https://news.ycombinator.com/item?id=50770970) |
-| 4 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) <sub>echo.ls</sub> | 641 | [309](https://news.ycombinator.com/item?id=50768834) |
-| 5 | [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) <sub>noemamag.com</sub> | 596 | [405](https://news.ycombinator.com/item?id=50757517) |
-| 6 | [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278) <sub>calmatters.digitaldemocracy.org</sub> | 570 | [344](https://news.ycombinator.com/item?id=50771319) |
-| 7 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) <sub>cleanyour.tv</sub> | 538 | [181](https://news.ycombinator.com/item?id=50762368) |
-| 8 | [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) <sub>blesswrong.com</sub> | 504 | [360](https://news.ycombinator.com/item?id=50764235) |
-| 9 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) <sub>anthropic.com</sub> | 500 | [419](https://news.ycombinator.com/item?id=50775641) |
-| 10 | [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) <sub>schneier.com</sub> | 458 | [195](https://news.ycombinator.com/item?id=50767100) |
+| 1 | [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) <sub>tornikeo.com</sub> | 1050 | [442](https://news.ycombinator.com/item?id=50772169) |
+| 2 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) <sub>anthropic.com</sub> | 925 | [669](https://news.ycombinator.com/item?id=50775641) |
+| 3 | [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) <sub>github.com</sub> | 559 | [285](https://news.ycombinator.com/item?id=50772977) |
+| 4 | [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) <sub>mistral.ai</sub> | 337 | [119](https://news.ycombinator.com/item?id=50774578) |
+| 5 | [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) <sub>lesswrong.com</sub> | 296 | [195](https://news.ycombinator.com/item?id=50777628) |
+| 6 | [RSS Still Works](https://toolbox.rss.here.now/) <sub>toolbox.rss.here.now</sub> | 257 | [86](https://news.ycombinator.com/item?id=50778105) |
+| 7 | [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) <sub>github.com</sub> | 239 | [216](https://news.ycombinator.com/item?id=50773224) |
+| 8 | [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) <sub>int08h.com</sub> | 230 | [114](https://news.ycombinator.com/item?id=50775795) |
+| 9 | [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) <sub>openbridge.no</sub> | 204 | [36](https://news.ycombinator.com/item?id=50778049) |
+| 10 | [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) <sub>dreamstation.systems</sub> | 179 | [28](https://news.ycombinator.com/item?id=50776787) |
 <!-- digest:end -->
