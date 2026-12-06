@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-06](archive/2026/12/2026-12-06.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-06 02:30 UTC. **38** days archived.
+Top 10 of 47 stories so far, last updated 2026-12-06 11:58 UTC. **38** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) <sub>tornikeo.com</sub> | 1050 | [442](https://news.ycombinator.com/item?id=50772169) |
-| 2 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) <sub>anthropic.com</sub> | 925 | [669](https://news.ycombinator.com/item?id=50775641) |
+| 1 | [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) <sub>tornikeo.com</sub> | 1163 | [478](https://news.ycombinator.com/item?id=50772169) |
+| 2 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) <sub>anthropic.com</sub> | 1126 | [751](https://news.ycombinator.com/item?id=50775641) |
 | 3 | [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) <sub>github.com</sub> | 559 | [285](https://news.ycombinator.com/item?id=50772977) |
-| 4 | [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) <sub>mistral.ai</sub> | 337 | [119](https://news.ycombinator.com/item?id=50774578) |
-| 5 | [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) <sub>lesswrong.com</sub> | 296 | [195](https://news.ycombinator.com/item?id=50777628) |
-| 6 | [RSS Still Works](https://toolbox.rss.here.now/) <sub>toolbox.rss.here.now</sub> | 257 | [86](https://news.ycombinator.com/item?id=50778105) |
-| 7 | [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) <sub>github.com</sub> | 239 | [216](https://news.ycombinator.com/item?id=50773224) |
-| 8 | [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) <sub>int08h.com</sub> | 230 | [114](https://news.ycombinator.com/item?id=50775795) |
-| 9 | [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) <sub>openbridge.no</sub> | 204 | [36](https://news.ycombinator.com/item?id=50778049) |
-| 10 | [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) <sub>dreamstation.systems</sub> | 179 | [28](https://news.ycombinator.com/item?id=50776787) |
+| 4 | [Owls in Towels](https://owlsintowels.org/) <sub>owlsintowels.org</sub> | 506 | [50](https://news.ycombinator.com/item?id=50761662) |
+| 5 | [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) <sub>mistral.ai</sub> | 431 | [149](https://news.ycombinator.com/item?id=50774578) |
+| 6 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 367 | [117](https://news.ycombinator.com/item?id=50779419) |
+| 7 | [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) <sub>int08h.com</sub> | 339 | [183](https://news.ycombinator.com/item?id=50775795) |
+| 8 | [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) <sub>openbridge.no</sub> | 336 | [71](https://news.ycombinator.com/item?id=50778049) |
+| 9 | [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) <sub>blog.ovalerio.net</sub> | 308 | [244](https://news.ycombinator.com/item?id=50776982) |
+| 10 | [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) <sub>lesswrong.com</sub> | 296 | [195](https://news.ycombinator.com/item?id=50777628) |
 <!-- digest:end -->
