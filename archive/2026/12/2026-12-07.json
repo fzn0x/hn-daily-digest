@@ -1,14 +1,14 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T02:34:50+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-07T13:27:24+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50784883,
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "points": 794,
-      "comments": 290,
+      "points": 940,
+      "comments": 327,
       "by": "iamjs"
     },
     {
@@ -20,12 +20,28 @@
       "by": "supermatt"
     },
     {
+      "id": 50790743,
+      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "points": 581,
+      "comments": 127,
+      "by": "FiderHi"
+    },
+    {
       "id": 50779419,
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "points": 575,
       "comments": 178,
       "by": "tosh"
+    },
+    {
+      "id": 50785014,
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "points": 568,
+      "comments": 93,
+      "by": "thetrustworthy"
     },
     {
       "id": 50783316,
@@ -36,6 +52,14 @@
       "by": "potluri"
     },
     {
+      "id": 50716851,
+      "title": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "points": 498,
+      "comments": 321,
+      "by": "mcbobgorge"
+    },
+    {
       "id": 50787332,
       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -44,20 +68,36 @@
       "by": "cdrnsf"
     },
     {
-      "id": 50785014,
-      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "id": 50790089,
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
       "points": 437,
-      "comments": 73,
-      "by": "thetrustworthy"
+      "comments": 299,
+      "by": "fireflysentinel"
     },
     {
-      "id": 50716851,
-      "title": "I randomly started caring about coconut water",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "points": 337,
-      "comments": 215,
-      "by": "mcbobgorge"
+      "id": 50753954,
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "points": 380,
+      "comments": 106,
+      "by": "teleforce"
+    },
+    {
+      "id": 50787397,
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "points": 376,
+      "comments": 386,
+      "by": "m-hodges"
+    },
+    {
+      "id": 50781892,
+      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "points": 355,
+      "comments": 159,
+      "by": "lucamark"
     },
     {
       "id": 50716565,
@@ -84,6 +124,46 @@
       "by": "grittygrease"
     },
     {
+      "id": 50790663,
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "points": 210,
+      "comments": 120,
+      "by": "AlenaSato"
+    },
+    {
+      "id": 50788025,
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "points": 201,
+      "comments": 71,
+      "by": "mateusz6768"
+    },
+    {
+      "id": 50787943,
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "points": 191,
+      "comments": 71,
+      "by": "robrain"
+    },
+    {
+      "id": 50790598,
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "points": 185,
+      "comments": 139,
+      "by": "eatitraw"
+    },
+    {
+      "id": 50793983,
+      "title": "RCE Exploit in TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "points": 163,
+      "comments": 37,
+      "by": "gaybees"
+    },
+    {
       "id": 50788769,
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
@@ -92,12 +172,20 @@
       "by": "bennydog224"
     },
     {
-      "id": 50787397,
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "points": 153,
-      "comments": 125,
-      "by": "m-hodges"
+      "id": 50760568,
+      "title": "Visited Links Are Purple",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "points": 148,
+      "comments": 63,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50793627,
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "points": 143,
+      "comments": 35,
+      "by": "quintussss"
     },
     {
       "id": 50788570,
@@ -108,12 +196,20 @@
       "by": "MrBuddyCasino"
     },
     {
-      "id": 50788025,
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "points": 104,
-      "comments": 27,
-      "by": "mateusz6768"
+      "id": 50792816,
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "points": 120,
+      "comments": 95,
+      "by": "self"
+    },
+    {
+      "id": 50744173,
+      "title": "Chess Openings",
+      "url": "https://chess-visualization.joshuadam.com/",
+      "points": 119,
+      "comments": 58,
+      "by": "jonbaer"
     },
     {
       "id": 50785178,
@@ -124,6 +220,14 @@
       "by": "issei"
     },
     {
+      "id": 50792109,
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "points": 88,
+      "comments": 19,
+      "by": "fbrusch"
+    },
+    {
       "id": 50789142,
       "title": "\"ARR\" Stands for \"Fraud\"",
       "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
@@ -132,12 +236,12 @@
       "by": "tyre"
     },
     {
-      "id": 50787943,
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "id": 50761432,
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
       "points": 79,
-      "comments": 27,
-      "by": "robrain"
+      "comments": 9,
+      "by": "encyclopedism"
     },
     {
       "id": 50788058,
@@ -146,6 +250,14 @@
       "points": 77,
       "comments": 8,
       "by": "stingrae"
+    },
+    {
+      "id": 50792971,
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "points": 73,
+      "comments": 18,
+      "by": "lucamark"
     },
     {
       "id": 50787125,
@@ -172,6 +284,30 @@
       "by": "E-Reverance"
     },
     {
+      "id": 50794140,
+      "title": "The smooth 4D Poincar\u00e9 conjecture is false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "points": 51,
+      "comments": 19,
+      "by": "goatley"
+    },
+    {
+      "id": 50792703,
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "points": 50,
+      "comments": 13,
+      "by": "ifiamyourllm"
+    },
+    {
+      "id": 50717212,
+      "title": "A Design for a Mechanical Computer",
+      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "points": 44,
+      "comments": 0,
+      "by": "todsacerdoti"
+    },
+    {
       "id": 50765469,
       "title": "Show HN: Plastic disk force chain simulator",
       "url": "https://forcechains.jkool.dev/",
@@ -188,12 +324,44 @@
       "by": "mushstory"
     },
     {
+      "id": 50747451,
+      "title": "Funny Bugs: DMA Myths",
+      "url": "https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/",
+      "points": 41,
+      "comments": 8,
+      "by": "Balinares"
+    },
+    {
+      "id": 50724117,
+      "title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+      "points": 40,
+      "comments": 22,
+      "by": "moultano"
+    },
+    {
+      "id": 50736409,
+      "title": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
+      "url": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/",
+      "points": 38,
+      "comments": 37,
+      "by": "jjba23"
+    },
+    {
       "id": 50788834,
       "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
       "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
       "points": 29,
       "comments": 4,
       "by": "gnabgib"
+    },
+    {
+      "id": 50794338,
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "points": 29,
+      "comments": 5,
+      "by": "berkeleyjunk"
     },
     {
       "id": 50787271,
@@ -220,12 +388,28 @@
       "by": "tcmichals"
     },
     {
-      "id": 50790089,
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "id": 50794287,
+      "title": "Tesla and SpaceX end talks over blockbuster merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "points": 23,
+      "comments": 11,
+      "by": "ViktorRay"
+    },
+    {
+      "id": 50792969,
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "points": 22,
+      "comments": 11,
+      "by": "wyozi"
+    },
+    {
+      "id": 50723401,
+      "title": "Z86_PC \u2013 Full PC Platform and FPGA SoC for Z86",
+      "url": "https://github.com/nand2mario/z86_pc",
       "points": 14,
-      "comments": 1,
-      "by": "fireflysentinel"
+      "comments": 2,
+      "by": "bananaboy"
     },
     {
       "id": 50746108,

@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-07](archive/2026/12/2026-12-07.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-07 02:34 UTC. **39** days archived.
+Top 10 of 53 stories so far, last updated 2026-12-07 13:27 UTC. **39** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) <sub>hy.tencent.ai</sub> | 794 | [290](https://news.ycombinator.com/item?id=50784883) |
+| 1 | [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) <sub>hy.tencent.ai</sub> | 940 | [327](https://news.ycombinator.com/item?id=50784883) |
 | 2 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) <sub>gist.github.com</sub> | 764 | [283](https://news.ycombinator.com/item?id=50783703) |
-| 3 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 575 | [178](https://news.ycombinator.com/item?id=50779419) |
-| 4 | [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) <sub>potluria.com</sub> | 529 | [418](https://news.ycombinator.com/item?id=50783316) |
-| 5 | [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) <sub>newrepublic.com</sub> | 474 | [280](https://news.ycombinator.com/item?id=50787332) |
-| 6 | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) <sub>dogatekin.com</sub> | 437 | [73](https://news.ycombinator.com/item?id=50785014) |
-| 7 | [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) <sub>natewooding.com</sub> | 337 | [215](https://news.ycombinator.com/item?id=50716851) |
-| 8 | [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) <sub>matthewleighton.substack.com</sub> | 310 | [120](https://news.ycombinator.com/item?id=50716565) |
-| 9 | [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/) <sub>blog.everstrike.io</sub> | 265 | [181](https://news.ycombinator.com/item?id=50784058) |
-| 10 | [How fast can you break an elliptic curve?](https://ecdlp.live/) <sub>ecdlp.live</sub> | 229 | [69](https://news.ycombinator.com/item?id=50785772) |
+| 3 | [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) <sub>chetaslua.github.io</sub> | 581 | [127](https://news.ycombinator.com/item?id=50790743) |
+| 4 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 575 | [178](https://news.ycombinator.com/item?id=50779419) |
+| 5 | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) <sub>dogatekin.com</sub> | 568 | [93](https://news.ycombinator.com/item?id=50785014) |
+| 6 | [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) <sub>potluria.com</sub> | 529 | [418](https://news.ycombinator.com/item?id=50783316) |
+| 7 | [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) <sub>natewooding.com</sub> | 498 | [321](https://news.ycombinator.com/item?id=50716851) |
+| 8 | [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) <sub>newrepublic.com</sub> | 474 | [280](https://news.ycombinator.com/item?id=50787332) |
+| 9 | [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) <sub>math.ias.edu</sub> | 437 | [299](https://news.ycombinator.com/item?id=50790089) |
+| 10 | [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) <sub>predictabledesigns.com</sub> | 380 | [106](https://news.ycombinator.com/item?id=50753954) |
 <!-- digest:end -->
