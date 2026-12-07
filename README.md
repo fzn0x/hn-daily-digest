@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-06](archive/2026/12/2026-12-06.md)
+### Latest: [2026-12-07](archive/2026/12/2026-12-07.md)
 
-Top 10 of 66 stories so far, last updated 2026-12-06 20:34 UTC. **38** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-07 02:34 UTC. **39** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) <sub>tornikeo.com</sub> | 1163 | [478](https://news.ycombinator.com/item?id=50772169) |
-| 2 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) <sub>anthropic.com</sub> | 1126 | [751](https://news.ycombinator.com/item?id=50775641) |
-| 3 | [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) <sub>hy.tencent.ai</sub> | 599 | [226](https://news.ycombinator.com/item?id=50784883) |
-| 4 | [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) <sub>github.com</sub> | 559 | [285](https://news.ycombinator.com/item?id=50772977) |
-| 5 | [Owls in Towels](https://owlsintowels.org/) <sub>owlsintowels.org</sub> | 506 | [50](https://news.ycombinator.com/item?id=50761662) |
-| 6 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 504 | [153](https://news.ycombinator.com/item?id=50779419) |
-| 7 | [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) <sub>openbridge.no</sub> | 472 | [110](https://news.ycombinator.com/item?id=50778049) |
-| 8 | [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) <sub>gist.github.com</sub> | 460 | [209](https://news.ycombinator.com/item?id=50783703) |
-| 9 | [Snakes can cartwheel, hilarious new slow-motion footage shows](https://www.sciencefocus.com/news/snakes-cartwheel-footage) <sub>sciencefocus.com</sub> | 436 | [74](https://news.ycombinator.com/item?id=50722008) |
-| 10 | [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) <sub>blog.ovalerio.net</sub> | 432 | [388](https://news.ycombinator.com/item?id=50776982) |
+| 1 | [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) <sub>hy.tencent.ai</sub> | 794 | [290](https://news.ycombinator.com/item?id=50784883) |
+| 2 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) <sub>gist.github.com</sub> | 764 | [283](https://news.ycombinator.com/item?id=50783703) |
+| 3 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 575 | [178](https://news.ycombinator.com/item?id=50779419) |
+| 4 | [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) <sub>potluria.com</sub> | 529 | [418](https://news.ycombinator.com/item?id=50783316) |
+| 5 | [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) <sub>newrepublic.com</sub> | 474 | [280](https://news.ycombinator.com/item?id=50787332) |
+| 6 | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) <sub>dogatekin.com</sub> | 437 | [73](https://news.ycombinator.com/item?id=50785014) |
+| 7 | [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) <sub>natewooding.com</sub> | 337 | [215](https://news.ycombinator.com/item?id=50716851) |
+| 8 | [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria) <sub>matthewleighton.substack.com</sub> | 310 | [120](https://news.ycombinator.com/item?id=50716565) |
+| 9 | [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/) <sub>blog.everstrike.io</sub> | 265 | [181](https://news.ycombinator.com/item?id=50784058) |
+| 10 | [How fast can you break an elliptic curve?](https://ecdlp.live/) <sub>ecdlp.live</sub> | 229 | [69](https://news.ycombinator.com/item?id=50785772) |
 <!-- digest:end -->
