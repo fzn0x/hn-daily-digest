@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T04:31:27+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50798828,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": null,
+      "points": 764,
+      "comments": 86,
+      "by": "susam"
+    },
+    {
+      "id": 50793983,
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "points": 533,
+      "comments": 146,
+      "by": "gaybees"
+    },
+    {
+      "id": 50793627,
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "points": 523,
+      "comments": 170,
+      "by": "quintussss"
+    },
+    {
+      "id": 50797510,
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "points": 483,
+      "comments": 275,
+      "by": "nathanfig"
+    },
+    {
+      "id": 50800677,
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "points": 470,
+      "comments": 110,
+      "by": "acossta"
+    },
+    {
+      "id": 50797973,
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": null,
+      "points": 444,
+      "comments": 412,
+      "by": "dylanhouli"
+    },
+    {
+      "id": 50794287,
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "points": 330,
+      "comments": 542,
+      "by": "ViktorRay"
+    },
+    {
+      "id": 50797321,
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "points": 314,
+      "comments": 187,
+      "by": "NaOH"
+    },
+    {
+      "id": 50799662,
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "points": 290,
+      "comments": 97,
+      "by": "handfuloflight"
+    },
+    {
+      "id": 50796504,
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": null,
+      "points": 231,
+      "comments": 216,
+      "by": "nonethewiser"
+    },
+    {
+      "id": 50799160,
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "points": 208,
+      "comments": 51,
+      "by": "blnkhz"
+    },
+    {
+      "id": 50800830,
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "points": 196,
+      "comments": 54,
+      "by": "talboren"
+    },
+    {
+      "id": 50796259,
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "points": 190,
+      "comments": 70,
+      "by": "Bender"
+    },
+    {
+      "id": 50744488,
+      "title": "Xbox partners CLI",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "points": 181,
+      "comments": 81,
+      "by": "tosh"
+    },
+    {
+      "id": 50779738,
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "points": 116,
+      "comments": 51,
+      "by": "luu"
+    },
+    {
+      "id": 50803268,
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "points": 100,
+      "comments": 44,
+      "by": "wglb"
+    },
+    {
+      "id": 50762214,
+      "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "points": 69,
+      "comments": 23,
+      "by": "gmays"
+    },
+    {
+      "id": 50802424,
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "points": 67,
+      "comments": 16,
+      "by": "jlev1"
+    },
+    {
+      "id": 50780079,
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "url": "https://www.cbc.ca/lite/story/9.7447059",
+      "points": 66,
+      "comments": 15,
+      "by": "colinprince"
+    },
+    {
+      "id": 50803387,
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "points": 50,
+      "comments": 2,
+      "by": "lnyan"
+    },
+    {
+      "id": 50802686,
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "points": 45,
+      "comments": 19,
+      "by": "FrickHazard"
+    },
+    {
+      "id": 50803168,
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "points": 45,
+      "comments": 1,
+      "by": "mtlynch"
+    },
+    {
+      "id": 50772341,
+      "title": "The trouble with five (2007)",
+      "url": "https://plus.maths.org/trouble-five",
+      "points": 32,
+      "comments": 3,
+      "by": "vismit2000"
+    },
+    {
+      "id": 50802312,
+      "title": "Let's Make a Theremin",
+      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "points": 23,
+      "comments": 2,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50803342,
+      "title": "Show HN: Postbird \u2013 Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "points": 22,
+      "comments": 5,
+      "by": "pavelevst"
+    },
+    {
+      "id": 50802780,
+      "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
+      "url": "https://www.sidewalkarchive.com",
+      "points": 20,
+      "comments": 4,
+      "by": "benbreen"
+    },
+    {
+      "id": 50767286,
+      "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+      "points": 8,
+      "comments": 4,
+      "by": "haunter"
+    },
+    {
+      "id": 50802246,
+      "title": "Show HN: Frostbyte \u2013 A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "points": 6,
+      "comments": 3,
+      "by": "Skyfall106"
+    },
+    {
+      "id": 50802361,
+      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "points": 5,
+      "comments": 2,
+      "by": "comeagain"
+    },
+    {
+      "id": 50797518,
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "url": "https://www.runconverge.com/careers/product-engineer",
+      "points": 0,
+      "comments": 0,
+      "by": "thomashlvt"
+    }
+  ]
+}

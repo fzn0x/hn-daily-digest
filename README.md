@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-07](archive/2026/12/2026-12-07.md)
+### Latest: [2026-12-08](archive/2026/12/2026-12-08.md)
 
-Top 10 of 53 stories so far, last updated 2026-12-07 13:27 UTC. **39** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-08 04:31 UTC. **40** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) <sub>hy.tencent.ai</sub> | 940 | [327](https://news.ycombinator.com/item?id=50784883) |
-| 2 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) <sub>gist.github.com</sub> | 764 | [283](https://news.ycombinator.com/item?id=50783703) |
-| 3 | [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) <sub>chetaslua.github.io</sub> | 581 | [127](https://news.ycombinator.com/item?id=50790743) |
-| 4 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) <sub>hatchery.build</sub> | 575 | [178](https://news.ycombinator.com/item?id=50779419) |
-| 5 | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) <sub>dogatekin.com</sub> | 568 | [93](https://news.ycombinator.com/item?id=50785014) |
-| 6 | [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) <sub>potluria.com</sub> | 529 | [418](https://news.ycombinator.com/item?id=50783316) |
-| 7 | [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) <sub>natewooding.com</sub> | 498 | [321](https://news.ycombinator.com/item?id=50716851) |
-| 8 | [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) <sub>newrepublic.com</sub> | 474 | [280](https://news.ycombinator.com/item?id=50787332) |
-| 9 | [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) <sub>math.ias.edu</sub> | 437 | [299](https://news.ycombinator.com/item?id=50790089) |
-| 10 | [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) <sub>predictabledesigns.com</sub> | 380 | [106](https://news.ycombinator.com/item?id=50753954) |
+| 1 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) <sub>news.ycombinator.com</sub> | 764 | [86](https://news.ycombinator.com/item?id=50798828) |
+| 2 | [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) <sub>teamviewer.com</sub> | 533 | [146](https://news.ycombinator.com/item?id=50793983) |
+| 3 | [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) <sub>jakobmaier.at</sub> | 523 | [170](https://news.ycombinator.com/item?id=50793627) |
+| 4 | [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) <sub>fig.blue</sub> | 483 | [275](https://news.ycombinator.com/item?id=50797510) |
+| 5 | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) <sub>openwall.com</sub> | 470 | [110](https://news.ycombinator.com/item?id=50800677) |
+| 6 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) <sub>news.ycombinator.com</sub> | 444 | [412](https://news.ycombinator.com/item?id=50797973) |
+| 7 | [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) <sub>ft.com</sub> | 330 | [542](https://news.ycombinator.com/item?id=50794287) |
+| 8 | [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap) <sub>vox.com</sub> | 314 | [187](https://news.ycombinator.com/item?id=50797321) |
+| 9 | [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) <sub>cohere.com</sub> | 290 | [97](https://news.ycombinator.com/item?id=50799662) |
+| 10 | [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) <sub>news.ycombinator.com</sub> | 231 | [216](https://news.ycombinator.com/item?id=50796504) |
 <!-- digest:end -->
