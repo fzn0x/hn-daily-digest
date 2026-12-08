@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-08](archive/2026/12/2026-12-08.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-08 04:31 UTC. **40** days archived.
+Top 10 of 57 stories so far, last updated 2026-12-08 18:27 UTC. **40** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) <sub>news.ycombinator.com</sub> | 764 | [86](https://news.ycombinator.com/item?id=50798828) |
-| 2 | [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) <sub>teamviewer.com</sub> | 533 | [146](https://news.ycombinator.com/item?id=50793983) |
-| 3 | [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) <sub>jakobmaier.at</sub> | 523 | [170](https://news.ycombinator.com/item?id=50793627) |
-| 4 | [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) <sub>fig.blue</sub> | 483 | [275](https://news.ycombinator.com/item?id=50797510) |
-| 5 | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) <sub>openwall.com</sub> | 470 | [110](https://news.ycombinator.com/item?id=50800677) |
-| 6 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) <sub>news.ycombinator.com</sub> | 444 | [412](https://news.ycombinator.com/item?id=50797973) |
-| 7 | [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) <sub>ft.com</sub> | 330 | [542](https://news.ycombinator.com/item?id=50794287) |
-| 8 | [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap) <sub>vox.com</sub> | 314 | [187](https://news.ycombinator.com/item?id=50797321) |
-| 9 | [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) <sub>cohere.com</sub> | 290 | [97](https://news.ycombinator.com/item?id=50799662) |
-| 10 | [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) <sub>news.ycombinator.com</sub> | 231 | [216](https://news.ycombinator.com/item?id=50796504) |
+| 1 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) <sub>news.ycombinator.com</sub> | 1232 | [153](https://news.ycombinator.com/item?id=50798828) |
+| 2 | [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) <sub>news.ycombinator.com</sub> | 1206 | [193](https://news.ycombinator.com/item?id=50805617) |
+| 3 | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) <sub>openwall.com</sub> | 739 | [167](https://news.ycombinator.com/item?id=50800677) |
+| 4 | [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) <sub>discuss.hashicorp.com</sub> | 665 | [263](https://news.ycombinator.com/item?id=50807594) |
+| 5 | [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888) <sub>twitter.com</sub> | 632 | [607](https://news.ycombinator.com/item?id=50802204) |
+| 6 | [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) <sub>teamviewer.com</sub> | 533 | [146](https://news.ycombinator.com/item?id=50793983) |
+| 7 | [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) <sub>jakobmaier.at</sub> | 523 | [170](https://news.ycombinator.com/item?id=50793627) |
+| 8 | [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) <sub>fig.blue</sub> | 483 | [275](https://news.ycombinator.com/item?id=50797510) |
+| 9 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) <sub>news.ycombinator.com</sub> | 444 | [412](https://news.ycombinator.com/item?id=50797973) |
+| 10 | [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) <sub>techcrunch.com</sub> | 343 | [213](https://news.ycombinator.com/item?id=50803268) |
 <!-- digest:end -->

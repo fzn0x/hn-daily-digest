@@ -1,15 +1,47 @@
 {
   "date": "2026-12-08",
-  "updated_at": "2026-12-08T04:31:27+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-08T18:27:47+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50798828,
       "title": "Thank You HN: Six Years of Mathematics",
       "url": null,
-      "points": 764,
-      "comments": 86,
+      "points": 1232,
+      "comments": 153,
       "by": "susam"
+    },
+    {
+      "id": 50805617,
+      "title": "Ten years ago I asked HN for help",
+      "url": null,
+      "points": 1206,
+      "comments": 193,
+      "by": "throwAwayXYZ69"
+    },
+    {
+      "id": 50800677,
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "points": 739,
+      "comments": 167,
+      "by": "acossta"
+    },
+    {
+      "id": 50807594,
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "points": 665,
+      "comments": 263,
+      "by": "Arqu"
+    },
+    {
+      "id": 50802204,
+      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "points": 632,
+      "comments": 607,
+      "by": "magoghm"
     },
     {
       "id": 50793983,
@@ -36,20 +68,28 @@
       "by": "nathanfig"
     },
     {
-      "id": 50800677,
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "points": 470,
-      "comments": 110,
-      "by": "acossta"
-    },
-    {
       "id": 50797973,
       "title": "Ask HN: Is learning a waste of time?",
       "url": null,
       "points": 444,
       "comments": 412,
       "by": "dylanhouli"
+    },
+    {
+      "id": 50803268,
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "points": 343,
+      "comments": 213,
+      "by": "wglb"
+    },
+    {
+      "id": 50809071,
+      "title": "Donald Knuth, Near the End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "points": 333,
+      "comments": 241,
+      "by": "encyclopedism"
     },
     {
       "id": 50794287,
@@ -68,6 +108,14 @@
       "by": "NaOH"
     },
     {
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "points": 291,
+      "comments": 140,
+      "by": "ollin"
+    },
+    {
       "id": 50799662,
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "url": "https://cohere.com/blog/transcribe-2",
@@ -76,12 +124,36 @@
       "by": "handfuloflight"
     },
     {
+      "id": 50810194,
+      "title": "Record number of downloads and donations for LibreOffice",
+      "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "points": 260,
+      "comments": 68,
+      "by": "speckx"
+    },
+    {
+      "id": 50807349,
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "points": 255,
+      "comments": 173,
+      "by": "DeepLogin"
+    },
+    {
       "id": 50796504,
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": null,
       "points": 231,
       "comments": 216,
       "by": "nonethewiser"
+    },
+    {
+      "id": 50808749,
+      "title": "Ask HN: I'm Burned Out",
+      "url": null,
+      "points": 229,
+      "comments": 142,
+      "by": "allanmacgregor"
     },
     {
       "id": 50799160,
@@ -116,6 +188,30 @@
       "by": "tosh"
     },
     {
+      "id": 50809372,
+      "title": "Updates to R2 Pricing in 2027",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "points": 135,
+      "comments": 65,
+      "by": "esnard"
+    },
+    {
+      "id": 50810882,
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "points": 135,
+      "comments": 60,
+      "by": "iamnothere"
+    },
+    {
+      "id": 50807506,
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "points": 126,
+      "comments": 21,
+      "by": "danybittel"
+    },
+    {
       "id": 50779738,
       "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
@@ -124,12 +220,28 @@
       "by": "luu"
     },
     {
-      "id": 50803268,
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "id": 50809429,
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "points": 112,
+      "comments": 52,
+      "by": "armcat"
+    },
+    {
+      "id": 50812001,
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "points": 106,
+      "comments": 15,
+      "by": "yogthos"
+    },
+    {
+      "id": 50809692,
+      "title": "Anthropic makes first payment in record \u00a31.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
       "points": 100,
-      "comments": 44,
-      "by": "wglb"
+      "comments": 72,
+      "by": "girish_r"
     },
     {
       "id": 50762214,
@@ -156,12 +268,68 @@
       "by": "colinprince"
     },
     {
+      "id": 50775173,
+      "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
+      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
+      "points": 61,
+      "comments": 10,
+      "by": "dbspin"
+    },
+    {
+      "id": 50778436,
+      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "points": 59,
+      "comments": 28,
+      "by": "mheilemann"
+    },
+    {
+      "id": 50729107,
+      "title": "System Settings and its last mile problem",
+      "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
+      "points": 53,
+      "comments": 19,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50779353,
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "points": 52,
+      "comments": 7,
+      "by": "rendx"
+    },
+    {
       "id": 50803387,
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
       "url": "https://zhoujingyu.com/nedo/",
       "points": 50,
       "comments": 2,
       "by": "lnyan"
+    },
+    {
+      "id": 50811152,
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "points": 49,
+      "comments": 6,
+      "by": "toomanyrichies"
+    },
+    {
+      "id": 50810109,
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "points": 48,
+      "comments": 30,
+      "by": "sam"
+    },
+    {
+      "id": 50810899,
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "points": 48,
+      "comments": 15,
+      "by": "vinhnx"
     },
     {
       "id": 50802686,
@@ -180,12 +348,36 @@
       "by": "mtlynch"
     },
     {
+      "id": 50765356,
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "points": 33,
+      "comments": 6,
+      "by": "birdculture"
+    },
+    {
       "id": 50772341,
       "title": "The trouble with five (2007)",
       "url": "https://plus.maths.org/trouble-five",
       "points": 32,
       "comments": 3,
       "by": "vismit2000"
+    },
+    {
+      "id": 50810573,
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "points": 26,
+      "comments": 1,
+      "by": "rafaelc"
+    },
+    {
+      "id": 50811663,
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "points": 24,
+      "comments": 1,
+      "by": "gmays"
     },
     {
       "id": 50802312,
@@ -212,12 +404,28 @@
       "by": "benbreen"
     },
     {
+      "id": 50810537,
+      "title": "Kite Gas/Fuel Ship",
+      "url": "https://www.oceanergy.com/kite-gas-fuel-ship/",
+      "points": 15,
+      "comments": 9,
+      "by": "usrusr"
+    },
+    {
       "id": 50767286,
       "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
       "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
       "points": 8,
       "comments": 4,
       "by": "haunter"
+    },
+    {
+      "id": 50777569,
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "url": "https://github.com/olegantonyan/discfw",
+      "points": 7,
+      "comments": 0,
+      "by": "oleg_antonyan"
     },
     {
       "id": 50802246,
@@ -242,6 +450,14 @@
       "points": 0,
       "comments": 0,
       "by": "thomashlvt"
+    },
+    {
+      "id": 50807128,
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "url": "https://questdb.com/careers/core-database-engineer/",
+      "points": 0,
+      "comments": 0,
+      "by": "nhourcard"
     }
   ]
 }
