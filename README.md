@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-09](archive/2026/12/2026-12-09.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-09 05:49 UTC. **41** days archived.
+Top 10 of 54 stories so far, last updated 2026-12-09 21:07 UTC. **41** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) <sub>blog.google</sub> | 950 | [473](https://news.ycombinator.com/item?id=50810966) |
-| 2 | [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) <sub>lesswrong.com</sub> | 778 | [534](https://news.ycombinator.com/item?id=50809071) |
+| 1 | [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) <sub>lesswrong.com</sub> | 1062 | [664](https://news.ycombinator.com/item?id=50809071) |
+| 2 | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) <sub>blog.google</sub> | 950 | [473](https://news.ycombinator.com/item?id=50810966) |
 | 3 | [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) <sub>discuss.hashicorp.com</sub> | 771 | [331](https://news.ycombinator.com/item?id=50807594) |
 | 4 | [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749) <sub>news.ycombinator.com</sub> | 767 | [420](https://news.ycombinator.com/item?id=50808749) |
 | 5 | [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) <sub>thomasfazi.com</sub> | 743 | [290](https://news.ycombinator.com/item?id=50810882) |
-| 6 | [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) <sub>openrouter.ai</sub> | 392 | [134](https://news.ycombinator.com/item?id=50810899) |
-| 7 | [Vega](https://www.nianticspatial.com/blog/vega) <sub>nianticspatial.com</sub> | 354 | [87](https://news.ycombinator.com/item?id=50813095) |
-| 8 | [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) <sub>science.org</sub> | 323 | [209](https://news.ycombinator.com/item?id=50814491) |
-| 9 | [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) <sub>blog.klabbet.com</sub> | 310 | [309](https://news.ycombinator.com/item?id=50806994) |
-| 10 | [Frank Miller has died](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/) <sub>hollywoodreporter.com</sub> | 286 | [131](https://news.ycombinator.com/item?id=50811152) |
+| 6 | [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) <sub>github.com</sub> | 714 | [205](https://news.ycombinator.com/item?id=50818064) |
+| 7 | [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) <sub>openrouter.ai</sub> | 599 | [193](https://news.ycombinator.com/item?id=50810899) |
+| 8 | [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) <sub>web.eecs.umich.edu</sub> | 481 | [190](https://news.ycombinator.com/item?id=50813672) |
+| 9 | [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907) <sub>twitter.com</sub> | 479 | [1199](https://news.ycombinator.com/item?id=50812260) |
+| 10 | [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) <sub>kodak.com</sub> | 452 | [226](https://news.ycombinator.com/item?id=50818663) |
 <!-- digest:end -->
