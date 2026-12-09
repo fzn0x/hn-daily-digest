@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T05:49:13+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "points": 950,
+      "comments": 473,
+      "by": "ollin"
+    },
+    {
+      "id": 50809071,
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "points": 778,
+      "comments": 534,
+      "by": "encyclopedism"
+    },
+    {
+      "id": 50807594,
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "points": 771,
+      "comments": 331,
+      "by": "Arqu"
+    },
+    {
+      "id": 50808749,
+      "title": "Ask HN: I'm burned out",
+      "url": null,
+      "points": 767,
+      "comments": 420,
+      "by": "allanmacgregor"
+    },
+    {
+      "id": 50810882,
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "points": 743,
+      "comments": 290,
+      "by": "iamnothere"
+    },
+    {
+      "id": 50810899,
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "points": 392,
+      "comments": 134,
+      "by": "vinhnx"
+    },
+    {
+      "id": 50813095,
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "points": 354,
+      "comments": 87,
+      "by": "lnivlac"
+    },
+    {
+      "id": 50814491,
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "points": 323,
+      "comments": 209,
+      "by": "maxall4"
+    },
+    {
+      "id": 50806994,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "points": 310,
+      "comments": 309,
+      "by": "mpweiher"
+    },
+    {
+      "id": 50811152,
+      "title": "Frank Miller has died",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "points": 286,
+      "comments": 131,
+      "by": "toomanyrichies"
+    },
+    {
+      "id": 50813672,
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "points": 282,
+      "comments": 103,
+      "by": "tptacek"
+    },
+    {
+      "id": 50810573,
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "points": 240,
+      "comments": 87,
+      "by": "rafaelc"
+    },
+    {
+      "id": 50816784,
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "points": 206,
+      "comments": 119,
+      "by": "mrkn1"
+    },
+    {
+      "id": 50811663,
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "points": 184,
+      "comments": 113,
+      "by": "gmays"
+    },
+    {
+      "id": 50804628,
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "points": 150,
+      "comments": 61,
+      "by": "samclemens"
+    },
+    {
+      "id": 50800730,
+      "title": "The War Thunder Forum Closure",
+      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "points": 148,
+      "comments": 245,
+      "by": "Doubleguitars"
+    },
+    {
+      "id": 50810109,
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "points": 141,
+      "comments": 112,
+      "by": "sam"
+    },
+    {
+      "id": 50818064,
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "points": 141,
+      "comments": 45,
+      "by": "droidjj"
+    },
+    {
+      "id": 50773150,
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "points": 138,
+      "comments": 98,
+      "by": "Brajeshwar"
+    },
+    {
+      "id": 50811208,
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "points": 138,
+      "comments": 92,
+      "by": "meetpateltech"
+    },
+    {
+      "id": 50745221,
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "points": 134,
+      "comments": 20,
+      "by": "saurabh"
+    },
+    {
+      "id": 50814250,
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "points": 129,
+      "comments": 42,
+      "by": "qainsights"
+    },
+    {
+      "id": 50779353,
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "points": 98,
+      "comments": 19,
+      "by": "rendx"
+    },
+    {
+      "id": 50812260,
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "points": 69,
+      "comments": 105,
+      "by": "tosh"
+    },
+    {
+      "id": 50771154,
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "points": 68,
+      "comments": 10,
+      "by": "tech234a"
+    },
+    {
+      "id": 50765947,
+      "title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
+      "url": "https://melmagazine.com/en-us/story/mudflap-girl",
+      "points": 43,
+      "comments": 14,
+      "by": "NaOH"
+    },
+    {
+      "id": 50780499,
+      "title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
+      "url": "https://saariproject.web.illinois.edu/",
+      "points": 40,
+      "comments": 3,
+      "by": "ayanmitra"
+    },
+    {
+      "id": 50782476,
+      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+      "points": 32,
+      "comments": 2,
+      "by": "bryanrasmussen"
+    },
+    {
+      "id": 50818260,
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "points": 9,
+      "comments": 0,
+      "by": "mr_person"
+    },
+    {
+      "id": 50778583,
+      "title": "Windows Subsystem for macOS",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "points": 5,
+      "comments": 1,
+      "by": "greenchair"
+    }
+  ]
+}

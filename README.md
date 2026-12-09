@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-08](archive/2026/12/2026-12-08.md)
+### Latest: [2026-12-09](archive/2026/12/2026-12-09.md)
 
-Top 10 of 57 stories so far, last updated 2026-12-08 18:27 UTC. **40** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-09 05:49 UTC. **41** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) <sub>news.ycombinator.com</sub> | 1232 | [153](https://news.ycombinator.com/item?id=50798828) |
-| 2 | [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) <sub>news.ycombinator.com</sub> | 1206 | [193](https://news.ycombinator.com/item?id=50805617) |
-| 3 | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) <sub>openwall.com</sub> | 739 | [167](https://news.ycombinator.com/item?id=50800677) |
-| 4 | [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) <sub>discuss.hashicorp.com</sub> | 665 | [263](https://news.ycombinator.com/item?id=50807594) |
-| 5 | [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888) <sub>twitter.com</sub> | 632 | [607](https://news.ycombinator.com/item?id=50802204) |
-| 6 | [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) <sub>teamviewer.com</sub> | 533 | [146](https://news.ycombinator.com/item?id=50793983) |
-| 7 | [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) <sub>jakobmaier.at</sub> | 523 | [170](https://news.ycombinator.com/item?id=50793627) |
-| 8 | [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) <sub>fig.blue</sub> | 483 | [275](https://news.ycombinator.com/item?id=50797510) |
-| 9 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) <sub>news.ycombinator.com</sub> | 444 | [412](https://news.ycombinator.com/item?id=50797973) |
-| 10 | [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) <sub>techcrunch.com</sub> | 343 | [213](https://news.ycombinator.com/item?id=50803268) |
+| 1 | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) <sub>blog.google</sub> | 950 | [473](https://news.ycombinator.com/item?id=50810966) |
+| 2 | [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) <sub>lesswrong.com</sub> | 778 | [534](https://news.ycombinator.com/item?id=50809071) |
+| 3 | [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) <sub>discuss.hashicorp.com</sub> | 771 | [331](https://news.ycombinator.com/item?id=50807594) |
+| 4 | [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749) <sub>news.ycombinator.com</sub> | 767 | [420](https://news.ycombinator.com/item?id=50808749) |
+| 5 | [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) <sub>thomasfazi.com</sub> | 743 | [290](https://news.ycombinator.com/item?id=50810882) |
+| 6 | [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) <sub>openrouter.ai</sub> | 392 | [134](https://news.ycombinator.com/item?id=50810899) |
+| 7 | [Vega](https://www.nianticspatial.com/blog/vega) <sub>nianticspatial.com</sub> | 354 | [87](https://news.ycombinator.com/item?id=50813095) |
+| 8 | [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) <sub>science.org</sub> | 323 | [209](https://news.ycombinator.com/item?id=50814491) |
+| 9 | [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) <sub>blog.klabbet.com</sub> | 310 | [309](https://news.ycombinator.com/item?id=50806994) |
+| 10 | [Frank Miller has died](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/) <sub>hollywoodreporter.com</sub> | 286 | [131](https://news.ycombinator.com/item?id=50811152) |
 <!-- digest:end -->
