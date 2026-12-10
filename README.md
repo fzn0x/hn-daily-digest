@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-09](archive/2026/12/2026-12-09.md)
+### Latest: [2026-12-10](archive/2026/12/2026-12-10.md)
 
-Top 10 of 54 stories so far, last updated 2026-12-09 21:07 UTC. **41** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-10 09:43 UTC. **42** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) <sub>lesswrong.com</sub> | 1062 | [664](https://news.ycombinator.com/item?id=50809071) |
-| 2 | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) <sub>blog.google</sub> | 950 | [473](https://news.ycombinator.com/item?id=50810966) |
-| 3 | [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) <sub>discuss.hashicorp.com</sub> | 771 | [331](https://news.ycombinator.com/item?id=50807594) |
-| 4 | [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749) <sub>news.ycombinator.com</sub> | 767 | [420](https://news.ycombinator.com/item?id=50808749) |
-| 5 | [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) <sub>thomasfazi.com</sub> | 743 | [290](https://news.ycombinator.com/item?id=50810882) |
-| 6 | [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) <sub>github.com</sub> | 714 | [205](https://news.ycombinator.com/item?id=50818064) |
-| 7 | [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) <sub>openrouter.ai</sub> | 599 | [193](https://news.ycombinator.com/item?id=50810899) |
-| 8 | [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) <sub>web.eecs.umich.edu</sub> | 481 | [190](https://news.ycombinator.com/item?id=50813672) |
-| 9 | [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907) <sub>twitter.com</sub> | 479 | [1199](https://news.ycombinator.com/item?id=50812260) |
-| 10 | [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) <sub>kodak.com</sub> | 452 | [226](https://news.ycombinator.com/item?id=50818663) |
+| 1 | [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) <sub>soghoian.net</sub> | 1070 | [419](https://news.ycombinator.com/item?id=50826306) |
+| 2 | [Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197) <sub>twitter.com</sub> | 959 | [526](https://news.ycombinator.com/item?id=50826766) |
+| 3 | [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) <sub>oaklandside.org</sub> | 594 | [281](https://news.ycombinator.com/item?id=50828982) |
+| 4 | [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) <sub>theregister.com</sub> | 565 | [220](https://news.ycombinator.com/item?id=50827884) |
+| 5 | [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) <sub>weightspacelabs.ai</sub> | 551 | [178](https://news.ycombinator.com/item?id=50823377) |
+| 6 | [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) <sub>olo-desktop.com</sub> | 423 | [203](https://news.ycombinator.com/item?id=50829167) |
+| 7 | [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) <sub>news.ycombinator.com</sub> | 364 | [227](https://news.ycombinator.com/item?id=50820868) |
+| 8 | [A bill to provide for federal oversight of frontier AI \[pdf\]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) <sub>sarajacobs.house.gov</sub> | 330 | [221](https://news.ycombinator.com/item?id=50833479) |
+| 9 | [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) <sub>radar.cloudflare.com</sub> | 241 | [97](https://news.ycombinator.com/item?id=50828804) |
+| 10 | [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) <sub>zed.dev</sub> | 239 | [70](https://news.ycombinator.com/item?id=50827147) |
 <!-- digest:end -->
