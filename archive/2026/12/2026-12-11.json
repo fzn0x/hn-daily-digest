@@ -1,8 +1,32 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T05:59:43+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-11T23:39:50+00:00",
+  "snapshots": 2,
   "stories": [
+    {
+      "id": 50852005,
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "points": 1741,
+      "comments": 860,
+      "by": "theorchid"
+    },
+    {
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "points": 933,
+      "comments": 531,
+      "by": "sfkgtbor"
+    },
+    {
+      "id": 50850418,
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "points": 838,
+      "comments": 168,
+      "by": "RachelF"
+    },
     {
       "id": 50843242,
       "title": "Worst Car Rental Ever",
@@ -52,12 +76,44 @@
       "by": "nick007"
     },
     {
+      "id": 50850084,
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "points": 459,
+      "comments": 160,
+      "by": "matteason"
+    },
+    {
+      "id": 50836838,
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "points": 454,
+      "comments": 435,
+      "by": "ftchd"
+    },
+    {
+      "id": 50856761,
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "points": 437,
+      "comments": 212,
+      "by": "g-b-r"
+    },
+    {
       "id": 50847856,
       "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "points": 339,
       "comments": 147,
       "by": "toss1"
+    },
+    {
+      "id": 50852427,
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "points": 316,
+      "comments": 80,
+      "by": "johnwards"
     },
     {
       "id": 50844197,
@@ -76,6 +132,14 @@
       "by": "acossta"
     },
     {
+      "id": 50855390,
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "points": 285,
+      "comments": 226,
+      "by": "tosh"
+    },
+    {
       "id": 50842801,
       "title": "The vulnerability flood is 40 years of technical debt [pdf]",
       "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
@@ -90,6 +154,30 @@
       "points": 272,
       "comments": 106,
       "by": "mooreds"
+    },
+    {
+      "id": 50858627,
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "points": 240,
+      "comments": 66,
+      "by": "rdl"
+    },
+    {
+      "id": 50857365,
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "points": 232,
+      "comments": 45,
+      "by": "sourdecor"
+    },
+    {
+      "id": 50853931,
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "points": 230,
+      "comments": 173,
+      "by": "soheilpro"
     },
     {
       "id": 50843120,
@@ -116,12 +204,44 @@
       "by": "gjvc"
     },
     {
+      "id": 50855968,
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "points": 163,
+      "comments": 36,
+      "by": "mrkn1"
+    },
+    {
+      "id": 50856699,
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "points": 159,
+      "comments": 110,
+      "by": "andreynering"
+    },
+    {
+      "id": 50856392,
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "points": 137,
+      "comments": 48,
+      "by": "gavinray"
+    },
+    {
       "id": 50843600,
       "title": "German restaurant serves up the full grandma experience",
       "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
       "points": 131,
       "comments": 63,
       "by": "NaOH"
+    },
+    {
+      "id": 50859326,
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "points": 126,
+      "comments": 48,
+      "by": "waximabbax"
     },
     {
       "id": 50846306,
@@ -164,6 +284,14 @@
       "by": "stackbutterflow"
     },
     {
+      "id": 50859578,
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "points": 95,
+      "comments": 42,
+      "by": "tilt"
+    },
+    {
       "id": 50846892,
       "title": "Artex: AI autonomous penetration testing system",
       "url": "https://github.com/BaaRai/ARTEX",
@@ -172,12 +300,60 @@
       "by": "lobo_tuerto"
     },
     {
+      "id": 50854365,
+      "title": "Drones that land on live power lines and recharge from the magnetic field",
+      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "points": 86,
+      "comments": 35,
+      "by": "bookofjoe"
+    },
+    {
       "id": 50843262,
       "title": "How Boom Supersonic is building a jet engine from scratch [video]",
       "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
       "points": 84,
       "comments": 81,
       "by": "throwaway2037"
+    },
+    {
+      "id": 50854831,
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": null,
+      "points": 81,
+      "comments": 72,
+      "by": "Hack3r1729"
+    },
+    {
+      "id": 50852616,
+      "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+      "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+      "points": 80,
+      "comments": 6,
+      "by": "acossta"
+    },
+    {
+      "id": 50856949,
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "points": 69,
+      "comments": 22,
+      "by": "thebeardisred"
+    },
+    {
+      "id": 50856305,
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "points": 68,
+      "comments": 46,
+      "by": "ibobev"
+    },
+    {
+      "id": 50823760,
+      "title": "The Oscillating Pendulum Is Bamboozling",
+      "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
+      "points": 65,
+      "comments": 7,
+      "by": "crescit_eundo"
     },
     {
       "id": 50847550,
@@ -204,12 +380,60 @@
       "by": "lxe"
     },
     {
+      "id": 50788801,
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "points": 52,
+      "comments": 62,
+      "by": "duggan"
+    },
+    {
+      "id": 50839235,
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "url": "https://www.isochrone.dk/",
+      "points": 48,
+      "comments": 8,
+      "by": "aubryio"
+    },
+    {
+      "id": 50858350,
+      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+      "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+      "points": 47,
+      "comments": 3,
+      "by": "ishikawa"
+    },
+    {
+      "id": 50859459,
+      "title": "A Kind Thing More People Should Do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "points": 41,
+      "comments": 10,
+      "by": "lioeters"
+    },
+    {
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "points": 33,
+      "comments": 5,
+      "by": "simedw"
+    },
+    {
       "id": 50822150,
       "title": "Building an optical device to set high altitude balloon's camera",
       "url": "https://www.growmesh.io/posts/balloon-camera-focus",
       "points": 29,
       "comments": 4,
       "by": "vinczefarkascso"
+    },
+    {
+      "id": 50859662,
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "points": 26,
+      "comments": 4,
+      "by": "RachelF"
     },
     {
       "id": 50821077,
@@ -228,12 +452,28 @@
       "by": "seg6"
     },
     {
+      "id": 50860362,
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "points": 14,
+      "comments": 1,
+      "by": "amacneil"
+    },
+    {
       "id": 50808510,
       "title": "TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation",
       "url": "https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/",
       "points": 5,
       "comments": 0,
       "by": "Bluestein"
+    },
+    {
+      "id": 50860580,
+      "title": "Cosmopolitan v5.0.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "points": 3,
+      "comments": 0,
+      "by": "rowbin"
     },
     {
       "id": 50844617,
