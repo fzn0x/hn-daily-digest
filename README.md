@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-10](archive/2026/12/2026-12-10.md)
+### Latest: [2026-12-11](archive/2026/12/2026-12-11.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-10 09:43 UTC. **42** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-11 05:59 UTC. **43** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) <sub>soghoian.net</sub> | 1070 | [419](https://news.ycombinator.com/item?id=50826306) |
-| 2 | [Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197) <sub>twitter.com</sub> | 959 | [526](https://news.ycombinator.com/item?id=50826766) |
-| 3 | [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) <sub>oaklandside.org</sub> | 594 | [281](https://news.ycombinator.com/item?id=50828982) |
-| 4 | [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) <sub>theregister.com</sub> | 565 | [220](https://news.ycombinator.com/item?id=50827884) |
-| 5 | [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) <sub>weightspacelabs.ai</sub> | 551 | [178](https://news.ycombinator.com/item?id=50823377) |
-| 6 | [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) <sub>olo-desktop.com</sub> | 423 | [203](https://news.ycombinator.com/item?id=50829167) |
-| 7 | [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) <sub>news.ycombinator.com</sub> | 364 | [227](https://news.ycombinator.com/item?id=50820868) |
-| 8 | [A bill to provide for federal oversight of frontier AI \[pdf\]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) <sub>sarajacobs.house.gov</sub> | 330 | [221](https://news.ycombinator.com/item?id=50833479) |
-| 9 | [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) <sub>radar.cloudflare.com</sub> | 241 | [97](https://news.ycombinator.com/item?id=50828804) |
-| 10 | [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) <sub>zed.dev</sub> | 239 | [70](https://news.ycombinator.com/item?id=50827147) |
+| 1 | [Worst Car Rental Ever](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) <sub>blog.rongarret.info</sub> | 623 | [359](https://news.ycombinator.com/item?id=50843242) |
+| 2 | [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) <sub>blog.dera.page</sub> | 538 | [298](https://news.ycombinator.com/item?id=50843712) |
+| 3 | [Evangelion UI](https://www.ff.bio/ui/evangelion) <sub>ff.bio</sub> | 500 | [107](https://news.ycombinator.com/item?id=50842081) |
+| 4 | [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) <sub>berkeleyside.org</sub> | 492 | [353](https://news.ycombinator.com/item?id=50842022) |
+| 5 | [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) <sub>blog.google</sub> | 470 | [256](https://news.ycombinator.com/item?id=50841026) |
+| 6 | [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) <sub>nickalexander.org</sub> | 464 | [171](https://news.ycombinator.com/item?id=50843521) |
+| 7 | [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](https://twitter.com/franzbruckhoff/status/2130839147124519241) <sub>twitter.com</sub> | 339 | [147](https://news.ycombinator.com/item?id=50847856) |
+| 8 | [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) <sub>jetgirl.art</sub> | 301 | [325](https://news.ycombinator.com/item?id=50844197) |
+| 9 | [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) <sub>deepmind.google</sub> | 285 | [46](https://news.ycombinator.com/item?id=50838361) |
+| 10 | [The vulnerability flood is 40 years of technical debt \[pdf\]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf) <sub>spaf.cerias.purdue.edu</sub> | 280 | [191](https://news.ycombinator.com/item?id=50842801) |
 <!-- digest:end -->
