@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-11](archive/2026/12/2026-12-11.md)
+### Latest: [2026-12-12](archive/2026/12/2026-12-12.md)
 
-Top 10 of 60 stories so far, last updated 2026-12-11 23:39 UTC. **43** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-12 15:33 UTC. **44** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) <sub>impidev.substack.com</sub> | 1741 | [860](https://news.ycombinator.com/item?id=50852005) |
-| 2 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) <sub>openai.com</sub> | 933 | [531](https://news.ycombinator.com/item?id=50857431) |
-| 3 | [OpenFace – A permanent archive for open-source AI models](https://openface.co/) <sub>openface.co</sub> | 838 | [168](https://news.ycombinator.com/item?id=50850418) |
-| 4 | [Worst Car Rental Ever](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) <sub>blog.rongarret.info</sub> | 623 | [359](https://news.ycombinator.com/item?id=50843242) |
-| 5 | [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) <sub>blog.dera.page</sub> | 538 | [298](https://news.ycombinator.com/item?id=50843712) |
-| 6 | [Evangelion UI](https://www.ff.bio/ui/evangelion) <sub>ff.bio</sub> | 500 | [107](https://news.ycombinator.com/item?id=50842081) |
-| 7 | [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) <sub>berkeleyside.org</sub> | 492 | [353](https://news.ycombinator.com/item?id=50842022) |
-| 8 | [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) <sub>blog.google</sub> | 470 | [256](https://news.ycombinator.com/item?id=50841026) |
-| 9 | [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) <sub>nickalexander.org</sub> | 464 | [171](https://news.ycombinator.com/item?id=50843521) |
-| 10 | [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) <sub>eaton-works.com</sub> | 459 | [160](https://news.ycombinator.com/item?id=50850084) |
+| 1 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) <sub>openai.com</sub> | 1595 | [877](https://news.ycombinator.com/item?id=50857431) |
+| 2 | [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) <sub>portablemarkdown.com</sub> | 498 | [224](https://news.ycombinator.com/item?id=50859578) |
+| 3 | [A Statement from Cryptography Researchers](https://cryptography-letter.ai) <sub>cryptography-letter.ai</sub> | 487 | [149](https://news.ycombinator.com/item?id=50852427) |
+| 4 | [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) <sub>asteriskmag.com</sub> | 422 | [96](https://news.ycombinator.com/item?id=50861500) |
+| 5 | [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) <sub>jank-lang.org</sub> | 417 | [77](https://news.ycombinator.com/item?id=50857365) |
+| 6 | [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) <sub>danshapiro.com</sub> | 411 | [123](https://news.ycombinator.com/item?id=50863065) |
+| 7 | [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) <sub>moreisdifferent.blog</sub> | 404 | [111](https://news.ycombinator.com/item?id=50859662) |
+| 8 | [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) <sub>github.com</sub> | 353 | [89](https://news.ycombinator.com/item?id=50860580) |
+| 9 | [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) <sub>simedw.com</sub> | 326 | [81](https://news.ycombinator.com/item?id=50838363) |
+| 10 | [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831) <sub>news.ycombinator.com</sub> | 283 | [122](https://news.ycombinator.com/item?id=50854831) |
 <!-- digest:end -->
