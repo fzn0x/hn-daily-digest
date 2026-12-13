@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-12](archive/2026/12/2026-12-12.md)
+### Latest: [2026-12-13](archive/2026/12/2026-12-13.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-12 15:33 UTC. **44** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-13 06:01 UTC. **45** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) <sub>openai.com</sub> | 1595 | [877](https://news.ycombinator.com/item?id=50857431) |
-| 2 | [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) <sub>portablemarkdown.com</sub> | 498 | [224](https://news.ycombinator.com/item?id=50859578) |
-| 3 | [A Statement from Cryptography Researchers](https://cryptography-letter.ai) <sub>cryptography-letter.ai</sub> | 487 | [149](https://news.ycombinator.com/item?id=50852427) |
-| 4 | [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) <sub>asteriskmag.com</sub> | 422 | [96](https://news.ycombinator.com/item?id=50861500) |
-| 5 | [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) <sub>jank-lang.org</sub> | 417 | [77](https://news.ycombinator.com/item?id=50857365) |
-| 6 | [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) <sub>danshapiro.com</sub> | 411 | [123](https://news.ycombinator.com/item?id=50863065) |
-| 7 | [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) <sub>moreisdifferent.blog</sub> | 404 | [111](https://news.ycombinator.com/item?id=50859662) |
-| 8 | [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) <sub>github.com</sub> | 353 | [89](https://news.ycombinator.com/item?id=50860580) |
-| 9 | [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) <sub>simedw.com</sub> | 326 | [81](https://news.ycombinator.com/item?id=50838363) |
-| 10 | [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831) <sub>news.ycombinator.com</sub> | 283 | [122](https://news.ycombinator.com/item?id=50854831) |
+| 1 | [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) <sub>asteriskmag.com</sub> | 713 | [178](https://news.ycombinator.com/item?id=50861500) |
+| 2 | [The abc conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) <sub>github.com</sub> | 526 | [495](https://news.ycombinator.com/item?id=50867875) |
+| 3 | [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) <sub>science.caseyhandmer.com</sub> | 446 | [205](https://news.ycombinator.com/item?id=50870018) |
+| 4 | [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757) <sub>news.ycombinator.com</sub> | 325 | [394](https://news.ycombinator.com/item?id=50865757) |
+| 5 | [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) <sub>github.com</sub> | 317 | [62](https://news.ycombinator.com/item?id=50867196) |
+| 6 | [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) <sub>openwall.com</sub> | 315 | [91](https://news.ycombinator.com/item?id=50867581) |
+| 7 | [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) <sub>math.mit.edu</sub> | 290 | [151](https://news.ycombinator.com/item?id=50870672) |
+| 8 | [Cat Petting Simulator](https://pet-the-cat.pages.dev/) <sub>pet-the-cat.pages.dev</sub> | 218 | [77](https://news.ycombinator.com/item?id=50869171) |
+| 9 | [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) <sub>home-assistant.io</sub> | 206 | [146](https://news.ycombinator.com/item?id=50867211) |
+| 10 | [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o) <sub>bbc.co.uk</sub> | 191 | [42](https://news.ycombinator.com/item?id=50861722) |
 <!-- digest:end -->
