@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T06:01:16+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-13T21:44:06+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50861500,
@@ -12,6 +12,22 @@
       "by": "jdjxicndkso"
     },
     {
+      "id": 50870018,
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "points": 695,
+      "comments": 313,
+      "by": "momentmaker"
+    },
+    {
+      "id": 50872798,
+      "title": "Ask HN: What are you optimistic about?",
+      "url": null,
+      "points": 558,
+      "comments": 1079,
+      "by": "joddystreet"
+    },
+    {
       "id": 50867875,
       "title": "The abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
@@ -20,12 +36,20 @@
       "by": "asdfologist"
     },
     {
-      "id": 50870018,
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "points": 446,
-      "comments": 205,
-      "by": "momentmaker"
+      "id": 50875702,
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "points": 349,
+      "comments": 197,
+      "by": "sandebert"
+    },
+    {
+      "id": 50874752,
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "points": 343,
+      "comments": 184,
+      "by": "hubraumhugo"
     },
     {
       "id": 50865757,
@@ -34,6 +58,14 @@
       "points": 325,
       "comments": 394,
       "by": "Rocka24"
+    },
+    {
+      "id": 50873078,
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "points": 323,
+      "comments": 228,
+      "by": "rurban"
     },
     {
       "id": 50867196,
@@ -52,12 +84,28 @@
       "by": "throwaway887228"
     },
     {
+      "id": 50876802,
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "points": 304,
+      "comments": 149,
+      "by": "dalvrosa"
+    },
+    {
       "id": 50870672,
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "url": "https://math.mit.edu/~drew/erh/",
       "points": 290,
       "comments": 151,
       "by": "pelican0"
+    },
+    {
+      "id": 50876644,
+      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "points": 251,
+      "comments": 128,
+      "by": "kotrys_bartas"
     },
     {
       "id": 50869171,
@@ -68,6 +116,14 @@
       "by": "cainxinth"
     },
     {
+      "id": 50875205,
+      "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "points": 218,
+      "comments": 102,
+      "by": "giuliomagnifico"
+    },
+    {
       "id": 50867211,
       "title": "Critical security update in Home Assistant 2026.12.2",
       "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
@@ -76,12 +132,52 @@
       "by": "coryalthoff"
     },
     {
+      "id": 50876782,
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "points": 204,
+      "comments": 34,
+      "by": "thepirateface"
+    },
+    {
+      "id": 50879862,
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "points": 202,
+      "comments": 166,
+      "by": "theanonymousone"
+    },
+    {
       "id": 50861722,
       "title": "Acorn Computers co-founder Chris Curry dies aged 80",
       "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
       "points": 191,
       "comments": 42,
       "by": "ninjascotsman"
+    },
+    {
+      "id": 50869724,
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "points": 181,
+      "comments": 40,
+      "by": "xnx"
+    },
+    {
+      "id": 50880229,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "points": 149,
+      "comments": 49,
+      "by": "ADevWithAnIdea"
+    },
+    {
+      "id": 50839932,
+      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "points": 138,
+      "comments": 65,
+      "by": "leephillips"
     },
     {
       "id": 50871734,
@@ -100,6 +196,14 @@
       "by": "sandromaglione"
     },
     {
+      "id": 50877748,
+      "title": "Rust Needs to Decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "points": 114,
+      "comments": 61,
+      "by": "emschwartz"
+    },
+    {
       "id": 50869674,
       "title": "Zinc: An OCaml Bytecode CPU on FPGA",
       "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
@@ -108,12 +212,36 @@
       "by": "UncleOxidant"
     },
     {
+      "id": 50876124,
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "url": null,
+      "points": 110,
+      "comments": 168,
+      "by": "adriancooney"
+    },
+    {
+      "id": 50879762,
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "points": 97,
+      "comments": 62,
+      "by": "pcvetkovski"
+    },
+    {
       "id": 50842627,
       "title": "A Brain Tumor Patient's Journey",
       "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
       "points": 85,
       "comments": 14,
       "by": "sebg"
+    },
+    {
+      "id": 50879674,
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "points": 78,
+      "comments": 39,
+      "by": "Anon84"
     },
     {
       "id": 50869295,
@@ -140,6 +268,30 @@
       "by": "AlexeyBrin"
     },
     {
+      "id": 50839509,
+      "title": "Lap: A Lisp Assembly Program for x86-64",
+      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+      "points": 68,
+      "comments": 13,
+      "by": "nemoniac"
+    },
+    {
+      "id": 50879699,
+      "title": "Consider the Lobster (2004) [pdf]",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "points": 65,
+      "comments": 13,
+      "by": "Rygian"
+    },
+    {
+      "id": 50880426,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": null,
+      "points": 62,
+      "comments": 207,
+      "by": "david927"
+    },
+    {
       "id": 50871717,
       "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
       "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
@@ -148,12 +300,44 @@
       "by": "gmays"
     },
     {
+      "id": 50880412,
+      "title": "Global Azure Outage",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "points": 58,
+      "comments": 6,
+      "by": "bumblehean"
+    },
+    {
       "id": 50870425,
       "title": "Algebraic Independence of Odd Zeta Values [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
       "points": 57,
       "comments": 18,
       "by": "scuppernong"
+    },
+    {
+      "id": 50812187,
+      "title": "An FSK radio on a tiny open-source chip",
+      "url": "https://zerotoasiccourse.com/fsk-radio/",
+      "points": 47,
+      "comments": 3,
+      "by": "hasheddan"
+    },
+    {
+      "id": 50872748,
+      "title": "A guide through civil court for people who show up alone",
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
+      "points": 46,
+      "comments": 4,
+      "by": "mooreds"
+    },
+    {
+      "id": 50878383,
+      "title": "A Language for Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "points": 39,
+      "comments": 14,
+      "by": "Tomte"
     },
     {
       "id": 50872367,
@@ -188,6 +372,14 @@
       "by": "twhughes"
     },
     {
+      "id": 50881180,
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "points": 23,
+      "comments": 3,
+      "by": "subtlemuffins"
+    },
+    {
       "id": 50872481,
       "title": "SSH-only operating system for the Macintosh SE",
       "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
@@ -204,12 +396,28 @@
       "by": "colinprince"
     },
     {
-      "id": 50873078,
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
+      "id": 50839955,
+      "title": "3D Printed Octocontrabass Clarinet [video]",
+      "url": "https://www.youtube.com/watch?v=-MZY_Eo-awA",
+      "points": 19,
+      "comments": 8,
+      "by": "agarv"
+    },
+    {
+      "id": 50880582,
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
       "points": 11,
+      "comments": 2,
+      "by": "oever"
+    },
+    {
+      "id": 50810823,
+      "title": "TldrTLS: TLS in Plain English",
+      "url": "https://tldrtls.com/",
+      "points": 8,
       "comments": 3,
-      "by": "rurban"
+      "by": "vinhnx"
     },
     {
       "id": 50846574,
@@ -236,12 +444,28 @@
       "by": "mooreds"
     },
     {
+      "id": 50881264,
+      "title": "Proof of the Dao De Jing 42 Conjecture",
+      "url": "https://github.com/yuj1r0/dao42",
+      "points": 6,
+      "comments": 0,
+      "by": "simonpure"
+    },
+    {
       "id": 50872955,
       "title": "SciFi Book Awards Browser",
       "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
       "points": 5,
       "comments": 1,
       "by": "ericrosedev"
+    },
+    {
+      "id": 50881178,
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "points": 0,
+      "comments": 0,
+      "by": "rooppal"
     }
   ]
 }

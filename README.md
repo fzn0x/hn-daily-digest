@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-13](archive/2026/12/2026-12-13.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-13 06:01 UTC. **45** days archived.
+Top 10 of 58 stories so far, last updated 2026-12-13 21:44 UTC. **45** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
 | 1 | [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) <sub>asteriskmag.com</sub> | 713 | [178](https://news.ycombinator.com/item?id=50861500) |
-| 2 | [The abc conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) <sub>github.com</sub> | 526 | [495](https://news.ycombinator.com/item?id=50867875) |
-| 3 | [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) <sub>science.caseyhandmer.com</sub> | 446 | [205](https://news.ycombinator.com/item?id=50870018) |
-| 4 | [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757) <sub>news.ycombinator.com</sub> | 325 | [394](https://news.ycombinator.com/item?id=50865757) |
-| 5 | [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) <sub>github.com</sub> | 317 | [62](https://news.ycombinator.com/item?id=50867196) |
-| 6 | [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) <sub>openwall.com</sub> | 315 | [91](https://news.ycombinator.com/item?id=50867581) |
-| 7 | [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) <sub>math.mit.edu</sub> | 290 | [151](https://news.ycombinator.com/item?id=50870672) |
-| 8 | [Cat Petting Simulator](https://pet-the-cat.pages.dev/) <sub>pet-the-cat.pages.dev</sub> | 218 | [77](https://news.ycombinator.com/item?id=50869171) |
-| 9 | [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) <sub>home-assistant.io</sub> | 206 | [146](https://news.ycombinator.com/item?id=50867211) |
-| 10 | [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o) <sub>bbc.co.uk</sub> | 191 | [42](https://news.ycombinator.com/item?id=50861722) |
+| 2 | [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) <sub>science.caseyhandmer.com</sub> | 695 | [313](https://news.ycombinator.com/item?id=50870018) |
+| 3 | [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) <sub>news.ycombinator.com</sub> | 558 | [1079](https://news.ycombinator.com/item?id=50872798) |
+| 4 | [The abc conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) <sub>github.com</sub> | 526 | [495](https://news.ycombinator.com/item?id=50867875) |
+| 5 | [Apple's password reset is offline with error 503](https://iforgot.apple.com/) <sub>iforgot.apple.com</sub> | 349 | [197](https://news.ycombinator.com/item?id=50875702) |
+| 6 | [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/) <sub>adriankrebs.ch</sub> | 343 | [184](https://news.ycombinator.com/item?id=50874752) |
+| 7 | [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757) <sub>news.ycombinator.com</sub> | 325 | [394](https://news.ycombinator.com/item?id=50865757) |
+| 8 | [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) <sub>safe-c-project.github.io</sub> | 323 | [228](https://news.ycombinator.com/item?id=50873078) |
+| 9 | [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) <sub>github.com</sub> | 317 | [62](https://news.ycombinator.com/item?id=50867196) |
+| 10 | [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) <sub>openwall.com</sub> | 315 | [91](https://news.ycombinator.com/item?id=50867581) |
 <!-- digest:end -->
