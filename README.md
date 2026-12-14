@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-13](archive/2026/12/2026-12-13.md)
+### Latest: [2026-12-14](archive/2026/12/2026-12-14.md)
 
-Top 10 of 58 stories so far, last updated 2026-12-13 21:44 UTC. **45** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-14 14:04 UTC. **46** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) <sub>asteriskmag.com</sub> | 713 | [178](https://news.ycombinator.com/item?id=50861500) |
-| 2 | [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) <sub>science.caseyhandmer.com</sub> | 695 | [313](https://news.ycombinator.com/item?id=50870018) |
-| 3 | [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) <sub>news.ycombinator.com</sub> | 558 | [1079](https://news.ycombinator.com/item?id=50872798) |
-| 4 | [The abc conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) <sub>github.com</sub> | 526 | [495](https://news.ycombinator.com/item?id=50867875) |
-| 5 | [Apple's password reset is offline with error 503](https://iforgot.apple.com/) <sub>iforgot.apple.com</sub> | 349 | [197](https://news.ycombinator.com/item?id=50875702) |
-| 6 | [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/) <sub>adriankrebs.ch</sub> | 343 | [184](https://news.ycombinator.com/item?id=50874752) |
-| 7 | [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757) <sub>news.ycombinator.com</sub> | 325 | [394](https://news.ycombinator.com/item?id=50865757) |
-| 8 | [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) <sub>safe-c-project.github.io</sub> | 323 | [228](https://news.ycombinator.com/item?id=50873078) |
-| 9 | [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) <sub>github.com</sub> | 317 | [62](https://news.ycombinator.com/item?id=50867196) |
-| 10 | [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) <sub>openwall.com</sub> | 315 | [91](https://news.ycombinator.com/item?id=50867581) |
+| 1 | [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) <sub>gravitylinux.org</sub> | 622 | [298](https://news.ycombinator.com/item?id=50880229) |
+| 2 | [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/) <sub>tadhglewis.dev</sub> | 597 | [81](https://news.ycombinator.com/item?id=50888574) |
+| 3 | [First steps on a new server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) <sub>david.alvarezrosa.com</sub> | 580 | [276](https://news.ycombinator.com/item?id=50876802) |
+| 4 | [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/) <sub>vurt.org</sub> | 539 | [142](https://news.ycombinator.com/item?id=50882876) |
+| 5 | [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) <sub>api-docs.deepseek.com</sub> | 424 | [196](https://news.ycombinator.com/item?id=50889013) |
+| 6 | [Ask HN: Best podcasts of 2026?](https://news.ycombinator.com/item?id=50876124) <sub>news.ycombinator.com</sub> | 415 | [466](https://news.ycombinator.com/item?id=50876124) |
+| 7 | [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth) <sub>thedrive.com</sub> | 409 | [180](https://news.ycombinator.com/item?id=50839932) |
+| 8 | [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/) <sub>quesma.com</sub> | 396 | [156](https://news.ycombinator.com/item?id=50876644) |
+| 9 | [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) <sub>news.ycombinator.com</sub> | 333 | [1091](https://news.ycombinator.com/item?id=50880426) |
+| 10 | [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/) <sub>blog.google</sub> | 259 | [182](https://news.ycombinator.com/item?id=50879762) |
 <!-- digest:end -->

@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T14:04:56+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50880229,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "points": 622,
+      "comments": 298,
+      "by": "ADevWithAnIdea"
+    },
+    {
+      "id": 50888574,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "points": 597,
+      "comments": 81,
+      "by": "tadhglewis"
+    },
+    {
+      "id": 50876802,
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "points": 580,
+      "comments": 276,
+      "by": "dalvrosa"
+    },
+    {
+      "id": 50882876,
+      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "points": 539,
+      "comments": 142,
+      "by": "lumpa"
+    },
+    {
+      "id": 50889013,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "points": 424,
+      "comments": 196,
+      "by": "dares2573"
+    },
+    {
+      "id": 50876124,
+      "title": "Ask HN: Best podcasts of 2026?",
+      "url": null,
+      "points": 415,
+      "comments": 466,
+      "by": "adriancooney"
+    },
+    {
+      "id": 50839932,
+      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "points": 409,
+      "comments": 180,
+      "by": "leephillips"
+    },
+    {
+      "id": 50876644,
+      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "points": 396,
+      "comments": 156,
+      "by": "kotrys_bartas"
+    },
+    {
+      "id": 50880426,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": null,
+      "points": 333,
+      "comments": 1091,
+      "by": "david927"
+    },
+    {
+      "id": 50879762,
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "points": 259,
+      "comments": 182,
+      "by": "pcvetkovski"
+    },
+    {
+      "id": 50872677,
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "points": 258,
+      "comments": 190,
+      "by": "romania1"
+    },
+    {
+      "id": 50851402,
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "points": 210,
+      "comments": 143,
+      "by": "vintagedave"
+    },
+    {
+      "id": 50881180,
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "points": 207,
+      "comments": 94,
+      "by": "subtlemuffins"
+    },
+    {
+      "id": 50872748,
+      "title": "A guide through civil court for people who show up alone",
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
+      "points": 201,
+      "comments": 59,
+      "by": "mooreds"
+    },
+    {
+      "id": 50888073,
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "points": 157,
+      "comments": 81,
+      "by": "paulgdp"
+    },
+    {
+      "id": 50854572,
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "points": 141,
+      "comments": 88,
+      "by": "tommygamedev"
+    },
+    {
+      "id": 50883376,
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "points": 130,
+      "comments": 36,
+      "by": "dherbst"
+    },
+    {
+      "id": 50883499,
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "url": "https://colo.to/vtv.html",
+      "points": 103,
+      "comments": 14,
+      "by": "Eric_Gullichsen"
+    },
+    {
+      "id": 50788156,
+      "title": "Slatedb, Etcd in Rust",
+      "url": "https://github.com/slatedb/slatedb",
+      "points": 95,
+      "comments": 20,
+      "by": "jinqueeny"
+    },
+    {
+      "id": 50843049,
+      "title": "Cryptography for normies \u2013 A brief primer on keys, tactics, and threats",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "points": 76,
+      "comments": 24,
+      "by": "aghuang"
+    },
+    {
+      "id": 50888384,
+      "title": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "points": 57,
+      "comments": 13,
+      "by": "PortableCode"
+    },
+    {
+      "id": 50853562,
+      "title": "Loading the Dice in SQLite",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "points": 46,
+      "comments": 4,
+      "by": "otoolep"
+    },
+    {
+      "id": 50806711,
+      "title": "Interoperable Context",
+      "url": "https://interoperable-context.org/en/letter",
+      "points": 37,
+      "comments": 7,
+      "by": "trueduke"
+    },
+    {
+      "id": 50848756,
+      "title": "New Written Message from Helen Keller Found in Montana",
+      "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
+      "points": 35,
+      "comments": 5,
+      "by": "DANmode"
+    },
+    {
+      "id": 50852820,
+      "title": "Soddy's Hexlet",
+      "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
+      "points": 32,
+      "comments": 0,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50888820,
+      "title": "Show HN: Clackety \u2013 Mechanical keyboard sounds for the web",
+      "url": "https://clackety.hunvreus.workers.dev/",
+      "points": 22,
+      "comments": 9,
+      "by": "hunvreus"
+    },
+    {
+      "id": 50806872,
+      "title": "Strudel Flow: a flow-based musical sequencer",
+      "url": "https://xyflow.com/strudel-flow",
+      "points": 21,
+      "comments": 5,
+      "by": "mustardgreen"
+    },
+    {
+      "id": 50888828,
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "points": 19,
+      "comments": 15,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50889233,
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "points": 19,
+      "comments": 4,
+      "by": "Atreiden"
+    },
+    {
+      "id": 50889875,
+      "title": "Falsehoods programmers believe about fonts (2018)",
+      "url": "https://github.com/RoelN/Font-Falsehoods",
+      "points": 5,
+      "comments": 2,
+      "by": "robin_reala"
+    }
+  ]
+}
