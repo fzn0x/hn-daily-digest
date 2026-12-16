@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T06:01:23+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50906571,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "points": 1988,
+      "comments": 1028,
+      "by": "edent"
+    },
+    {
+      "id": 50909348,
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "points": 734,
+      "comments": 277,
+      "by": "aghuang"
+    },
+    {
+      "id": 50913048,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "points": 605,
+      "comments": 235,
+      "by": "blueSky1989"
+    },
+    {
+      "id": 50912948,
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "points": 439,
+      "comments": 92,
+      "by": "zdw"
+    },
+    {
+      "id": 50905666,
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "points": 381,
+      "comments": 134,
+      "by": "technics256"
+    },
+    {
+      "id": 50910525,
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "points": 358,
+      "comments": 102,
+      "by": "sklargh"
+    },
+    {
+      "id": 50911482,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "points": 324,
+      "comments": 94,
+      "by": "ravenical"
+    },
+    {
+      "id": 50908326,
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": null,
+      "points": 298,
+      "comments": 251,
+      "by": "ex-aws-dude"
+    },
+    {
+      "id": 50906148,
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "points": 230,
+      "comments": 41,
+      "by": "ksec"
+    },
+    {
+      "id": 50906767,
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "points": 188,
+      "comments": 113,
+      "by": "jo3_l"
+    },
+    {
+      "id": 50872035,
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "points": 163,
+      "comments": 117,
+      "by": "bookofjoe"
+    },
+    {
+      "id": 50907779,
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "points": 160,
+      "comments": 49,
+      "by": "rfgplk"
+    },
+    {
+      "id": 50911359,
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "points": 159,
+      "comments": 200,
+      "by": "syntheticheart"
+    },
+    {
+      "id": 50906026,
+      "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "points": 142,
+      "comments": 34,
+      "by": "cleett"
+    },
+    {
+      "id": 50906969,
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "points": 125,
+      "comments": 83,
+      "by": "tosh"
+    },
+    {
+      "id": 50905886,
+      "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+      "url": null,
+      "points": 114,
+      "comments": 54,
+      "by": "windsor"
+    },
+    {
+      "id": 50901760,
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "points": 96,
+      "comments": 176,
+      "by": "1659447091"
+    },
+    {
+      "id": 50914441,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "points": 94,
+      "comments": 59,
+      "by": "notfried"
+    },
+    {
+      "id": 50908817,
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "points": 91,
+      "comments": 91,
+      "by": "aanet"
+    },
+    {
+      "id": 50910904,
+      "title": "Statement on Blacklight Findings",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "points": 91,
+      "comments": 24,
+      "by": "nradov"
+    },
+    {
+      "id": 50913660,
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "points": 86,
+      "comments": 30,
+      "by": "fzliu"
+    },
+    {
+      "id": 50912733,
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "points": 84,
+      "comments": 66,
+      "by": "brandonb"
+    },
+    {
+      "id": 50914597,
+      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "points": 80,
+      "comments": 51,
+      "by": "mooreds"
+    },
+    {
+      "id": 50877143,
+      "title": "I found a bird in Gaussian primes",
+      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "points": 77,
+      "comments": 9,
+      "by": "garyrob"
+    },
+    {
+      "id": 50915069,
+      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "points": 35,
+      "comments": 19,
+      "by": "SLHamlet"
+    },
+    {
+      "id": 50873534,
+      "title": "Reverse Engineering an USB mouse (2024)",
+      "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+      "points": 24,
+      "comments": 7,
+      "by": "germanrabbit"
+    },
+    {
+      "id": 50900295,
+      "title": "The 'magical' Shell history: Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "points": 21,
+      "comments": 2,
+      "by": "ankitg12"
+    },
+    {
+      "id": 50914594,
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "points": 15,
+      "comments": 4,
+      "by": "vedanshbhartia"
+    },
+    {
+      "id": 50914988,
+      "title": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "points": 11,
+      "comments": 1,
+      "by": "1sairajbalaji"
+    },
+    {
+      "id": 50854560,
+      "title": "Grow in the Dark",
+      "url": "https://ambrook.com/offrange/environment/grow-in-the-dark",
+      "points": 6,
+      "comments": 1,
+      "by": "surprisetalk"
+    }
+  ]
+}

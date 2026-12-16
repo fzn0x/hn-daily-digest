@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-15](archive/2026/12/2026-12-15.md)
+### Latest: [2026-12-16](archive/2026/12/2026-12-16.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-15 12:04 UTC. **47** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-16 06:01 UTC. **48** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) <sub>api-docs.deepseek.com</sub> | 2209 | [932](https://news.ycombinator.com/item?id=50889013) |
-| 2 | [Skydive](https://openai.com/index/meet-skydive/) <sub>openai.com</sub> | 1470 | [1245](https://news.ycombinator.com/item?id=50895017) |
-| 3 | [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214) <sub>arm.jonpalmisc.com</sub> | 837 | [96](https://news.ycombinator.com/item?id=50894458) |
-| 4 | [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) <sub>simonwillison.net</sub> | 681 | [305](https://news.ycombinator.com/item?id=50899404) |
-| 5 | [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com) <sub>status.hashicorp.com</sub> | 654 | [401](https://news.ycombinator.com/item?id=50889233) |
-| 6 | [Gemini Agent](https://gemini.google/overview/agent/) <sub>gemini.google</sub> | 555 | [267](https://news.ycombinator.com/item?id=50893169) |
-| 7 | [No home](https://ethanmarcotte.com/wrote/no-home/) <sub>ethanmarcotte.com</sub> | 463 | [176](https://news.ycombinator.com/item?id=50894248) |
-| 8 | [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801) <sub>rfd.shared.oxide.computer</sub> | 398 | [123](https://news.ycombinator.com/item?id=50895419) |
-| 9 | [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/) <sub>nee.lv</sub> | 364 | [156](https://news.ycombinator.com/item?id=50893962) |
-| 10 | [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor) <sub>github.com</sub> | 357 | [107](https://news.ycombinator.com/item?id=50896804) |
+| 1 | [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) <sub>github.com</sub> | 1988 | [1028](https://news.ycombinator.com/item?id=50906571) |
+| 2 | [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) <sub>blog.comma.ai</sub> | 734 | [277](https://news.ycombinator.com/item?id=50909348) |
+| 3 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) <sub>openintelligence.foundation</sub> | 605 | [235](https://news.ycombinator.com/item?id=50913048) |
+| 4 | [Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74) <sub>youtube.com</sub> | 439 | [92](https://news.ycombinator.com/item?id=50912948) |
+| 5 | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) <sub>go.dev</sub> | 381 | [134](https://news.ycombinator.com/item?id=50905666) |
+| 6 | [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) <sub>health100.com</sub> | 358 | [102](https://news.ycombinator.com/item?id=50910525) |
+| 7 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) <sub>blog.google</sub> | 324 | [94](https://news.ycombinator.com/item?id=50911482) |
+| 8 | [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326) <sub>news.ycombinator.com</sub> | 298 | [251](https://news.ycombinator.com/item?id=50908326) |
+| 9 | [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby) <sub>github.com</sub> | 230 | [41](https://news.ycombinator.com/item?id=50906148) |
+| 10 | [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) <sub>jo3-l.dev</sub> | 188 | [113](https://news.ycombinator.com/item?id=50906767) |
 <!-- digest:end -->
