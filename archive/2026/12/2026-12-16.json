@@ -1,23 +1,31 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T06:01:23+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-16T17:21:57+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50906571,
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "points": 1988,
-      "comments": 1028,
+      "points": 2434,
+      "comments": 1215,
       "by": "edent"
     },
     {
       "id": 50909348,
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "points": 734,
-      "comments": 277,
+      "points": 1049,
+      "comments": 391,
       "by": "aghuang"
+    },
+    {
+      "id": 50912948,
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "points": 937,
+      "comments": 291,
+      "by": "zdw"
     },
     {
       "id": 50913048,
@@ -28,12 +36,36 @@
       "by": "blueSky1989"
     },
     {
-      "id": 50912948,
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "points": 439,
-      "comments": 92,
-      "by": "zdw"
+      "id": 50915069,
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "points": 579,
+      "comments": 430,
+      "by": "SLHamlet"
+    },
+    {
+      "id": 50911482,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "points": 560,
+      "comments": 165,
+      "by": "ravenical"
+    },
+    {
+      "id": 50914441,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "points": 407,
+      "comments": 249,
+      "by": "notfried"
+    },
+    {
+      "id": 50910525,
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "points": 396,
+      "comments": 112,
+      "by": "sklargh"
     },
     {
       "id": 50905666,
@@ -44,20 +76,20 @@
       "by": "technics256"
     },
     {
-      "id": 50910525,
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "points": 358,
-      "comments": 102,
-      "by": "sklargh"
+      "id": 50917360,
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "points": 351,
+      "comments": 72,
+      "by": "Ericuka"
     },
     {
-      "id": 50911482,
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "points": 324,
-      "comments": 94,
-      "by": "ravenical"
+      "id": 50918608,
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "points": 350,
+      "comments": 315,
+      "by": "haebom"
     },
     {
       "id": 50908326,
@@ -68,6 +100,14 @@
       "by": "ex-aws-dude"
     },
     {
+      "id": 50916849,
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "points": 274,
+      "comments": 173,
+      "by": "nephihaha"
+    },
+    {
       "id": 50906148,
       "title": "ZRuby: A Ruby Implementation in Zig",
       "url": "https://github.com/tenderlove/zruby",
@@ -76,12 +116,68 @@
       "by": "ksec"
     },
     {
+      "id": 50914594,
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "points": 214,
+      "comments": 85,
+      "by": "vedanshbhartia"
+    },
+    {
+      "id": 50921547,
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "points": 213,
+      "comments": 96,
+      "by": "acossta"
+    },
+    {
+      "id": 50912733,
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "points": 192,
+      "comments": 114,
+      "by": "brandonb"
+    },
+    {
+      "id": 50920167,
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "points": 191,
+      "comments": 70,
+      "by": "frizlab"
+    },
+    {
       "id": 50906767,
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "points": 188,
       "comments": 113,
       "by": "jo3_l"
+    },
+    {
+      "id": 50918356,
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "points": 186,
+      "comments": 75,
+      "by": "reimertz"
+    },
+    {
+      "id": 50921426,
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "points": 178,
+      "comments": 48,
+      "by": "malshe"
+    },
+    {
+      "id": 50873515,
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "points": 171,
+      "comments": 52,
+      "by": "vismit2000"
     },
     {
       "id": 50872035,
@@ -116,12 +212,36 @@
       "by": "cleett"
     },
     {
+      "id": 50920909,
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "points": 135,
+      "comments": 42,
+      "by": "alfanick"
+    },
+    {
+      "id": 50919789,
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "points": 129,
+      "comments": 43,
+      "by": "mfrw"
+    },
+    {
       "id": 50906969,
       "title": "Sprites 2",
       "url": "https://docs.fly.io/sprites/sprites-2/overview",
       "points": 125,
       "comments": 83,
       "by": "tosh"
+    },
+    {
+      "id": 50880194,
+      "title": "New Number Theory Results",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "points": 115,
+      "comments": 38,
+      "by": "mathgenius"
     },
     {
       "id": 50905886,
@@ -140,14 +260,6 @@
       "by": "1659447091"
     },
     {
-      "id": 50914441,
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "points": 94,
-      "comments": 59,
-      "by": "notfried"
-    },
-    {
       "id": 50908817,
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
@@ -164,20 +276,20 @@
       "by": "nradov"
     },
     {
+      "id": 50917420,
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "points": 90,
+      "comments": 25,
+      "by": "meysamazad"
+    },
+    {
       "id": 50913660,
       "title": "Way faster lossless compression with LLMs",
       "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "points": 86,
       "comments": 30,
       "by": "fzliu"
-    },
-    {
-      "id": 50912733,
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "points": 84,
-      "comments": 66,
-      "by": "brandonb"
     },
     {
       "id": 50914597,
@@ -196,12 +308,60 @@
       "by": "garyrob"
     },
     {
-      "id": 50915069,
-      "title": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "points": 35,
-      "comments": 19,
-      "by": "SLHamlet"
+      "id": 50921788,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "points": 65,
+      "comments": 25,
+      "by": "deroe"
+    },
+    {
+      "id": 50874877,
+      "title": "Mapping my living room with a toy drone",
+      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+      "points": 65,
+      "comments": 11,
+      "by": "Marlinski"
+    },
+    {
+      "id": 50919046,
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "points": 56,
+      "comments": 35,
+      "by": "notfried"
+    },
+    {
+      "id": 50921838,
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "points": 41,
+      "comments": 41,
+      "by": "speckx"
+    },
+    {
+      "id": 50887950,
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+      "points": 27,
+      "comments": 7,
+      "by": "rbanffy"
+    },
+    {
+      "id": 50874729,
+      "title": "Path to Flying FPV Quads",
+      "url": "https://spaq.in/blog/pov-fpv-path",
+      "points": 26,
+      "comments": 14,
+      "by": "jgrodziski"
+    },
+    {
+      "id": 50890734,
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+      "points": 26,
+      "comments": 5,
+      "by": "helsinkiandrew"
     },
     {
       "id": 50873534,
@@ -212,20 +372,20 @@
       "by": "germanrabbit"
     },
     {
+      "id": 50910889,
+      "title": "Computing an inverse modulo a power of two",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "points": 22,
+      "comments": 5,
+      "by": "g0xA52A2A"
+    },
+    {
       "id": 50900295,
       "title": "The 'magical' Shell history: Atuin",
       "url": "https://swissmakers.ch/en/shell-history-atuin/",
       "points": 21,
       "comments": 2,
       "by": "ankitg12"
-    },
-    {
-      "id": 50914594,
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "points": 15,
-      "comments": 4,
-      "by": "vedanshbhartia"
     },
     {
       "id": 50914988,
@@ -242,6 +402,14 @@
       "points": 6,
       "comments": 1,
       "by": "surprisetalk"
+    },
+    {
+      "id": 50922351,
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "points": 0,
+      "comments": 0,
+      "by": "brianjkim21"
     }
   ]
 }
