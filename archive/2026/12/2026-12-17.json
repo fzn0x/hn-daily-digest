@@ -1,71 +1,95 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T06:51:23+00:00",
-  "snapshots": 2,
+  "updated_at": "2026-12-17T13:11:49+00:00",
+  "snapshots": 3,
   "stories": [
     {
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "points": 2833,
-      "comments": 691,
+      "points": 3442,
+      "comments": 846,
       "by": "jarboot"
     },
     {
       "id": 50927980,
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "url": null,
-      "points": 1135,
-      "comments": 446,
+      "points": 1864,
+      "comments": 727,
       "by": "slopinthebag"
     },
     {
       "id": 50925154,
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "points": 981,
-      "comments": 274,
+      "points": 1391,
+      "comments": 382,
       "by": "todsacerdoti"
     },
     {
       "id": 50921547,
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "points": 676,
-      "comments": 312,
+      "points": 720,
+      "comments": 328,
       "by": "acossta"
+    },
+    {
+      "id": 50926931,
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "points": 551,
+      "comments": 117,
+      "by": "sdko"
     },
     {
       "id": 50920909,
       "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "points": 484,
-      "comments": 121,
+      "points": 542,
+      "comments": 142,
       "by": "alfanick"
-    },
-    {
-      "id": 50921788,
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "points": 479,
-      "comments": 357,
-      "by": "deroe"
-    },
-    {
-      "id": 50920167,
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "points": 461,
-      "comments": 216,
-      "by": "frizlab"
     },
     {
       "id": 50921804,
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "points": 453,
-      "comments": 196,
+      "points": 538,
+      "comments": 224,
       "by": "eigenBasis"
+    },
+    {
+      "id": 50921788,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "points": 516,
+      "comments": 385,
+      "by": "deroe"
+    },
+    {
+      "id": 50924548,
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "points": 507,
+      "comments": 136,
+      "by": "MrFinch"
+    },
+    {
+      "id": 50928210,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "points": 496,
+      "comments": 196,
+      "by": "MarcScott"
+    },
+    {
+      "id": 50920167,
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "points": 491,
+      "comments": 241,
+      "by": "frizlab"
     },
     {
       "id": 50917360,
@@ -76,44 +100,36 @@
       "by": "Ericuka"
     },
     {
-      "id": 50924548,
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "points": 409,
-      "comments": 119,
-      "by": "MrFinch"
-    },
-    {
       "id": 50923985,
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "points": 328,
-      "comments": 85,
+      "points": 388,
+      "comments": 97,
       "by": "wondersky"
     },
     {
-      "id": 50926931,
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "points": 309,
-      "comments": 43,
-      "by": "sdko"
-    },
-    {
-      "id": 50928210,
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "points": 301,
-      "comments": 108,
-      "by": "MarcScott"
+      "id": 50927560,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "points": 349,
+      "comments": 93,
+      "by": "pmandelstein"
     },
     {
       "id": 50925298,
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "points": 284,
-      "comments": 111,
+      "points": 331,
+      "comments": 121,
       "by": "acossta"
+    },
+    {
+      "id": 50925121,
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "points": 318,
+      "comments": 194,
+      "by": "xd"
     },
     {
       "id": 50918356,
@@ -124,20 +140,28 @@
       "by": "reimertz"
     },
     {
-      "id": 50927560,
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "points": 244,
-      "comments": 51,
-      "by": "pmandelstein"
+      "id": 50933107,
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": null,
+      "points": 267,
+      "comments": 106,
+      "by": "busssard"
     },
     {
-      "id": 50925121,
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "points": 210,
-      "comments": 126,
-      "by": "xd"
+      "id": 50921498,
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "points": 251,
+      "comments": 75,
+      "by": "skimberk1"
+    },
+    {
+      "id": 50928992,
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "points": 226,
+      "comments": 61,
+      "by": "wondersky"
     },
     {
       "id": 50919789,
@@ -148,6 +172,14 @@
       "by": "mfrw"
     },
     {
+      "id": 50925648,
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "points": 202,
+      "comments": 83,
+      "by": "nthypes"
+    },
+    {
       "id": 50930674,
       "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
       "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
@@ -156,20 +188,12 @@
       "by": "sega_sai"
     },
     {
-      "id": 50921498,
-      "title": "What's using all my System Data on iOS?",
-      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "points": 172,
-      "comments": 59,
-      "by": "skimberk1"
-    },
-    {
-      "id": 50925648,
-      "title": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "points": 171,
-      "comments": 75,
-      "by": "nthypes"
+      "id": 50877720,
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "points": 169,
+      "comments": 38,
+      "by": "antononcube"
     },
     {
       "id": 50925118,
@@ -196,6 +220,14 @@
       "by": "zdw"
     },
     {
+      "id": 50900902,
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "points": 153,
+      "comments": 44,
+      "by": "kev009"
+    },
+    {
       "id": 50924467,
       "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
@@ -204,12 +236,20 @@
       "by": "throwway262515"
     },
     {
-      "id": 50928992,
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "points": 129,
-      "comments": 20,
-      "by": "wondersky"
+      "id": 50866380,
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "points": 121,
+      "comments": 18,
+      "by": "Ariarule"
+    },
+    {
+      "id": 50867238,
+      "title": "One of the largest crab aggregations ever recorded [video]",
+      "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+      "points": 117,
+      "comments": 40,
+      "by": "neom"
     },
     {
       "id": 50897442,
@@ -220,20 +260,28 @@
       "by": "xavdid"
     },
     {
+      "id": 50929378,
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "points": 102,
+      "comments": 36,
+      "by": "zeristor"
+    },
+    {
+      "id": 50933620,
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "url": null,
+      "points": 99,
+      "comments": 125,
+      "by": "bibabaloo"
+    },
+    {
       "id": 50890124,
       "title": "Pixel Art for an Incompetent Artist",
       "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
       "points": 76,
       "comments": 38,
       "by": "lawn"
-    },
-    {
-      "id": 50867238,
-      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
-      "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
-      "points": 69,
-      "comments": 14,
-      "by": "neom"
     },
     {
       "id": 50927987,
@@ -244,20 +292,20 @@
       "by": "caminanteblanco"
     },
     {
-      "id": 50929378,
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-      "points": 58,
-      "comments": 14,
-      "by": "zeristor"
-    },
-    {
       "id": 50869337,
       "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
       "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
       "points": 40,
       "comments": 17,
       "by": "thunderbong"
+    },
+    {
+      "id": 50901811,
+      "title": "Bach and the Musical M\u00f6bius Strip",
+      "url": "https://plus.maths.org/topology-music-m-bius-strip",
+      "points": 39,
+      "comments": 9,
+      "by": "vismit2000"
     },
     {
       "id": 50924795,
@@ -276,20 +324,20 @@
       "by": "jonbaer"
     },
     {
-      "id": 50900902,
-      "title": "FreeBSD 15.2 Release",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "points": 30,
-      "comments": 2,
-      "by": "kev009"
-    },
-    {
       "id": 50885457,
       "title": "Rilke in Spain and the Spirit World",
       "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
       "points": 30,
       "comments": 1,
       "by": "Letterui"
+    },
+    {
+      "id": 50934184,
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+      "points": 26,
+      "comments": 13,
+      "by": "crivabene"
     },
     {
       "id": 50919927,
@@ -308,6 +356,22 @@
       "by": "yeetosaurusrex"
     },
     {
+      "id": 50932698,
+      "title": "The case of the bug that caused network cards to catch fire",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "points": 18,
+      "comments": 3,
+      "by": "tybulewicz"
+    },
+    {
+      "id": 50873453,
+      "title": "An Olive Harvest in England",
+      "url": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
+      "points": 16,
+      "comments": 9,
+      "by": "helsinkiandrew"
+    },
+    {
       "id": 50925475,
       "title": "Evaluating AI agents on open-ended computer architecture design",
       "url": "https://arxiv.org/abs/2612.21142",
@@ -316,20 +380,20 @@
       "by": "wangbr145"
     },
     {
+      "id": 50903708,
+      "title": "A place to find type samples from non-Latin scripts",
+      "url": "https://www.w3.org/International/type-samples/",
+      "points": 8,
+      "comments": 0,
+      "by": "xfq"
+    },
+    {
       "id": 50931374,
       "title": "Reflections on Xkcd's \"Internet Friends\"",
       "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
       "points": 7,
       "comments": 1,
       "by": "standingpad"
-    },
-    {
-      "id": 50866380,
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "points": 7,
-      "comments": 0,
-      "by": "Ariarule"
     },
     {
       "id": 50922351,
