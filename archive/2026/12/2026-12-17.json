@@ -1,31 +1,71 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T00:06:39+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-17T06:51:23+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50924202,
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "points": 2058,
-      "comments": 469,
+      "points": 2833,
+      "comments": 691,
       "by": "jarboot"
+    },
+    {
+      "id": 50927980,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": null,
+      "points": 1135,
+      "comments": 446,
+      "by": "slopinthebag"
+    },
+    {
+      "id": 50925154,
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "points": 981,
+      "comments": 274,
+      "by": "todsacerdoti"
     },
     {
       "id": 50921547,
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "points": 622,
-      "comments": 296,
+      "points": 676,
+      "comments": 312,
       "by": "acossta"
     },
     {
-      "id": 50925154,
-      "title": "Own Your Phone Initiative",
-      "url": "https://www.ownyourphone.org/",
-      "points": 568,
-      "comments": 186,
-      "by": "todsacerdoti"
+      "id": 50920909,
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "points": 484,
+      "comments": 121,
+      "by": "alfanick"
+    },
+    {
+      "id": 50921788,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "points": 479,
+      "comments": 357,
+      "by": "deroe"
+    },
+    {
+      "id": 50920167,
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "points": 461,
+      "comments": 216,
+      "by": "frizlab"
+    },
+    {
+      "id": 50921804,
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "points": 453,
+      "comments": 196,
+      "by": "eigenBasis"
     },
     {
       "id": 50917360,
@@ -36,44 +76,44 @@
       "by": "Ericuka"
     },
     {
-      "id": 50920909,
-      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "points": 413,
-      "comments": 106,
-      "by": "alfanick"
-    },
-    {
-      "id": 50920167,
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "points": 405,
-      "comments": 187,
-      "by": "frizlab"
-    },
-    {
-      "id": 50921788,
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "points": 396,
-      "comments": 306,
-      "by": "deroe"
-    },
-    {
-      "id": 50921804,
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "points": 339,
-      "comments": 155,
-      "by": "eigenBasis"
-    },
-    {
       "id": 50924548,
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "points": 292,
-      "comments": 81,
+      "points": 409,
+      "comments": 119,
       "by": "MrFinch"
+    },
+    {
+      "id": 50923985,
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "points": 328,
+      "comments": 85,
+      "by": "wondersky"
+    },
+    {
+      "id": 50926931,
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "points": 309,
+      "comments": 43,
+      "by": "sdko"
+    },
+    {
+      "id": 50928210,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "points": 301,
+      "comments": 108,
+      "by": "MarcScott"
+    },
+    {
+      "id": 50925298,
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "points": 284,
+      "comments": 111,
+      "by": "acossta"
     },
     {
       "id": 50918356,
@@ -84,12 +124,20 @@
       "by": "reimertz"
     },
     {
-      "id": 50923985,
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "points": 228,
-      "comments": 64,
-      "by": "wondersky"
+      "id": 50927560,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "points": 244,
+      "comments": 51,
+      "by": "pmandelstein"
+    },
+    {
+      "id": 50925121,
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "points": 210,
+      "comments": 126,
+      "by": "xd"
     },
     {
       "id": 50919789,
@@ -100,12 +148,36 @@
       "by": "mfrw"
     },
     {
-      "id": 50925298,
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "points": 205,
-      "comments": 83,
-      "by": "acossta"
+      "id": 50930674,
+      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "points": 173,
+      "comments": 126,
+      "by": "sega_sai"
+    },
+    {
+      "id": 50921498,
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "points": 172,
+      "comments": 59,
+      "by": "skimberk1"
+    },
+    {
+      "id": 50925648,
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "points": 171,
+      "comments": 75,
+      "by": "nthypes"
+    },
+    {
+      "id": 50925118,
+      "title": "Xorg-Server 26.1.0",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "points": 162,
+      "comments": 78,
+      "by": "marmight"
     },
     {
       "id": 50927814,
@@ -116,20 +188,28 @@
       "by": "pupppet"
     },
     {
-      "id": 50925118,
-      "title": "Xorg-Server 26.1.0",
-      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "points": 123,
-      "comments": 38,
-      "by": "marmight"
+      "id": 50923155,
+      "title": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "points": 159,
+      "comments": 44,
+      "by": "zdw"
     },
     {
       "id": 50924467,
       "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "points": 122,
-      "comments": 75,
+      "points": 148,
+      "comments": 105,
       "by": "throwway262515"
+    },
+    {
+      "id": 50928992,
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "points": 129,
+      "comments": 20,
+      "by": "wondersky"
     },
     {
       "id": 50897442,
@@ -140,36 +220,36 @@
       "by": "xavdid"
     },
     {
-      "id": 50923155,
-      "title": "SDR32 \u2013 A Modern RTL-SDR Alternative",
-      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-      "points": 109,
-      "comments": 34,
-      "by": "zdw"
+      "id": 50890124,
+      "title": "Pixel Art for an Incompetent Artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "points": 76,
+      "comments": 38,
+      "by": "lawn"
     },
     {
-      "id": 50925648,
-      "title": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "points": 98,
-      "comments": 37,
-      "by": "nthypes"
+      "id": 50867238,
+      "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
+      "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+      "points": 69,
+      "comments": 14,
+      "by": "neom"
     },
     {
-      "id": 50921498,
-      "title": "What's using all my System Data on iOS?",
-      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "points": 79,
-      "comments": 21,
-      "by": "skimberk1"
+      "id": 50927987,
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "points": 67,
+      "comments": 6,
+      "by": "caminanteblanco"
     },
     {
-      "id": 50925121,
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "points": 45,
-      "comments": 17,
-      "by": "xd"
+      "id": 50929378,
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "points": 58,
+      "comments": 14,
+      "by": "zeristor"
     },
     {
       "id": 50869337,
@@ -188,20 +268,28 @@
       "by": "tosh"
     },
     {
-      "id": 50927560,
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "points": 31,
-      "comments": 4,
-      "by": "pmandelstein"
-    },
-    {
       "id": 50872453,
       "title": "PGPony: Real PGP encryption, in your pocket",
       "url": "https://pgpony.app/",
       "points": 30,
       "comments": 6,
       "by": "jonbaer"
+    },
+    {
+      "id": 50900902,
+      "title": "FreeBSD 15.2 Release",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "points": 30,
+      "comments": 2,
+      "by": "kev009"
+    },
+    {
+      "id": 50885457,
+      "title": "Rilke in Spain and the Spirit World",
+      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+      "points": 30,
+      "comments": 1,
+      "by": "Letterui"
     },
     {
       "id": 50919927,
@@ -228,12 +316,20 @@
       "by": "wangbr145"
     },
     {
-      "id": 50927987,
-      "title": "CU scientists discover first new land mammal from the US in 8 decades",
-      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
-      "points": 6,
+      "id": 50931374,
+      "title": "Reflections on Xkcd's \"Internet Friends\"",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "points": 7,
       "comments": 1,
-      "by": "caminanteblanco"
+      "by": "standingpad"
+    },
+    {
+      "id": 50866380,
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "points": 7,
+      "comments": 0,
+      "by": "Ariarule"
     },
     {
       "id": 50922351,
