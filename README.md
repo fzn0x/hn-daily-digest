@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-16](archive/2026/12/2026-12-16.md)
+### Latest: [2026-12-17](archive/2026/12/2026-12-17.md)
 
-Top 10 of 51 stories so far, last updated 2026-12-16 17:21 UTC. **48** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-17 00:06 UTC. **49** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) <sub>github.com</sub> | 2434 | [1215](https://news.ycombinator.com/item?id=50906571) |
-| 2 | [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) <sub>blog.comma.ai</sub> | 1049 | [391](https://news.ycombinator.com/item?id=50909348) |
-| 3 | [Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74) <sub>youtube.com</sub> | 937 | [291](https://news.ycombinator.com/item?id=50912948) |
-| 4 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) <sub>openintelligence.foundation</sub> | 605 | [235](https://news.ycombinator.com/item?id=50913048) |
-| 5 | [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) <sub>jaywamsted.substack.com</sub> | 579 | [430](https://news.ycombinator.com/item?id=50915069) |
-| 6 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) <sub>blog.google</sub> | 560 | [165](https://news.ycombinator.com/item?id=50911482) |
-| 7 | [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) <sub>krebsonsecurity.com</sub> | 407 | [249](https://news.ycombinator.com/item?id=50914441) |
-| 8 | [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) <sub>health100.com</sub> | 396 | [112](https://news.ycombinator.com/item?id=50910525) |
-| 9 | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) <sub>go.dev</sub> | 381 | [134](https://news.ycombinator.com/item?id=50905666) |
-| 10 | [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) <sub>cloud-lab-lovis.vercel.app</sub> | 351 | [72](https://news.ycombinator.com/item?id=50917360) |
+| 1 | [The end of Anna's Archive](https://annas-archive.gl/) <sub>annas-archive.gl</sub> | 2058 | [469](https://news.ycombinator.com/item?id=50924202) |
+| 2 | [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) <sub>blog.google</sub> | 622 | [296](https://news.ycombinator.com/item?id=50921547) |
+| 3 | [Own Your Phone Initiative](https://www.ownyourphone.org/) <sub>ownyourphone.org</sub> | 568 | [186](https://news.ycombinator.com/item?id=50925154) |
+| 4 | [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) <sub>cloud-lab-lovis.vercel.app</sub> | 435 | [86](https://news.ycombinator.com/item?id=50917360) |
+| 5 | [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) <sub>github.com</sub> | 413 | [106](https://news.ycombinator.com/item?id=50920909) |
+| 6 | [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) <sub>apple.com</sub> | 405 | [187](https://news.ycombinator.com/item?id=50920167) |
+| 7 | [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) <sub>allstate.com</sub> | 396 | [306](https://news.ycombinator.com/item?id=50921788) |
+| 8 | [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) <sub>fast.ai</sub> | 339 | [155](https://news.ycombinator.com/item?id=50921804) |
+| 9 | [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) <sub>dbg.re</sub> | 292 | [81](https://news.ycombinator.com/item?id=50924548) |
+| 10 | [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote) <sub>blog.ui.com</sub> | 273 | [119](https://news.ycombinator.com/item?id=50918356) |
 <!-- digest:end -->
