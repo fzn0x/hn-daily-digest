@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T05:15:08+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50955002,
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "points": 981,
+      "comments": 291,
+      "by": "rendx"
+    },
+    {
+      "id": 50953587,
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "points": 644,
+      "comments": 533,
+      "by": "_hmj"
+    },
+    {
+      "id": 50953345,
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "points": 611,
+      "comments": 371,
+      "by": "guybedo"
+    },
+    {
+      "id": 50948647,
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "points": 512,
+      "comments": 179,
+      "by": "matt_d"
+    },
+    {
+      "id": 50953208,
+      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "points": 421,
+      "comments": 191,
+      "by": "ilkkao"
+    },
+    {
+      "id": 50957517,
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "points": 417,
+      "comments": 130,
+      "by": "giancarlostoro"
+    },
+    {
+      "id": 50955223,
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "points": 412,
+      "comments": 78,
+      "by": "dp-hackernews"
+    },
+    {
+      "id": 50958822,
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "points": 382,
+      "comments": 91,
+      "by": "modulovalue"
+    },
+    {
+      "id": 50957790,
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "points": 305,
+      "comments": 283,
+      "by": "notfried"
+    },
+    {
+      "id": 50957123,
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "points": 277,
+      "comments": 181,
+      "by": "aghuang"
+    },
+    {
+      "id": 50951802,
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "points": 271,
+      "comments": 117,
+      "by": "Y-bar"
+    },
+    {
+      "id": 50956530,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "points": 253,
+      "comments": 82,
+      "by": "V3sr"
+    },
+    {
+      "id": 50954980,
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "points": 251,
+      "comments": 18,
+      "by": "rendx"
+    },
+    {
+      "id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "points": 224,
+      "comments": 164,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50957839,
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "points": 223,
+      "comments": 89,
+      "by": "crtasm"
+    },
+    {
+      "id": 50957204,
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "points": 218,
+      "comments": 85,
+      "by": "MadrasThorn"
+    },
+    {
+      "id": 50956647,
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "points": 214,
+      "comments": 31,
+      "by": "colejohnson66"
+    },
+    {
+      "id": 50952346,
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "points": 190,
+      "comments": 40,
+      "by": "xnx"
+    },
+    {
+      "id": 50953837,
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "points": 123,
+      "comments": 89,
+      "by": "jruohonen"
+    },
+    {
+      "id": 50960211,
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "points": 116,
+      "comments": 72,
+      "by": "cwaffles"
+    },
+    {
+      "id": 50960937,
+      "title": "Ask HN: How can one help improve open models?",
+      "url": null,
+      "points": 99,
+      "comments": 31,
+      "by": "qwertyforce"
+    },
+    {
+      "id": 50960160,
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "points": 76,
+      "comments": 58,
+      "by": "handfuloflight"
+    },
+    {
+      "id": 50958326,
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "points": 66,
+      "comments": 2,
+      "by": "Betelbuddy"
+    },
+    {
+      "id": 50919657,
+      "title": "Solution for Noita's eye messages puzzle",
+      "url": "https://github.com/Amon0x/noita-eyes",
+      "points": 45,
+      "comments": 6,
+      "by": "danso"
+    },
+    {
+      "id": 50915620,
+      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+      "points": 43,
+      "comments": 9,
+      "by": "_Microft"
+    },
+    {
+      "id": 50910889,
+      "title": "Computing an inverse modulo a power of two",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "points": 40,
+      "comments": 11,
+      "by": "g0xA52A2A"
+    },
+    {
+      "id": 50931992,
+      "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+      "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+      "points": 38,
+      "comments": 8,
+      "by": "1659447091"
+    },
+    {
+      "id": 50914222,
+      "title": "1970s Houseplants",
+      "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+      "points": 32,
+      "comments": 7,
+      "by": "techteach00"
+    },
+    {
+      "id": 50921806,
+      "title": "DAWG \u2013 Generating transformer layers from scratch (interactive paper)",
+      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+      "points": 32,
+      "comments": 6,
+      "by": "eismcc"
+    },
+    {
+      "id": 50913514,
+      "title": "Paper Simulation for Robotics",
+      "url": "https://github.com/leanmcp/papersolver",
+      "points": 6,
+      "comments": 0,
+      "by": "dheerajmp"
+    }
+  ]
+}
