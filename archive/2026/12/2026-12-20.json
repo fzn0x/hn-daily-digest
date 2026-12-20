@@ -1,38 +1,38 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T05:00:11+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-20T12:21:35+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 50965083,
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "points": 2187,
-      "comments": 758,
+      "points": 2529,
+      "comments": 855,
       "by": "fauigerzigerk"
     },
     {
       "id": 50966598,
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "points": 1773,
-      "comments": 425,
+      "points": 1958,
+      "comments": 456,
       "by": "grej"
     },
     {
       "id": 50968353,
       "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
       "url": null,
-      "points": 1248,
-      "comments": 407,
+      "points": 1538,
+      "comments": 476,
       "by": "f6v"
     },
     {
       "id": 50971112,
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "points": 578,
-      "comments": 274,
+      "points": 816,
+      "comments": 379,
       "by": "lukasschwab"
     },
     {
@@ -44,36 +44,76 @@
       "by": "neya"
     },
     {
-      "id": 50965782,
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "points": 315,
-      "comments": 282,
-      "by": "taubek"
+      "id": 50972876,
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "points": 455,
+      "comments": 209,
+      "by": "ethicsNotFound"
     },
     {
       "id": 50965110,
       "title": "What code looks like when you're blind",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "points": 278,
-      "comments": 38,
+      "points": 398,
+      "comments": 46,
       "by": "mwcampbell"
+    },
+    {
+      "id": 50965782,
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "points": 387,
+      "comments": 356,
+      "by": "taubek"
     },
     {
       "id": 50961166,
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "points": 246,
-      "comments": 125,
+      "points": 359,
+      "comments": 185,
       "by": "thunderbong"
+    },
+    {
+      "id": 50972693,
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "points": 332,
+      "comments": 58,
+      "by": "brian-bfz"
     },
     {
       "id": 50955613,
       "title": "City Wikis could make the internet kinda fun again",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "points": 225,
-      "comments": 64,
+      "points": 303,
+      "comments": 104,
       "by": "cookmeplox"
+    },
+    {
+      "id": 50951469,
+      "title": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "points": 292,
+      "comments": 191,
+      "by": "jashkenas"
+    },
+    {
+      "id": 50972208,
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "points": 284,
+      "comments": 233,
+      "by": "aghuang"
+    },
+    {
+      "id": 50974454,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "points": 227,
+      "comments": 57,
+      "by": "colinmcd"
     },
     {
       "id": 50918178,
@@ -84,52 +124,44 @@
       "by": "chakintosh"
     },
     {
-      "id": 50951469,
-      "title": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "points": 207,
-      "comments": 113,
-      "by": "jashkenas"
-    },
-    {
-      "id": 50972693,
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "points": 180,
-      "comments": 33,
-      "by": "brian-bfz"
-    },
-    {
       "id": 50945868,
       "title": "FLAME: Modified LAME MP3 encoder",
       "url": "https://github.com/marcoarment/flame",
-      "points": 156,
-      "comments": 62,
+      "points": 200,
+      "comments": 89,
       "by": "josephduffy"
     },
     {
       "id": 50967977,
       "title": "Brilliant computer chip Din\u00e9 weaving",
       "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "points": 156,
+      "points": 173,
       "comments": 19,
       "by": "todsacerdoti"
     },
     {
-      "id": 50972208,
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "points": 148,
-      "comments": 125,
-      "by": "aghuang"
+      "id": 50969462,
+      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "points": 111,
+      "comments": 8,
+      "by": "embedding-shape"
     },
     {
-      "id": 50972876,
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "points": 104,
-      "comments": 40,
-      "by": "ethicsNotFound"
+      "id": 50972864,
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "points": 110,
+      "comments": 32,
+      "by": "coderion"
+    },
+    {
+      "id": 50975131,
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": null,
+      "points": 95,
+      "comments": 48,
+      "by": "johndamaia"
     },
     {
       "id": 50958165,
@@ -140,12 +172,12 @@
       "by": "olup"
     },
     {
-      "id": 50969462,
-      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "points": 85,
-      "comments": 7,
-      "by": "embedding-shape"
+      "id": 50929628,
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": null,
+      "points": 91,
+      "comments": 5,
+      "by": "Rochus"
     },
     {
       "id": 50967788,
@@ -164,12 +196,44 @@
       "by": "Brajeshwar"
     },
     {
+      "id": 50973175,
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "points": 74,
+      "comments": 19,
+      "by": "zdw"
+    },
+    {
+      "id": 50950997,
+      "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "points": 63,
+      "comments": 17,
+      "by": "jordanf"
+    },
+    {
       "id": 50969998,
       "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
       "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
       "points": 59,
       "comments": 23,
       "by": "dantyti"
+    },
+    {
+      "id": 50975635,
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "points": 55,
+      "comments": 21,
+      "by": "ferfumarma"
+    },
+    {
+      "id": 50945257,
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "points": 55,
+      "comments": 18,
+      "by": "cauliflower99"
     },
     {
       "id": 50935372,
@@ -180,12 +244,36 @@
       "by": "surprisetalk"
     },
     {
+      "id": 50934922,
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "points": 46,
+      "comments": 29,
+      "by": "redwood"
+    },
+    {
       "id": 50970919,
       "title": "SSHush \u2013 a policy-aware SSH agent",
       "url": "https://sshu.sh/",
       "points": 45,
       "comments": 13,
       "by": "bpierre"
+    },
+    {
+      "id": 50918742,
+      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "points": 45,
+      "comments": 2,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50975289,
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "points": 35,
+      "comments": 6,
+      "by": "emerongi"
     },
     {
       "id": 50923027,
@@ -204,6 +292,22 @@
       "by": "skiwithuge"
     },
     {
+      "id": 50955262,
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "url": "https://philipychen.com/writing/replicate-vs-shard/",
+      "points": 30,
+      "comments": 5,
+      "by": "philipchen32"
+    },
+    {
+      "id": 50975457,
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "points": 29,
+      "comments": 6,
+      "by": "vrganj"
+    },
+    {
       "id": 50958100,
       "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
       "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
@@ -212,20 +316,20 @@
       "by": "bookofjoe"
     },
     {
-      "id": 50972864,
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "points": 19,
-      "comments": 1,
-      "by": "coderion"
+      "id": 50939404,
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "points": 18,
+      "comments": 3,
+      "by": "asadm"
     },
     {
-      "id": 50973175,
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "points": 17,
-      "comments": 0,
-      "by": "zdw"
+      "id": 50974465,
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "points": 12,
+      "comments": 2,
+      "by": "iamank"
     },
     {
       "id": 50955693,
@@ -234,14 +338,6 @@
       "points": 8,
       "comments": 1,
       "by": "NaOH"
-    },
-    {
-      "id": 50918742,
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "points": 8,
-      "comments": 0,
-      "by": "surprisetalk"
     }
   ]
 }
