@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T05:47:15+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50976255,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "points": 1488,
+      "comments": 613,
+      "by": "ashbreaker"
+    },
+    {
+      "id": 50983207,
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "points": 865,
+      "comments": 398,
+      "by": "v_e_r_n_e"
+    },
+    {
+      "id": 50980867,
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "points": 602,
+      "comments": 173,
+      "by": "sdko"
+    },
+    {
+      "id": 50977627,
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": null,
+      "points": 458,
+      "comments": 1033,
+      "by": "csomar"
+    },
+    {
+      "id": 50983657,
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "points": 415,
+      "comments": 131,
+      "by": "zanek"
+    },
+    {
+      "id": 50952276,
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "points": 397,
+      "comments": 49,
+      "by": "ModelForge"
+    },
+    {
+      "id": 50983734,
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "points": 376,
+      "comments": 182,
+      "by": "g42gregory"
+    },
+    {
+      "id": 50945257,
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "points": 324,
+      "comments": 117,
+      "by": "cauliflower99"
+    },
+    {
+      "id": 50984048,
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "points": 306,
+      "comments": 58,
+      "by": "pcvarmint"
+    },
+    {
+      "id": 50975293,
+      "title": "40C3 \u2013 Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "points": 235,
+      "comments": 44,
+      "by": "qwertox"
+    },
+    {
+      "id": 50937697,
+      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "points": 202,
+      "comments": 68,
+      "by": "ibobev"
+    },
+    {
+      "id": 50979750,
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "points": 188,
+      "comments": 21,
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 50935846,
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "points": 170,
+      "comments": 65,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50982994,
+      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "points": 161,
+      "comments": 89,
+      "by": "p-s-v"
+    },
+    {
+      "id": 50984235,
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "points": 151,
+      "comments": 70,
+      "by": "nreece"
+    },
+    {
+      "id": 50984921,
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "points": 147,
+      "comments": 53,
+      "by": "emrah"
+    },
+    {
+      "id": 50979538,
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "points": 135,
+      "comments": 20,
+      "by": "kordlessagain"
+    },
+    {
+      "id": 50984133,
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "points": 130,
+      "comments": 74,
+      "by": "myth_drannon"
+    },
+    {
+      "id": 50983461,
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "points": 114,
+      "comments": 44,
+      "by": "tomclancy"
+    },
+    {
+      "id": 50983558,
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": null,
+      "points": 77,
+      "comments": 23,
+      "by": "bienestre"
+    },
+    {
+      "id": 50982646,
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "points": 73,
+      "comments": 2,
+      "by": "frozenseven"
+    },
+    {
+      "id": 50981562,
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "points": 65,
+      "comments": 4,
+      "by": "wojfilgames"
+    },
+    {
+      "id": 50984976,
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "points": 56,
+      "comments": 43,
+      "by": "el_io"
+    },
+    {
+      "id": 50950956,
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "points": 35,
+      "comments": 10,
+      "by": "fzumstein"
+    },
+    {
+      "id": 50951571,
+      "title": "The rise and fall of hallucinated citations",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "points": 32,
+      "comments": 0,
+      "by": "gjuggler"
+    },
+    {
+      "id": 50948672,
+      "title": "Pattern Matching for C++29",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+      "points": 29,
+      "comments": 14,
+      "by": "matt_d"
+    },
+    {
+      "id": 50984568,
+      "title": "MIT IAP 2027",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "points": 22,
+      "comments": 3,
+      "by": "vismit2000"
+    },
+    {
+      "id": 50984249,
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "points": 14,
+      "comments": 0,
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 50949073,
+      "title": "Speculative Design in Unreasonable Times",
+      "url": "https://maggieappleton.com/unreasonable-times",
+      "points": 6,
+      "comments": 1,
+      "by": "azhenley"
+    },
+    {
+      "id": 50950316,
+      "title": "Rocq4All: A certified kernel for Lean and Rocq",
+      "url": "https://galilei.com/research/who-specs-the-provers/",
+      "points": 4,
+      "comments": 0,
+      "by": "Luc"
+    }
+  ]
+}

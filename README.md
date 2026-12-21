@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-20](archive/2026/12/2026-12-20.md)
+### Latest: [2026-12-21](archive/2026/12/2026-12-21.md)
 
-Top 10 of 70 stories so far, last updated 2026-12-20 21:43 UTC. **52** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-21 05:47 UTC. **53** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) <sub>twitter.com</sub> | 2767 | [904](https://news.ycombinator.com/item?id=50965083) |
-| 2 | [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) <sub>github.com</sub> | 1958 | [456](https://news.ycombinator.com/item?id=50966598) |
-| 3 | [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) <sub>news.ycombinator.com</sub> | 1780 | [533](https://news.ycombinator.com/item?id=50968353) |
-| 4 | [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) <sub>github.com</sub> | 1286 | [544](https://news.ycombinator.com/item?id=50976255) |
-| 5 | [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) <sub>lukasschwab.me</sub> | 928 | [413](https://news.ycombinator.com/item?id=50971112) |
-| 6 | [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) <sub>lemmy.ml</sub> | 580 | [300](https://news.ycombinator.com/item?id=50975635) |
-| 7 | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) <sub>news.ycombinator.com</sub> | 530 | [96](https://news.ycombinator.com/item?id=50968901) |
-| 8 | [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) <sub>colinhacks.com</sub> | 499 | [125](https://news.ycombinator.com/item?id=50974454) |
-| 9 | [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) <sub>quin.fyi</sub> | 470 | [61](https://news.ycombinator.com/item?id=50965110) |
-| 10 | [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) <sub>compute.cheap</sub> | 455 | [209](https://news.ycombinator.com/item?id=50972876) |
+| 1 | [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) <sub>github.com</sub> | 1488 | [613](https://news.ycombinator.com/item?id=50976255) |
+| 2 | [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) <sub>verne.sh</sub> | 865 | [398](https://news.ycombinator.com/item?id=50983207) |
+| 3 | [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) <sub>paul.koeck.dev</sub> | 602 | [173](https://news.ycombinator.com/item?id=50980867) |
+| 4 | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) <sub>news.ycombinator.com</sub> | 458 | [1033](https://news.ycombinator.com/item?id=50977627) |
+| 5 | [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) <sub>danclark.org</sub> | 415 | [131](https://news.ycombinator.com/item?id=50983657) |
+| 6 | [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) <sub>sebastianraschka.com</sub> | 397 | [49](https://news.ycombinator.com/item?id=50952276) |
+| 7 | [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) <sub>twitter.com</sub> | 376 | [182](https://news.ycombinator.com/item?id=50983734) |
+| 8 | [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt) <sub>dcaulfield.com</sub> | 324 | [117](https://news.ycombinator.com/item?id=50945257) |
+| 9 | [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) <sub>cnbc.com</sub> | 306 | [58](https://news.ycombinator.com/item?id=50984048) |
+| 10 | [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/) <sub>fahrplan.events.ccc.de</sub> | 235 | [44](https://news.ycombinator.com/item?id=50975293) |
 <!-- digest:end -->
