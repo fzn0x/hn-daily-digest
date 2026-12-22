@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T00:36:43+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50995718,
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "points": 917,
+      "comments": 1087,
+      "by": "_hmj"
+    },
+    {
+      "id": 50993391,
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "points": 669,
+      "comments": 196,
+      "by": "warthog"
+    },
+    {
+      "id": 50997088,
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "points": 530,
+      "comments": 127,
+      "by": "davidyli"
+    },
+    {
+      "id": 50990681,
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "points": 519,
+      "comments": 385,
+      "by": "thm"
+    },
+    {
+      "id": 50994007,
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "points": 347,
+      "comments": 119,
+      "by": "xnx"
+    },
+    {
+      "id": 50996047,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "points": 346,
+      "comments": 40,
+      "by": "MonLiH"
+    },
+    {
+      "id": 50990663,
+      "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "points": 325,
+      "comments": 149,
+      "by": "chaos_emergent"
+    },
+    {
+      "id": 50999227,
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "points": 319,
+      "comments": 80,
+      "by": "ubutler"
+    },
+    {
+      "id": 50989948,
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "points": 314,
+      "comments": 120,
+      "by": "frostbyte7"
+    },
+    {
+      "id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "points": 265,
+      "comments": 83,
+      "by": "acossta"
+    },
+    {
+      "id": 50991037,
+      "title": "Darktable 5.8",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "points": 263,
+      "comments": 65,
+      "by": "xiaoyu2006"
+    },
+    {
+      "id": 50991112,
+      "title": "A protein-folding expert would like a word with mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "points": 210,
+      "comments": 132,
+      "by": "ourmandave"
+    },
+    {
+      "id": 50997451,
+      "title": "Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "points": 199,
+      "comments": 80,
+      "by": "runningmike"
+    },
+    {
+      "id": 50997270,
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "url": "https://www.cgd.pt/",
+      "points": 177,
+      "comments": 89,
+      "by": "pranshuchittora"
+    },
+    {
+      "id": 50998128,
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "points": 110,
+      "comments": 47,
+      "by": "latein"
+    },
+    {
+      "id": 50995231,
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "points": 98,
+      "comments": 66,
+      "by": "antimora"
+    },
+    {
+      "id": 50994499,
+      "title": "Lost John le Carr\u00e9 novella featuring George Smiley discovered in Oxford",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "points": 96,
+      "comments": 36,
+      "by": "benbreen"
+    },
+    {
+      "id": 50994523,
+      "title": "Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "points": 92,
+      "comments": 19,
+      "by": "ndr"
+    },
+    {
+      "id": 50960488,
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "points": 80,
+      "comments": 34,
+      "by": "lukaspetersson"
+    },
+    {
+      "id": 50997263,
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "url": "https://support.apple.com/en-us/150285",
+      "points": 78,
+      "comments": 50,
+      "by": "screenact-app"
+    },
+    {
+      "id": 50997945,
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "points": 47,
+      "comments": 6,
+      "by": "acossta"
+    },
+    {
+      "id": 50997015,
+      "title": "GNM \u2013 Google's new open-source 3D digital human head engine",
+      "url": "https://google.github.io/GNM/",
+      "points": 46,
+      "comments": 11,
+      "by": "unitpriceindex"
+    },
+    {
+      "id": 50999149,
+      "title": "An Update from the GameMaker Team",
+      "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
+      "points": 32,
+      "comments": 18,
+      "by": "ajdude"
+    },
+    {
+      "id": 50998800,
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "points": 29,
+      "comments": 8,
+      "by": "aburan28"
+    },
+    {
+      "id": 50998337,
+      "title": "The unreasonable effectiveness of affine transformations",
+      "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+      "points": 25,
+      "comments": 4,
+      "by": "nradov"
+    },
+    {
+      "id": 50999318,
+      "title": "Apple Container",
+      "url": "https://github.com/apple/container",
+      "points": 24,
+      "comments": 7,
+      "by": "based2"
+    },
+    {
+      "id": 50919057,
+      "title": "A cheating scandal at the world stone skimming championship",
+      "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+      "points": 24,
+      "comments": 3,
+      "by": "filleokus"
+    },
+    {
+      "id": 50983680,
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "points": 23,
+      "comments": 15,
+      "by": "abixb"
+    },
+    {
+      "id": 50981290,
+      "title": "How the carrier snail carefully dresses itself",
+      "url": "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/",
+      "points": 10,
+      "comments": 0,
+      "by": "bipi"
+    },
+    {
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "points": 4,
+      "comments": 0,
+      "by": "carnevalem"
+    }
+  ]
+}

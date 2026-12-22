@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-21](archive/2026/12/2026-12-21.md)
+### Latest: [2026-12-22](archive/2026/12/2026-12-22.md)
 
-Top 10 of 52 stories so far, last updated 2026-12-21 15:21 UTC. **53** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-22 00:36 UTC. **54** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) <sub>github.com</sub> | 1488 | [613](https://news.ycombinator.com/item?id=50976255) |
-| 2 | [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) <sub>verne.sh</sub> | 865 | [398](https://news.ycombinator.com/item?id=50983207) |
-| 3 | [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) <sub>twitter.com</sub> | 862 | [356](https://news.ycombinator.com/item?id=50988103) |
-| 4 | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) <sub>news.ycombinator.com</sub> | 695 | [1435](https://news.ycombinator.com/item?id=50977627) |
-| 5 | [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) <sub>paul.koeck.dev</sub> | 602 | [173](https://news.ycombinator.com/item?id=50980867) |
-| 6 | [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) <sub>sebastianraschka.com</sub> | 552 | [59](https://news.ycombinator.com/item?id=50952276) |
-| 7 | [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) <sub>openai.com</sub> | 468 | [490](https://news.ycombinator.com/item?id=50982847) |
-| 8 | [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) <sub>danclark.org</sub> | 415 | [131](https://news.ycombinator.com/item?id=50983657) |
-| 9 | [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) <sub>twitter.com</sub> | 376 | [182](https://news.ycombinator.com/item?id=50983734) |
-| 10 | [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt) <sub>dcaulfield.com</sub> | 324 | [117](https://news.ycombinator.com/item?id=50945257) |
+| 1 | [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) <sub>anthropic.com</sub> | 917 | [1087](https://news.ycombinator.com/item?id=50995718) |
+| 2 | [Pi Roam](https://pi.dev/roam) <sub>pi.dev</sub> | 669 | [196](https://news.ycombinator.com/item?id=50993391) |
+| 3 | [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) <sub>jonat.li</sub> | 530 | [127](https://news.ycombinator.com/item?id=50997088) |
+| 4 | [OpenAI Voyager](https://openai.com/index/voyager/) <sub>openai.com</sub> | 519 | [385](https://news.ycombinator.com/item?id=50990681) |
+| 5 | [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) <sub>antigravity.google</sub> | 347 | [119](https://news.ycombinator.com/item?id=50994007) |
+| 6 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) <sub>commontraces.org</sub> | 346 | [40](https://news.ycombinator.com/item?id=50996047) |
+| 7 | [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) <sub>openai.com</sub> | 325 | [149](https://news.ycombinator.com/item?id=50990663) |
+| 8 | [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) <sub>claude.ai</sub> | 319 | [80](https://news.ycombinator.com/item?id=50999227) |
+| 9 | [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) <sub>cam.ac.uk</sub> | 314 | [120](https://news.ycombinator.com/item?id=50989948) |
+| 10 | [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) <sub>research.jfrog.com</sub> | 265 | [83](https://news.ycombinator.com/item?id=50992330) |
 <!-- digest:end -->
