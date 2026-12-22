@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-22](archive/2026/12/2026-12-22.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-22 00:36 UTC. **54** days archived.
+Top 10 of 50 stories so far, last updated 2026-12-22 10:22 UTC. **54** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) <sub>anthropic.com</sub> | 917 | [1087](https://news.ycombinator.com/item?id=50995718) |
-| 2 | [Pi Roam](https://pi.dev/roam) <sub>pi.dev</sub> | 669 | [196](https://news.ycombinator.com/item?id=50993391) |
-| 3 | [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) <sub>jonat.li</sub> | 530 | [127](https://news.ycombinator.com/item?id=50997088) |
-| 4 | [OpenAI Voyager](https://openai.com/index/voyager/) <sub>openai.com</sub> | 519 | [385](https://news.ycombinator.com/item?id=50990681) |
-| 5 | [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) <sub>antigravity.google</sub> | 347 | [119](https://news.ycombinator.com/item?id=50994007) |
-| 6 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) <sub>commontraces.org</sub> | 346 | [40](https://news.ycombinator.com/item?id=50996047) |
-| 7 | [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) <sub>openai.com</sub> | 325 | [149](https://news.ycombinator.com/item?id=50990663) |
-| 8 | [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) <sub>claude.ai</sub> | 319 | [80](https://news.ycombinator.com/item?id=50999227) |
-| 9 | [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) <sub>cam.ac.uk</sub> | 314 | [120](https://news.ycombinator.com/item?id=50989948) |
-| 10 | [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) <sub>research.jfrog.com</sub> | 265 | [83](https://news.ycombinator.com/item?id=50992330) |
+| 1 | ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) <sub>claude.ai</sub> | 2087 | [602](https://news.ycombinator.com/item?id=50999227) |
+| 2 | [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) <sub>anthropic.com</sub> | 1183 | [1280](https://news.ycombinator.com/item?id=50995718) |
+| 3 | [Pi Roam](https://pi.dev/roam) <sub>pi.dev</sub> | 832 | [230](https://news.ycombinator.com/item?id=50993391) |
+| 4 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) <sub>commontraces.org</sub> | 750 | [249](https://news.ycombinator.com/item?id=50996047) |
+| 5 | [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) <sub>mutable.cc</sub> | 686 | [285](https://news.ycombinator.com/item?id=51000839) |
+| 6 | [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) <sub>kimi.ai</sub> | 609 | [117](https://news.ycombinator.com/item?id=51000756) |
+| 7 | [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) <sub>comentr.com</sub> | 606 | [152](https://news.ycombinator.com/item?id=51002442) |
+| 8 | [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837) <sub>twitter.com</sub> | 561 | [109](https://news.ycombinator.com/item?id=50999499) |
+| 9 | [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) <sub>jonat.li</sub> | 530 | [127](https://news.ycombinator.com/item?id=50997088) |
+| 10 | [OpenAI Voyager](https://openai.com/index/voyager/) <sub>openai.com</sub> | 519 | [385](https://news.ycombinator.com/item?id=50990681) |
 <!-- digest:end -->

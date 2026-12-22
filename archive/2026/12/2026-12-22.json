@@ -1,23 +1,71 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T00:36:43+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-22T10:22:13+00:00",
+  "snapshots": 2,
   "stories": [
+    {
+      "id": 50999227,
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "points": 2087,
+      "comments": 602,
+      "by": "ubutler"
+    },
     {
       "id": 50995718,
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "points": 917,
-      "comments": 1087,
+      "points": 1183,
+      "comments": 1280,
       "by": "_hmj"
     },
     {
       "id": 50993391,
       "title": "Pi Roam",
       "url": "https://pi.dev/roam",
-      "points": 669,
-      "comments": 196,
+      "points": 832,
+      "comments": 230,
       "by": "warthog"
+    },
+    {
+      "id": 50996047,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "points": 750,
+      "comments": 249,
+      "by": "MonLiH"
+    },
+    {
+      "id": 51000839,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "points": 686,
+      "comments": 285,
+      "by": "0xbadcafebee"
+    },
+    {
+      "id": 51000756,
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "points": 609,
+      "comments": 117,
+      "by": "tocariimaa"
+    },
+    {
+      "id": 51002442,
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "points": 606,
+      "comments": 152,
+      "by": "hoodied"
+    },
+    {
+      "id": 50999499,
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "points": 561,
+      "comments": 109,
+      "by": "yearoftherabbit"
     },
     {
       "id": 50997088,
@@ -39,17 +87,33 @@
       "id": 50994007,
       "title": "Google Antigravity on Android and iOS",
       "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "points": 347,
-      "comments": 119,
+      "points": 486,
+      "comments": 161,
       "by": "xnx"
     },
     {
-      "id": 50996047,
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "points": 346,
-      "comments": 40,
-      "by": "MonLiH"
+      "id": 50999634,
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "points": 462,
+      "comments": 72,
+      "by": "acossta"
+    },
+    {
+      "id": 51000903,
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": null,
+      "points": 448,
+      "comments": 68,
+      "by": "epsteingpt"
+    },
+    {
+      "id": 51002896,
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": null,
+      "points": 337,
+      "comments": 165,
+      "by": "fnoef"
     },
     {
       "id": 50990663,
@@ -60,12 +124,12 @@
       "by": "chaos_emergent"
     },
     {
-      "id": 50999227,
-      "title": "Opus 5.6 can't write a tokenizer",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "points": 319,
-      "comments": 80,
-      "by": "ubutler"
+      "id": 51002983,
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": null,
+      "points": 321,
+      "comments": 45,
+      "by": "Can_K"
     },
     {
       "id": 50989948,
@@ -79,8 +143,8 @@
       "id": 50992330,
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "points": 265,
-      "comments": 83,
+      "points": 314,
+      "comments": 91,
       "by": "acossta"
     },
     {
@@ -90,6 +154,22 @@
       "points": 263,
       "comments": 65,
       "by": "xiaoyu2006"
+    },
+    {
+      "id": 50994523,
+      "title": "Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "points": 229,
+      "comments": 80,
+      "by": "ndr"
+    },
+    {
+      "id": 50999318,
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "points": 216,
+      "comments": 45,
+      "by": "based2"
     },
     {
       "id": 50991112,
@@ -116,6 +196,38 @@
       "by": "pranshuchittora"
     },
     {
+      "id": 50995231,
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "points": 177,
+      "comments": 108,
+      "by": "antimora"
+    },
+    {
+      "id": 50987780,
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "points": 172,
+      "comments": 29,
+      "by": "janmo"
+    },
+    {
+      "id": 51000025,
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "points": 164,
+      "comments": 35,
+      "by": "mesmertech"
+    },
+    {
+      "id": 50960488,
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "points": 150,
+      "comments": 43,
+      "by": "lukaspetersson"
+    },
+    {
       "id": 50998128,
       "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
@@ -124,12 +236,12 @@
       "by": "latein"
     },
     {
-      "id": 50995231,
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "points": 98,
-      "comments": 66,
-      "by": "antimora"
+      "id": 51002999,
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "points": 99,
+      "comments": 77,
+      "by": "felipevb"
     },
     {
       "id": 50994499,
@@ -140,28 +252,44 @@
       "by": "benbreen"
     },
     {
-      "id": 50994523,
-      "title": "Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "points": 92,
-      "comments": 19,
-      "by": "ndr"
-    },
-    {
-      "id": 50960488,
-      "title": "Vending-Bench 3",
-      "url": "https://andonlabs.com/evals/vending-bench-3",
-      "points": 80,
-      "comments": 34,
-      "by": "lukaspetersson"
-    },
-    {
       "id": 50997263,
       "title": "macOS Golden Gate 27.3.1 Released",
       "url": "https://support.apple.com/en-us/150285",
       "points": 78,
       "comments": 50,
       "by": "screenact-app"
+    },
+    {
+      "id": 51001491,
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "points": 78,
+      "comments": 7,
+      "by": "kristopolous"
+    },
+    {
+      "id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": null,
+      "points": 75,
+      "comments": 28,
+      "by": "pif"
+    },
+    {
+      "id": 51002321,
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "points": 65,
+      "comments": 18,
+      "by": "thelastgallon"
+    },
+    {
+      "id": 50982424,
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "url": "https://github.com/vjeux/slean",
+      "points": 64,
+      "comments": 24,
+      "by": "bpierre"
     },
     {
       "id": 50997945,
@@ -180,12 +308,28 @@
       "by": "unitpriceindex"
     },
     {
+      "id": 51001954,
+      "title": "Radiance Sweeping \u2013 Building Real-Time Global Illumination",
+      "url": "https://jason.today/radiance-sweeping-post",
+      "points": 42,
+      "comments": 6,
+      "by": "jasonjmcghee"
+    },
+    {
       "id": 50999149,
       "title": "An Update from the GameMaker Team",
       "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
       "points": 32,
       "comments": 18,
       "by": "ajdude"
+    },
+    {
+      "id": 50950740,
+      "title": "The Resurrection of StaLIn",
+      "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+      "points": 32,
+      "comments": 19,
+      "by": "frostbyte7"
     },
     {
       "id": 50998800,
@@ -196,20 +340,20 @@
       "by": "aburan28"
     },
     {
+      "id": 50989360,
+      "title": "I'm in Love with the Logo",
+      "url": "https://hitogata.neocities.org/Logo",
+      "points": 26,
+      "comments": 3,
+      "by": "surprisetalk"
+    },
+    {
       "id": 50998337,
       "title": "The unreasonable effectiveness of affine transformations",
       "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
       "points": 25,
       "comments": 4,
       "by": "nradov"
-    },
-    {
-      "id": 50999318,
-      "title": "Apple Container",
-      "url": "https://github.com/apple/container",
-      "points": 24,
-      "comments": 7,
-      "by": "based2"
     },
     {
       "id": 50919057,
@@ -228,12 +372,28 @@
       "by": "abixb"
     },
     {
+      "id": 51001011,
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "points": 22,
+      "comments": 9,
+      "by": "jonathanmkeegan"
+    },
+    {
       "id": 50981290,
       "title": "How the carrier snail carefully dresses itself",
       "url": "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/",
       "points": 10,
       "comments": 0,
       "by": "bipi"
+    },
+    {
+      "id": 50983190,
+      "title": "From Modern Alchemy to a New Renaissance \u2013 MCC (1986) [pdf]",
+      "url": "https://bucket.colo.to/mcc.pdf",
+      "points": 6,
+      "comments": 1,
+      "by": "Eric_Gullichsen"
     },
     {
       "id": 50999769,
