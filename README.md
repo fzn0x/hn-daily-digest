@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-22](archive/2026/12/2026-12-22.md)
+### Latest: [2026-12-23](archive/2026/12/2026-12-23.md)
 
-Top 10 of 73 stories so far, last updated 2026-12-22 19:26 UTC. **54** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-23 01:31 UTC. **55** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) <sub>claude.ai</sub> | 2763 | [748](https://news.ycombinator.com/item?id=50999227) |
-| 2 | [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) <sub>comentr.com</sub> | 1549 | [469](https://news.ycombinator.com/item?id=51002442) |
-| 3 | [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) <sub>anthropic.com</sub> | 1183 | [1280](https://news.ycombinator.com/item?id=50995718) |
-| 4 | [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) <sub>news.ycombinator.com</sub> | 1180 | [509](https://news.ycombinator.com/item?id=51004044) |
-| 5 | [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) <sub>mutable.cc</sub> | 1150 | [585](https://news.ycombinator.com/item?id=51000839) |
-| 6 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) <sub>news.ycombinator.com</sub> | 1046 | [446](https://news.ycombinator.com/item?id=51002896) |
-| 7 | [Pi Roam](https://pi.dev/roam) <sub>pi.dev</sub> | 832 | [230](https://news.ycombinator.com/item?id=50993391) |
-| 8 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) <sub>mistral.ai</sub> | 766 | [153](https://news.ycombinator.com/item?id=51008586) |
-| 9 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) <sub>commontraces.org</sub> | 750 | [249](https://news.ycombinator.com/item?id=50996047) |
-| 10 | [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) <sub>kimi.ai</sub> | 609 | [117](https://news.ycombinator.com/item?id=51000756) |
+| 1 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) <sub>mistral.ai</sub> | 1286 | [260](https://news.ycombinator.com/item?id=51008586) |
+| 2 | [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) <sub>space.com</sub> | 975 | [552](https://news.ycombinator.com/item?id=51012156) |
+| 3 | [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) <sub>aurorasilicon.org</sub> | 748 | [630](https://news.ycombinator.com/item?id=51006486) |
+| 4 | [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764) <sub>intechopen.com</sub> | 489 | [164](https://news.ycombinator.com/item?id=51006911) |
+| 5 | [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/) <sub>developer.bosch-homecomfortgroup.com</sub> | 468 | [245](https://news.ycombinator.com/item?id=51005157) |
+| 6 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) <sub>news.ycombinator.com</sub> | 451 | [53](https://news.ycombinator.com/item?id=51008888) |
+| 7 | [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) <sub>openrouter.ai</sub> | 332 | [150](https://news.ycombinator.com/item?id=51012951) |
+| 8 | [The Blood programming language](https://github.com/anomalyco/blood) <sub>github.com</sub> | 309 | [154](https://news.ycombinator.com/item?id=51013015) |
+| 9 | [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) <sub>eff.org</sub> | 285 | [66](https://news.ycombinator.com/item?id=50998293) |
+| 10 | [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) <sub>blog.google</sub> | 238 | [89](https://news.ycombinator.com/item?id=51012173) |
 <!-- digest:end -->
