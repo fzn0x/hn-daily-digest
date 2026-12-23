@@ -1,8 +1,16 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T10:05:41+00:00",
-  "snapshots": 2,
+  "updated_at": "2026-12-23T19:01:00+00:00",
+  "snapshots": 3,
   "stories": [
+    {
+      "id": 51019938,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": null,
+      "points": 1509,
+      "comments": 652,
+      "by": "cik"
+    },
     {
       "id": 51008586,
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -28,6 +36,14 @@
       "by": "surprisetalk"
     },
     {
+      "id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": null,
+      "points": 787,
+      "comments": 99,
+      "by": "brushfoot"
+    },
+    {
       "id": 51006486,
       "title": "Linux on Apple Silicon M1-M6",
       "url": "https://aurorasilicon.org/",
@@ -44,12 +60,12 @@
       "by": "iamronaldo"
     },
     {
-      "id": 51016411,
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": null,
-      "points": 516,
-      "comments": 55,
-      "by": "brushfoot"
+      "id": 51022703,
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "points": 521,
+      "comments": 155,
+      "by": "cromka"
     },
     {
       "id": 51013015,
@@ -66,6 +82,14 @@
       "points": 489,
       "comments": 164,
       "by": "Topfi"
+    },
+    {
+      "id": 51020354,
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": null,
+      "points": 483,
+      "comments": 363,
+      "by": "fouc"
     },
     {
       "id": 51012951,
@@ -100,12 +124,44 @@
       "by": "xnx"
     },
     {
+      "id": 51022690,
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "points": 418,
+      "comments": 130,
+      "by": "matheusmoreira"
+    },
+    {
       "id": 51008021,
       "title": "Ask HN: Best book you read in 2026?",
       "url": null,
       "points": 400,
       "comments": 563,
       "by": "Insanity"
+    },
+    {
+      "id": 51019176,
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "points": 399,
+      "comments": 132,
+      "by": "ma2kx"
+    },
+    {
+      "id": 51025885,
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "points": 351,
+      "comments": 72,
+      "by": "samwho"
+    },
+    {
+      "id": 51018472,
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "points": 328,
+      "comments": 46,
+      "by": "BOOSTERHIDROGEN"
     },
     {
       "id": 51014479,
@@ -116,12 +172,28 @@
       "by": "perks_12"
     },
     {
-      "id": 51018472,
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "points": 192,
-      "comments": 16,
-      "by": "BOOSTERHIDROGEN"
+      "id": 51019482,
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "points": 275,
+      "comments": 135,
+      "by": "doppp"
+    },
+    {
+      "id": 51022963,
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "points": 242,
+      "comments": 59,
+      "by": "erfanzar"
+    },
+    {
+      "id": 51019777,
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "points": 182,
+      "comments": 31,
+      "by": "marklit"
     },
     {
       "id": 51017768,
@@ -130,6 +202,38 @@
       "points": 172,
       "comments": 91,
       "by": "gmays"
+    },
+    {
+      "id": 51023153,
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "points": 164,
+      "comments": 133,
+      "by": "robotswantdata"
+    },
+    {
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "points": 153,
+      "comments": 67,
+      "by": "solaarphunk"
+    },
+    {
+      "id": 51025030,
+      "title": "Anthropic doesn't need you forever",
+      "url": null,
+      "points": 150,
+      "comments": 165,
+      "by": "ianmatson"
+    },
+    {
+      "id": 51021542,
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": null,
+      "points": 150,
+      "comments": 104,
+      "by": "SweetSoftPillow"
     },
     {
       "id": 51012335,
@@ -156,12 +260,12 @@
       "by": "myhandleisbest"
     },
     {
-      "id": 51019176,
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "points": 124,
-      "comments": 21,
-      "by": "ma2kx"
+      "id": 51002059,
+      "title": "Learn You Galois Fields for Great Good",
+      "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "points": 125,
+      "comments": 6,
+      "by": "signa11"
     },
     {
       "id": 51016173,
@@ -170,6 +274,22 @@
       "points": 121,
       "comments": 8,
       "by": "unpredict"
+    },
+    {
+      "id": 51001215,
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "points": 100,
+      "comments": 24,
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 51022194,
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "points": 91,
+      "comments": 8,
+      "by": "latein"
     },
     {
       "id": 51016887,
@@ -188,6 +308,14 @@
       "by": "todsacerdoti"
     },
     {
+      "id": 51022222,
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "points": 83,
+      "comments": 51,
+      "by": "sohkamyung"
+    },
+    {
       "id": 51012902,
       "title": "My challenge to everyone making TLA+ model checkers",
       "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
@@ -196,20 +324,12 @@
       "by": "angry_octet"
     },
     {
-      "id": 51019938,
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": null,
-      "points": 76,
-      "comments": 13,
-      "by": "cik"
-    },
-    {
-      "id": 51019482,
-      "title": "Baldur's Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "points": 73,
-      "comments": 32,
-      "by": "doppp"
+      "id": 51002242,
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "points": 74,
+      "comments": 4,
+      "by": "dhruv_ahuja"
     },
     {
       "id": 51015197,
@@ -220,12 +340,28 @@
       "by": "ENadyr"
     },
     {
+      "id": 50919927,
+      "title": "Finding Shakespeare in a Haystack",
+      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "points": 59,
+      "comments": 3,
+      "by": "benbreen"
+    },
+    {
       "id": 51014069,
       "title": "BOOX Picco",
       "url": "https://shop.boox.com/products/picco",
       "points": 57,
       "comments": 45,
       "by": "tosh"
+    },
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "points": 56,
+      "comments": 20,
+      "by": "hubraumhugo"
     },
     {
       "id": 51013783,
@@ -244,12 +380,12 @@
       "by": "mohaera"
     },
     {
-      "id": 51019777,
-      "title": "Microsoft's 1.4B Buildings",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "points": 47,
-      "comments": 8,
-      "by": "marklit"
+      "id": 51003493,
+      "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+      "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+      "points": 48,
+      "comments": 2,
+      "by": "N19PEDL2"
     },
     {
       "id": 51019090,
@@ -284,20 +420,20 @@
       "by": "ifiamyourllm"
     },
     {
-      "id": 51020354,
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": null,
-      "points": 39,
-      "comments": 17,
-      "by": "fouc"
-    },
-    {
       "id": 51016339,
       "title": "letting go of an identity",
       "url": "https://jaronpate.com/writing/2026/letting-go",
       "points": 38,
       "comments": 25,
       "by": "jaronp"
+    },
+    {
+      "id": 51023585,
+      "title": "Calgary Compression Challenge",
+      "url": "https://mattmahoney.net/dc/calgary.html",
+      "points": 38,
+      "comments": 5,
+      "by": "palaiologos"
     },
     {
       "id": 51015022,
@@ -316,12 +452,52 @@
       "by": "vexel2951"
     },
     {
+      "id": 51025439,
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "points": 35,
+      "comments": 18,
+      "by": "dataking"
+    },
+    {
+      "id": 51009572,
+      "title": "Show HN: Counting tree rotations without rotating the tree",
+      "url": "https://enesunal.github.io/19states/",
+      "points": 33,
+      "comments": 1,
+      "by": "enesunal"
+    },
+    {
+      "id": 51025904,
+      "title": "Inference Engineering for Decision Models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "points": 32,
+      "comments": 1,
+      "by": "philipkiely"
+    },
+    {
+      "id": 51022771,
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "url": "https://sunfield.dev/alexandria",
+      "points": 31,
+      "comments": 21,
+      "by": "protortyp_3d"
+    },
+    {
       "id": 51015316,
       "title": "Web images leak private information",
       "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
       "points": 30,
       "comments": 8,
       "by": "ingve"
+    },
+    {
+      "id": 51026488,
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "points": 29,
+      "comments": 1,
+      "by": "todsacerdoti"
     },
     {
       "id": 51015578,
@@ -346,6 +522,14 @@
       "points": 20,
       "comments": 8,
       "by": "makes"
+    },
+    {
+      "id": 51026753,
+      "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "points": 16,
+      "comments": 3,
+      "by": "Riseed"
     },
     {
       "id": 51016262,
