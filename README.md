@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-23](archive/2026/12/2026-12-23.md)
+### Latest: [2026-12-24](archive/2026/12/2026-12-24.md)
 
-Top 10 of 72 stories so far, last updated 2026-12-23 19:01 UTC. **55** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-24 01:37 UTC. **56** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) <sub>news.ycombinator.com</sub> | 1509 | [652](https://news.ycombinator.com/item?id=51019938) |
-| 2 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) <sub>mistral.ai</sub> | 1498 | [308](https://news.ycombinator.com/item?id=51008586) |
-| 3 | [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) <sub>space.com</sub> | 1497 | [779](https://news.ycombinator.com/item?id=51012156) |
-| 4 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) <sub>news.ycombinator.com</sub> | 830 | [94](https://news.ycombinator.com/item?id=51008888) |
-| 5 | [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) <sub>news.ycombinator.com</sub> | 787 | [99](https://news.ycombinator.com/item?id=51016411) |
-| 6 | [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) <sub>aurorasilicon.org</sub> | 748 | [630](https://news.ycombinator.com/item?id=51006486) |
-| 7 | [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) <sub>nytimes.com</sub> | 711 | [158](https://news.ycombinator.com/item?id=51017091) |
-| 8 | [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) <sub>notebookcheck.net</sub> | 521 | [155](https://news.ycombinator.com/item?id=51022703) |
-| 9 | [The Blood programming language](https://github.com/anomalyco/blood) <sub>github.com</sub> | 490 | [249](https://news.ycombinator.com/item?id=51013015) |
-| 10 | [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764) <sub>intechopen.com</sub> | 489 | [164](https://news.ycombinator.com/item?id=51006911) |
+| 1 | [Shellvetica](https://eieio.games/shellvetica/) <sub>eieio.games</sub> | 928 | [131](https://news.ycombinator.com/item?id=51025885) |
+| 2 | [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) <sub>platform.kimi.ai</sub> | 481 | [167](https://news.ycombinator.com/item?id=51019176) |
+| 3 | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) <sub>news.ycombinator.com</sub> | 412 | [171](https://news.ycombinator.com/item?id=51027707) |
+| 4 | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) <sub>borischerny.com</sub> | 386 | [539](https://news.ycombinator.com/item?id=50999769) |
+| 5 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) <sub>adriankrebs.ch</sub> | 342 | [163](https://news.ycombinator.com/item?id=51026332) |
+| 6 | [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/) <sub>filfre.net</sub> | 335 | [171](https://news.ycombinator.com/item?id=51019482) |
+| 7 | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) <sub>github.com</sub> | 299 | [90](https://news.ycombinator.com/item?id=51022963) |
+| 8 | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) <sub>vectorware.com</sub> | 298 | [121](https://news.ycombinator.com/item?id=51025260) |
+| 9 | [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704) <sub>news.ycombinator.com</sub> | 169 | [181](https://news.ycombinator.com/item?id=51028704) |
+| 10 | [C Appreciation: Curl](https://aartaka.me/curl.html) <sub>aartaka.me</sub> | 159 | [49](https://news.ycombinator.com/item?id=51001215) |
 <!-- digest:end -->
