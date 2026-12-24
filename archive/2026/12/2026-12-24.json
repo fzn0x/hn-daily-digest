@@ -1,23 +1,47 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T01:37:25+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-24T10:29:59+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "points": 928,
-      "comments": 131,
+      "points": 1132,
+      "comments": 153,
       "by": "samwho"
+    },
+    {
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "points": 723,
+      "comments": 1033,
+      "by": "carnevalem"
     },
     {
       "id": 51019176,
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "points": 481,
-      "comments": 167,
+      "points": 517,
+      "comments": 180,
       "by": "ma2kx"
+    },
+    {
+      "id": 51030873,
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "points": 476,
+      "comments": 239,
+      "by": "seizethecheese"
+    },
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "points": 442,
+      "comments": 200,
+      "by": "hubraumhugo"
     },
     {
       "id": 51027707,
@@ -28,20 +52,28 @@
       "by": "stackghost"
     },
     {
-      "id": 50999769,
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "points": 386,
-      "comments": 539,
-      "by": "carnevalem"
+      "id": 51032133,
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "points": 384,
+      "comments": 379,
+      "by": "frabjoused"
     },
     {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "points": 342,
-      "comments": 163,
-      "by": "hubraumhugo"
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "points": 366,
+      "comments": 143,
+      "by": "solaarphunk"
+    },
+    {
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "points": 351,
+      "comments": 121,
+      "by": "gmays"
     },
     {
       "id": 51019482,
@@ -52,6 +84,14 @@
       "by": "doppp"
     },
     {
+      "id": 51033885,
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "points": 334,
+      "comments": 148,
+      "by": "thrtythreeforty"
+    },
+    {
       "id": 51022963,
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
@@ -60,12 +100,44 @@
       "by": "erfanzar"
     },
     {
-      "id": 51025260,
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "points": 298,
-      "comments": 121,
-      "by": "solaarphunk"
+      "id": 51028780,
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "points": 236,
+      "comments": 17,
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 51029028,
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "points": 215,
+      "comments": 116,
+      "by": "pavel_lishin"
+    },
+    {
+      "id": 51028154,
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "points": 183,
+      "comments": 44,
+      "by": "hasheddan"
+    },
+    {
+      "id": 51026488,
+      "title": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "points": 172,
+      "comments": 52,
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 51028083,
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "points": 172,
+      "comments": 82,
+      "by": "rtam07"
     },
     {
       "id": 51028704,
@@ -76,6 +148,14 @@
       "by": "yoda7marinated"
     },
     {
+      "id": 51031812,
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": null,
+      "points": 160,
+      "comments": 74,
+      "by": "nojs"
+    },
+    {
       "id": 51001215,
       "title": "C Appreciation: Curl",
       "url": "https://aartaka.me/curl.html",
@@ -84,36 +164,28 @@
       "by": "todsacerdoti"
     },
     {
-      "id": 51030873,
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "points": 151,
-      "comments": 85,
-      "by": "seizethecheese"
+      "id": 51010247,
+      "title": "The PalmPilot was a software wonderland\u2013no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "points": 157,
+      "comments": 100,
+      "by": "rbanffy"
     },
     {
-      "id": 51028780,
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "points": 136,
-      "comments": 11,
-      "by": "todsacerdoti"
+      "id": 51029680,
+      "title": "The Tragedy of WebRTC",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "points": 133,
+      "comments": 50,
+      "by": "Sean-Der"
     },
     {
-      "id": 51028154,
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "points": 131,
-      "comments": 33,
-      "by": "hasheddan"
-    },
-    {
-      "id": 51026488,
-      "title": "What happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "points": 129,
-      "comments": 41,
-      "by": "todsacerdoti"
+      "id": 51028871,
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "points": 128,
+      "comments": 46,
+      "by": "PaulHoule"
     },
     {
       "id": 51022194,
@@ -124,20 +196,20 @@
       "by": "latein"
     },
     {
-      "id": 51028083,
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "points": 112,
-      "comments": 61,
-      "by": "rtam07"
+      "id": 51028661,
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "points": 113,
+      "comments": 23,
+      "by": "csheehan10"
     },
     {
-      "id": 51029028,
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "points": 101,
-      "comments": 51,
-      "by": "pavel_lishin"
+      "id": 51033607,
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "points": 105,
+      "comments": 41,
+      "by": "yawnxyz"
     },
     {
       "id": 51025904,
@@ -148,20 +220,12 @@
       "by": "philipkiely"
     },
     {
-      "id": 51030851,
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "points": 71,
-      "comments": 27,
-      "by": "gmays"
-    },
-    {
-      "id": 51028871,
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "points": 71,
-      "comments": 23,
-      "by": "PaulHoule"
+      "id": 51011477,
+      "title": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "points": 81,
+      "comments": 11,
+      "by": "maxall4"
     },
     {
       "id": 51027650,
@@ -180,12 +244,12 @@
       "by": "manurueda"
     },
     {
-      "id": 51028661,
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "points": 64,
-      "comments": 8,
-      "by": "csheehan10"
+      "id": 51016384,
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "url": "https://paulirish.github.io/chromatype/",
+      "points": 63,
+      "comments": 7,
+      "by": "paulirish"
     },
     {
       "id": 51030446,
@@ -204,12 +268,28 @@
       "by": "gmays"
     },
     {
-      "id": 51029680,
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "id": 51014394,
+      "title": "Ugly (But Fast) Dot Product",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
       "points": 45,
-      "comments": 17,
-      "by": "Sean-Der"
+      "comments": 5,
+      "by": "goshtasb"
+    },
+    {
+      "id": 51007596,
+      "title": "Coloring Call Stacks",
+      "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+      "points": 43,
+      "comments": 2,
+      "by": "kammerdiener"
+    },
+    {
+      "id": 51031398,
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "url": "https://nissestyrelsen.dk/en/index.html",
+      "points": 41,
+      "comments": 8,
+      "by": "bryanrasmussen"
     },
     {
       "id": 51029408,
@@ -228,6 +308,14 @@
       "by": "nateb2022"
     },
     {
+      "id": 51034426,
+      "title": "Derek Lowe: A Clinical Trial Nightmare",
+      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+      "points": 29,
+      "comments": 7,
+      "by": "400thecat"
+    },
+    {
       "id": 51030392,
       "title": "Ono-Sendai Model 7",
       "url": "https://runbeyondreality.com/",
@@ -236,12 +324,44 @@
       "by": "adrianhon"
     },
     {
+      "id": 51034783,
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "points": 24,
+      "comments": 7,
+      "by": "mnkypete"
+    },
+    {
+      "id": 51018338,
+      "title": "Phantom of Heilbronn",
+      "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+      "points": 19,
+      "comments": 4,
+      "by": "gradus_ad"
+    },
+    {
       "id": 51007683,
       "title": "Deterministic GPU training and inference with integers instead of floats",
       "url": "https://github.com/dj-haley/nocklayer",
       "points": 12,
       "comments": 2,
       "by": "sumbry"
+    },
+    {
+      "id": 51009467,
+      "title": "Beyond the camera bump \u2013 An interview with MetaOptics",
+      "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
+      "points": 3,
+      "comments": 0,
+      "by": "ksec"
+    },
+    {
+      "id": 51034329,
+      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "points": 0,
+      "comments": 0,
+      "by": "bluepnume"
     }
   ]
 }

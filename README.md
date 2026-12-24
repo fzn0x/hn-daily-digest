@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-24](archive/2026/12/2026-12-24.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-24 01:37 UTC. **56** days archived.
+Top 10 of 45 stories so far, last updated 2026-12-24 10:29 UTC. **56** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Shellvetica](https://eieio.games/shellvetica/) <sub>eieio.games</sub> | 928 | [131](https://news.ycombinator.com/item?id=51025885) |
-| 2 | [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) <sub>platform.kimi.ai</sub> | 481 | [167](https://news.ycombinator.com/item?id=51019176) |
-| 3 | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) <sub>news.ycombinator.com</sub> | 412 | [171](https://news.ycombinator.com/item?id=51027707) |
-| 4 | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) <sub>borischerny.com</sub> | 386 | [539](https://news.ycombinator.com/item?id=50999769) |
-| 5 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) <sub>adriankrebs.ch</sub> | 342 | [163](https://news.ycombinator.com/item?id=51026332) |
-| 6 | [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/) <sub>filfre.net</sub> | 335 | [171](https://news.ycombinator.com/item?id=51019482) |
-| 7 | [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) <sub>github.com</sub> | 299 | [90](https://news.ycombinator.com/item?id=51022963) |
-| 8 | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) <sub>vectorware.com</sub> | 298 | [121](https://news.ycombinator.com/item?id=51025260) |
-| 9 | [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704) <sub>news.ycombinator.com</sub> | 169 | [181](https://news.ycombinator.com/item?id=51028704) |
-| 10 | [C Appreciation: Curl](https://aartaka.me/curl.html) <sub>aartaka.me</sub> | 159 | [49](https://news.ycombinator.com/item?id=51001215) |
+| 1 | [Shellvetica](https://eieio.games/shellvetica/) <sub>eieio.games</sub> | 1132 | [153](https://news.ycombinator.com/item?id=51025885) |
+| 2 | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) <sub>borischerny.com</sub> | 723 | [1033](https://news.ycombinator.com/item?id=50999769) |
+| 3 | [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) <sub>platform.kimi.ai</sub> | 517 | [180](https://news.ycombinator.com/item?id=51019176) |
+| 4 | [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) <sub>micjm.com</sub> | 476 | [239](https://news.ycombinator.com/item?id=51030873) |
+| 5 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) <sub>adriankrebs.ch</sub> | 442 | [200](https://news.ycombinator.com/item?id=51026332) |
+| 6 | [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) <sub>news.ycombinator.com</sub> | 412 | [171](https://news.ycombinator.com/item?id=51027707) |
+| 7 | [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) <sub>openai.com</sub> | 384 | [379](https://news.ycombinator.com/item?id=51032133) |
+| 8 | [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) <sub>vectorware.com</sub> | 366 | [143](https://news.ycombinator.com/item?id=51025260) |
+| 9 | [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) <sub>devin.ai</sub> | 351 | [121](https://news.ycombinator.com/item?id=51030851) |
+| 10 | [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/) <sub>filfre.net</sub> | 335 | [171](https://news.ycombinator.com/item?id=51019482) |
 <!-- digest:end -->
