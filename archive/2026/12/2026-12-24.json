@@ -1,15 +1,23 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T10:29:59+00:00",
-  "snapshots": 2,
+  "updated_at": "2026-12-24T18:53:02+00:00",
+  "snapshots": 3,
   "stories": [
     {
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "points": 1132,
-      "comments": 153,
+      "points": 1275,
+      "comments": 163,
       "by": "samwho"
+    },
+    {
+      "id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "points": 877,
+      "comments": 521,
+      "by": "theanonymousone"
     },
     {
       "id": 50999769,
@@ -18,6 +26,14 @@
       "points": 723,
       "comments": 1033,
       "by": "carnevalem"
+    },
+    {
+      "id": 51033885,
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "points": 644,
+      "comments": 299,
+      "by": "thrtythreeforty"
     },
     {
       "id": 51019176,
@@ -52,6 +68,22 @@
       "by": "stackghost"
     },
     {
+      "id": 51039205,
+      "title": "Tell HN: Merry Christmas",
+      "url": null,
+      "points": 409,
+      "comments": 120,
+      "by": "Bluestein"
+    },
+    {
+      "id": 51036098,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "points": 402,
+      "comments": 868,
+      "by": "jacquesm"
+    },
+    {
       "id": 51032133,
       "title": "A sonnet for another machine",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
@@ -84,20 +116,20 @@
       "by": "doppp"
     },
     {
-      "id": 51033885,
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "points": 334,
-      "comments": 148,
-      "by": "thrtythreeforty"
-    },
-    {
       "id": 51022963,
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
       "points": 299,
       "comments": 90,
       "by": "erfanzar"
+    },
+    {
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "points": 248,
+      "comments": 112,
+      "by": "trollied"
     },
     {
       "id": 51028780,
@@ -140,12 +172,28 @@
       "by": "rtam07"
     },
     {
+      "id": 51020661,
+      "title": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "points": 171,
+      "comments": 79,
+      "by": "mathgenius"
+    },
+    {
       "id": 51028704,
       "title": "Ask HN: Books where one page holds what took you years to learn?",
       "url": null,
       "points": 169,
       "comments": 181,
       "by": "yoda7marinated"
+    },
+    {
+      "id": 51035653,
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "points": 167,
+      "comments": 81,
+      "by": "giuliomagnifico"
     },
     {
       "id": 51031812,
@@ -170,6 +218,14 @@
       "points": 157,
       "comments": 100,
       "by": "rbanffy"
+    },
+    {
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "points": 150,
+      "comments": 68,
+      "by": "mektrik"
     },
     {
       "id": 51029680,
@@ -220,12 +276,28 @@
       "by": "philipkiely"
     },
     {
+      "id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "points": 96,
+      "comments": 8,
+      "by": "jorispeeters"
+    },
+    {
       "id": 51011477,
       "title": "New Inkling Interaction Model",
       "url": "https://thinkingmachines.ai/news/inkling-interaction/",
       "points": 81,
       "comments": 11,
       "by": "maxall4"
+    },
+    {
+      "id": 51016958,
+      "title": "Community Sans: an average of crowdsourced handwriting",
+      "url": "https://communitysans.com/",
+      "points": 76,
+      "comments": 11,
+      "by": "LorenDB"
     },
     {
       "id": 51027650,
@@ -250,6 +322,14 @@
       "points": 63,
       "comments": 7,
       "by": "paulirish"
+    },
+    {
+      "id": 51040075,
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "points": 63,
+      "comments": 6,
+      "by": "Jimmc414"
     },
     {
       "id": 51030446,
@@ -300,6 +380,30 @@
       "by": "mavelikara"
     },
     {
+      "id": 51010047,
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "url": "https://news.uga.edu/glowing-deer/",
+      "points": 38,
+      "comments": 6,
+      "by": "giuliomagnifico"
+    },
+    {
+      "id": 50991550,
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "points": 36,
+      "comments": 4,
+      "by": "abalashov"
+    },
+    {
+      "id": 51027263,
+      "title": "Gorilla Arm Syndrome (2022)",
+      "url": "https://tiller.fyi/gorilla-arms/",
+      "points": 35,
+      "comments": 13,
+      "by": "aragonite"
+    },
+    {
       "id": 51031390,
       "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
@@ -324,12 +428,36 @@
       "by": "adrianhon"
     },
     {
+      "id": 51028540,
+      "title": "Show HN: Say Sans \u2013 see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "points": 25,
+      "comments": 13,
+      "by": "adammiribyan"
+    },
+    {
       "id": 51034783,
       "title": "Samsung moves SmartThings API access behind paywall",
       "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
       "points": 24,
       "comments": 7,
       "by": "mnkypete"
+    },
+    {
+      "id": 51028723,
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "points": 23,
+      "comments": 7,
+      "by": "toomuchtodo"
+    },
+    {
+      "id": 51015581,
+      "title": "Anatomy of a Shakespeare Discovery",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+      "points": 21,
+      "comments": 6,
+      "by": "benbreen"
     },
     {
       "id": 51018338,
@@ -340,12 +468,100 @@
       "by": "gradus_ad"
     },
     {
+      "id": 51040683,
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "points": 16,
+      "comments": 1,
+      "by": "ingve"
+    },
+    {
+      "id": 51032936,
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "points": 16,
+      "comments": 1,
+      "by": "abixb"
+    },
+    {
+      "id": 51030842,
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "points": 15,
+      "comments": 9,
+      "by": "paulpauper"
+    },
+    {
+      "id": 51034656,
+      "title": "Show HN: Wikimile: Pok\u00e9mon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "points": 13,
+      "comments": 5,
+      "by": "eric_khun"
+    },
+    {
       "id": 51007683,
       "title": "Deterministic GPU training and inference with integers instead of floats",
       "url": "https://github.com/dj-haley/nocklayer",
       "points": 12,
       "comments": 2,
       "by": "sumbry"
+    },
+    {
+      "id": 51029005,
+      "title": "Show HN: Elaris \u2013 A UX focused browser powered by Ladybird",
+      "url": "https://www.elarisbrowser.com/",
+      "points": 11,
+      "comments": 1,
+      "by": "theoslater"
+    },
+    {
+      "id": 51018893,
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "url": null,
+      "points": 10,
+      "comments": 11,
+      "by": "veer5"
+    },
+    {
+      "id": 51035762,
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "points": 9,
+      "comments": 4,
+      "by": "Brajeshwar"
+    },
+    {
+      "id": 51041036,
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "points": 9,
+      "comments": 3,
+      "by": "ksec"
+    },
+    {
+      "id": 51031019,
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "points": 9,
+      "comments": 0,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51041097,
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "points": 5,
+      "comments": 0,
+      "by": "faresahmed"
+    },
+    {
+      "id": 51040449,
+      "title": "How A Solar Storm Early Warning System Will Alert Earth",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "points": 5,
+      "comments": 0,
+      "by": "Jimmc414"
     },
     {
       "id": 51009467,
