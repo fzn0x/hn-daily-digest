@@ -1,55 +1,159 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T01:11:12+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-26T10:07:27+00:00",
+  "snapshots": 2,
   "stories": [
+    {
+      "id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "points": 1934,
+      "comments": 699,
+      "by": "jorispeeters"
+    },
+    {
+      "id": 51025885,
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "points": 1456,
+      "comments": 168,
+      "by": "samwho"
+    },
     {
       "id": 51052051,
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "points": 694,
-      "comments": 231,
+      "points": 1121,
+      "comments": 377,
       "by": "theanonymousone"
     },
     {
       "id": 51049398,
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
-      "points": 572,
-      "comments": 188,
+      "points": 662,
+      "comments": 206,
       "by": "tosh"
     },
     {
       "id": 51050196,
       "title": "Found a backdoor on my NixOS laptop",
       "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "points": 511,
-      "comments": 392,
+      "points": 602,
+      "comments": 470,
       "by": "aendruk"
+    },
+    {
+      "id": 51054158,
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "points": 423,
+      "comments": 359,
+      "by": "czottmann"
+    },
+    {
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": null,
+      "points": 415,
+      "comments": 645,
+      "by": "floweronthehill"
+    },
+    {
+      "id": 51053188,
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "points": 376,
+      "comments": 240,
+      "by": "enraged_camel"
     },
     {
       "id": 51050669,
       "title": "Inference Cooperative",
       "url": "https://docs.inference.coop/",
-      "points": 285,
-      "comments": 109,
+      "points": 372,
+      "comments": 124,
       "by": "ntnsndr"
     },
     {
       "id": 51050528,
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": null,
-      "points": 252,
-      "comments": 167,
+      "points": 309,
+      "comments": 212,
       "by": "dmitriisn"
     },
     {
-      "id": 51053188,
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "points": 183,
-      "comments": 116,
-      "by": "enraged_camel"
+      "id": 51047663,
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "points": 213,
+      "comments": 58,
+      "by": "CTOSian"
+    },
+    {
+      "id": 51046184,
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "points": 210,
+      "comments": 106,
+      "by": "luyu_wu"
+    },
+    {
+      "id": 51054983,
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "points": 195,
+      "comments": 124,
+      "by": "crab2"
+    },
+    {
+      "id": 51052301,
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "points": 194,
+      "comments": 93,
+      "by": "azhenley"
+    },
+    {
+      "id": 51049698,
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "points": 192,
+      "comments": 58,
+      "by": "vegetable"
+    },
+    {
+      "id": 51052363,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "points": 180,
+      "comments": 21,
+      "by": "tosh"
+    },
+    {
+      "id": 51053511,
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "points": 179,
+      "comments": 97,
+      "by": "aiNohY6g"
+    },
+    {
+      "id": 51053272,
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "points": 150,
+      "comments": 87,
+      "by": "azhenley"
+    },
+    {
+      "id": 51049767,
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "points": 149,
+      "comments": 58,
+      "by": "lokicik"
     },
     {
       "id": 51052794,
@@ -68,52 +172,20 @@
       "by": "hmokiguess"
     },
     {
-      "id": 51053147,
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": null,
-      "points": 134,
-      "comments": 280,
-      "by": "floweronthehill"
-    },
-    {
-      "id": 51049698,
-      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "id": 51051998,
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
       "points": 128,
-      "comments": 45,
-      "by": "vegetable"
+      "comments": 60,
+      "by": "Tomte"
     },
     {
-      "id": 51052301,
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "points": 124,
-      "comments": 59,
-      "by": "azhenley"
-    },
-    {
-      "id": 51047663,
-      "title": "C-Portify: USB-B to USB-C conversion kit",
-      "url": "https://github.com/1c3d1v3r/C-Portify",
-      "points": 124,
-      "comments": 25,
-      "by": "CTOSian"
-    },
-    {
-      "id": 51052363,
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "points": 116,
-      "comments": 4,
-      "by": "tosh"
-    },
-    {
-      "id": 51053511,
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "points": 105,
-      "comments": 49,
-      "by": "aiNohY6g"
+      "id": 51051835,
+      "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "points": 120,
+      "comments": 16,
+      "by": "thunderbong"
     },
     {
       "id": 51053113,
@@ -124,36 +196,36 @@
       "by": "tosh"
     },
     {
-      "id": 51049767,
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "points": 100,
-      "comments": 37,
-      "by": "lokicik"
+      "id": 51054657,
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "points": 101,
+      "comments": 29,
+      "by": "sohkamyung"
     },
     {
-      "id": 51046184,
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "points": 96,
-      "comments": 59,
-      "by": "luyu_wu"
+      "id": 51055742,
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "points": 83,
+      "comments": 52,
+      "by": "rbanffy"
     },
     {
-      "id": 51053272,
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "points": 89,
-      "comments": 54,
-      "by": "azhenley"
+      "id": 51048204,
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "url": "https://github.com/D-Modem",
+      "points": 80,
+      "comments": 16,
+      "by": "rmoriz"
     },
     {
-      "id": 51051998,
-      "title": "World's largest telescope dome perform its first half-turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "id": 51048642,
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
       "points": 70,
-      "comments": 19,
-      "by": "Tomte"
+      "comments": 16,
+      "by": "reqo"
     },
     {
       "id": 51051252,
@@ -172,12 +244,12 @@
       "by": "johnnysilicio"
     },
     {
-      "id": 51048642,
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/",
-      "points": 51,
-      "comments": 13,
-      "by": "reqo"
+      "id": 51056331,
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "points": 54,
+      "comments": 6,
+      "by": "drozd"
     },
     {
       "id": 51052017,
@@ -188,20 +260,12 @@
       "by": "todsacerdoti"
     },
     {
-      "id": 51048204,
-      "title": "A V.92 software modem that connects to real modems, plus the BBS",
-      "url": "https://github.com/D-Modem",
-      "points": 42,
-      "comments": 10,
-      "by": "rmoriz"
-    },
-    {
-      "id": 51054657,
-      "title": "150 Years of the Telephone",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "points": 41,
-      "comments": 11,
-      "by": "sohkamyung"
+      "id": 51058031,
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "points": 45,
+      "comments": 25,
+      "by": "surprisetalk"
     },
     {
       "id": 51051727,
@@ -212,14 +276,6 @@
       "by": "saikatsg"
     },
     {
-      "id": 51051835,
-      "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
-      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "points": 39,
-      "comments": 7,
-      "by": "thunderbong"
-    },
-    {
       "id": 51053701,
       "title": "Recreation of the EIM-1 wedding alignment incident",
       "url": "https://heartofthelake.art/",
@@ -228,12 +284,28 @@
       "by": "dr_hur"
     },
     {
-      "id": 51054983,
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "points": 16,
+      "id": 51058181,
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "points": 36,
+      "comments": 17,
+      "by": "doodlesdev"
+    },
+    {
+      "id": 51058253,
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "points": 30,
+      "comments": 0,
+      "by": "nalaginrut"
+    },
+    {
+      "id": 51058093,
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "points": 22,
       "comments": 2,
-      "by": "crab2"
+      "by": "resarytrew"
     },
     {
       "id": 51055600,
