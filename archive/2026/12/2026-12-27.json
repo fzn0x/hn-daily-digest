@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T05:45:11+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-27T13:19:47+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 51061881,
@@ -15,49 +15,97 @@
       "id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "points": 913,
-      "comments": 371,
+      "points": 1090,
+      "comments": 426,
       "by": "ksec"
     },
     {
       "id": 51061657,
       "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "points": 333,
-      "comments": 355,
+      "points": 420,
+      "comments": 423,
       "by": "JohnHammersley"
+    },
+    {
+      "id": 51065904,
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "points": 391,
+      "comments": 30,
+      "by": "ndr"
     },
     {
       "id": 51055663,
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "points": 290,
-      "comments": 72,
+      "points": 331,
+      "comments": 78,
       "by": "geox"
     },
     {
       "id": 51053815,
       "title": "Roughly Here: Finds where you are from network delay alone",
       "url": "https://roughlyhere.com/",
-      "points": 262,
-      "comments": 110,
+      "points": 329,
+      "comments": 139,
       "by": "theanonymousone"
     },
     {
       "id": 51057952,
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "points": 204,
-      "comments": 51,
+      "points": 242,
+      "comments": 72,
       "by": "geox"
     },
     {
       "id": 51063954,
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "points": 169,
-      "comments": 79,
+      "points": 208,
+      "comments": 87,
       "by": "acossta"
+    },
+    {
+      "id": 51066416,
+      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "points": 206,
+      "comments": 64,
+      "by": "rdmuser"
+    },
+    {
+      "id": 51072023,
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "points": 191,
+      "comments": 119,
+      "by": "DeepLogin"
+    },
+    {
+      "id": 51067212,
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "points": 189,
+      "comments": 102,
+      "by": "kepano"
+    },
+    {
+      "id": 51066798,
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "points": 181,
+      "comments": 42,
+      "by": "dguard"
+    },
+    {
+      "id": 51071146,
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "points": 173,
+      "comments": 38,
+      "by": "ksec"
     },
     {
       "id": 51052680,
@@ -68,28 +116,12 @@
       "by": "ejboy"
     },
     {
-      "id": 51066416,
-      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "points": 163,
-      "comments": 43,
-      "by": "rdmuser"
-    },
-    {
       "id": 51032454,
       "title": "We Built the Saturn V",
       "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
       "points": 151,
       "comments": 49,
       "by": "johnnyballgame"
-    },
-    {
-      "id": 51066798,
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "points": 142,
-      "comments": 34,
-      "by": "dguard"
     },
     {
       "id": 51052870,
@@ -100,12 +132,84 @@
       "by": "layer8"
     },
     {
-      "id": 51065904,
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "id": 51072633,
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
       "points": 134,
-      "comments": 7,
-      "by": "ndr"
+      "comments": 34,
+      "by": "quantumauditlab"
+    },
+    {
+      "id": 51070087,
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "points": 124,
+      "comments": 179,
+      "by": "gmays"
+    },
+    {
+      "id": 51070142,
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "points": 119,
+      "comments": 26,
+      "by": "droidjj"
+    },
+    {
+      "id": 51072336,
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "points": 118,
+      "comments": 58,
+      "by": "hjun1052"
+    },
+    {
+      "id": 51070392,
+      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "points": 88,
+      "comments": 8,
+      "by": "JDDunn9"
+    },
+    {
+      "id": 51035138,
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "points": 87,
+      "comments": 32,
+      "by": "luu"
+    },
+    {
+      "id": 51033495,
+      "title": "Revisiting Windows NT circa April 1991",
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
+      "points": 79,
+      "comments": 26,
+      "by": "wewewedxfgdf"
+    },
+    {
+      "id": 51070459,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "points": 75,
+      "comments": 34,
+      "by": "peter_d_sherman"
+    },
+    {
+      "id": 51071138,
+      "title": "Stryker \u2013 What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs/",
+      "points": 65,
+      "comments": 37,
+      "by": "doodlesdev"
+    },
+    {
+      "id": 51035710,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "points": 65,
+      "comments": 25,
+      "by": "kugurerdem"
     },
     {
       "id": 51047491,
@@ -140,12 +244,28 @@
       "by": "flannery"
     },
     {
+      "id": 51036435,
+      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+      "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
+      "points": 44,
+      "comments": 7,
+      "by": "giuliomagnifico"
+    },
+    {
       "id": 51069516,
       "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
       "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
       "points": 42,
       "comments": 9,
       "by": "fivebuckshop"
+    },
+    {
+      "id": 51023882,
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "points": 40,
+      "comments": 3,
+      "by": "NordStreamYacht"
     },
     {
       "id": 51069573,
@@ -172,14 +292,6 @@
       "by": "todsacerdoti"
     },
     {
-      "id": 51070142,
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "points": 20,
-      "comments": 2,
-      "by": "droidjj"
-    },
-    {
       "id": 51032086,
       "title": "Chia Amisola: There Are No Gardens on the Internet",
       "url": "https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet",
@@ -188,12 +300,12 @@
       "by": "momentmaker"
     },
     {
-      "id": 51070087,
-      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "id": 51027089,
+      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+      "url": "https://github.com/yuvadm/shrincs",
       "points": 18,
-      "comments": 15,
-      "by": "gmays"
+      "comments": 1,
+      "by": "znano"
     },
     {
       "id": 51070318,
@@ -212,12 +324,28 @@
       "by": "simonpure"
     },
     {
-      "id": 51036435,
-      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
-      "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
-      "points": 11,
+      "id": 51072509,
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "points": 15,
+      "comments": 1,
+      "by": "bryanrasmussen"
+    },
+    {
+      "id": 51073219,
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "points": 13,
+      "comments": 1,
+      "by": "herbertl"
+    },
+    {
+      "id": 51072320,
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "points": 12,
       "comments": 0,
-      "by": "giuliomagnifico"
+      "by": "bananaflag"
     },
     {
       "id": 51070233,
@@ -236,12 +364,20 @@
       "by": "Jimmc414"
     },
     {
-      "id": 51070392,
-      "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "id": 51044613,
+      "title": "ClassicTraffic \u2013 traffic camera timelapses from across the United States",
+      "url": "https://classictraffic.fyi/",
       "points": 8,
-      "comments": 2,
-      "by": "JDDunn9"
+      "comments": 0,
+      "by": "classictraffic"
+    },
+    {
+      "id": 51034370,
+      "title": "Unraveling the Iridescence of Bird Feathers",
+      "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+      "points": 4,
+      "comments": 0,
+      "by": "1659447091"
     }
   ]
 }
