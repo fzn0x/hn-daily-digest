@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-26](archive/2026/12/2026-12-26.md)
+### Latest: [2026-12-27](archive/2026/12/2026-12-27.md)
 
-Top 10 of 77 stories so far, last updated 2026-12-26 21:57 UTC. **58** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-27 05:45 UTC. **59** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) <sub>semafor.com</sub> | 1934 | [699](https://news.ycombinator.com/item?id=51027595) |
-| 2 | [Shellvetica](https://eieio.games/shellvetica/) <sub>eieio.games</sub> | 1456 | [168](https://news.ycombinator.com/item?id=51025885) |
-| 3 | [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) <sub>freenet.org</sub> | 1331 | [488](https://news.ycombinator.com/item?id=51052051) |
-| 4 | [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) <sub>news.ycombinator.com</sub> | 1016 | [745](https://news.ycombinator.com/item?id=51061881) |
-| 5 | [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) <sub>highcaffeinecontent.com</sub> | 830 | [699](https://news.ycombinator.com/item?id=51054158) |
-| 6 | [The Grug Brained Developer (2022)](https://grugbrain.dev/) <sub>grugbrain.dev</sub> | 723 | [222](https://news.ycombinator.com/item?id=51049398) |
-| 7 | [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) <sub>discourse.nixos.org</sub> | 602 | [470](https://news.ycombinator.com/item?id=51050196) |
-| 8 | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) <sub>epoch.ai</sub> | 588 | [241](https://news.ycombinator.com/item?id=51062875) |
-| 9 | [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) <sub>news.ycombinator.com</sub> | 559 | [816](https://news.ycombinator.com/item?id=51053147) |
-| 10 | [If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) <sub>reddit.com</sub> | 439 | [209](https://news.ycombinator.com/item?id=51062162) |
+| 1 | [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) <sub>news.ycombinator.com</sub> | 1527 | [1081](https://news.ycombinator.com/item?id=51061881) |
+| 2 | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) <sub>epoch.ai</sub> | 913 | [371](https://news.ycombinator.com/item?id=51062875) |
+| 3 | [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) <sub>aaronfeller.substack.com</sub> | 333 | [355](https://news.ycombinator.com/item?id=51061657) |
+| 4 | [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) <sub>michiganmedicine.org</sub> | 290 | [72](https://news.ycombinator.com/item?id=51055663) |
+| 5 | [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/) <sub>roughlyhere.com</sub> | 262 | [110](https://news.ycombinator.com/item?id=51053815) |
+| 6 | [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/) <sub>archaeologymag.com</sub> | 204 | [51](https://news.ycombinator.com/item?id=51057952) |
+| 7 | [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) <sub>stepsecurity.io</sub> | 169 | [79](https://news.ycombinator.com/item?id=51063954) |
+| 8 | [Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824) <sub>github.com</sub> | 167 | [31](https://news.ycombinator.com/item?id=51052680) |
+| 9 | [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) <sub>ukpirateradio.co.uk</sub> | 163 | [43](https://news.ycombinator.com/item?id=51066416) |
+| 10 | [We Built the Saturn V](https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/) <sub>smithsonianmag.com</sub> | 151 | [49](https://news.ycombinator.com/item?id=51032454) |
 <!-- digest:end -->
