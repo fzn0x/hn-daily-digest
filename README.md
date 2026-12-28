@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-27](archive/2026/12/2026-12-27.md)
+### Latest: [2026-12-28](archive/2026/12/2026-12-28.md)
 
-Top 10 of 63 stories so far, last updated 2026-12-27 19:49 UTC. **59** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-28 01:08 UTC. **60** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) <sub>news.ycombinator.com</sub> | 1527 | [1081](https://news.ycombinator.com/item?id=51061881) |
-| 2 | [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) <sub>epoch.ai</sub> | 1090 | [426](https://news.ycombinator.com/item?id=51062875) |
-| 3 | [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) <sub>media.mit.edu</sub> | 527 | [44](https://news.ycombinator.com/item?id=51065904) |
-| 4 | [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) <sub>eprint.iacr.org</sub> | 434 | [145](https://news.ycombinator.com/item?id=51072633) |
-| 5 | [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) <sub>nippon.com</sub> | 425 | [226](https://news.ycombinator.com/item?id=51072023) |
-| 6 | [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) <sub>aaronfeller.substack.com</sub> | 420 | [423](https://news.ycombinator.com/item?id=51061657) |
-| 7 | [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) <sub>michiganmedicine.org</sub> | 365 | [85](https://news.ycombinator.com/item?id=51055663) |
-| 8 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) <sub>asahilinux.org</sub> | 362 | [149](https://news.ycombinator.com/item?id=51072336) |
-| 9 | [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) <sub>joshstrange.com</sub> | 330 | [148](https://news.ycombinator.com/item?id=51074546) |
-| 10 | [Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/) <sub>roughlyhere.com</sub> | 329 | [139](https://news.ycombinator.com/item?id=51053815) |
+| 1 | [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) <sub>joshstrange.com</sub> | 982 | [455](https://news.ycombinator.com/item?id=51074546) |
+| 2 | [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) <sub>media.mit.edu</sub> | 592 | [46](https://news.ycombinator.com/item?id=51065904) |
+| 3 | [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) <sub>eprint.iacr.org</sub> | 544 | [169](https://news.ycombinator.com/item?id=51072633) |
+| 4 | [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) <sub>nippon.com</sub> | 510 | [249](https://news.ycombinator.com/item?id=51072023) |
+| 5 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) <sub>asahilinux.org</sub> | 449 | [179](https://news.ycombinator.com/item?id=51072336) |
+| 6 | [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) <sub>chunkofcoal.com</sub> | 448 | [86](https://news.ycombinator.com/item?id=51075712) |
+| 7 | [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273) <sub>news.ycombinator.com</sub> | 363 | [375](https://news.ycombinator.com/item?id=51073273) |
+| 8 | [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) <sub>epoch.ai</sub> | 346 | [276](https://news.ycombinator.com/item?id=51073598) |
+| 9 | [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement) <sub>sylvestre.dev</sub> | 344 | [97](https://news.ycombinator.com/item?id=51035710) |
+| 10 | [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) <sub>tinyapps.org</sub> | 322 | [65](https://news.ycombinator.com/item?id=51073734) |
 <!-- digest:end -->

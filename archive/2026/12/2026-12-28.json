@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T01:08:47+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 51074546,
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "points": 982,
+      "comments": 455,
+      "by": "joshstrange"
+    },
+    {
+      "id": 51065904,
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "points": 592,
+      "comments": 46,
+      "by": "ndr"
+    },
+    {
+      "id": 51072633,
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "points": 544,
+      "comments": 169,
+      "by": "quantumauditlab"
+    },
+    {
+      "id": 51072023,
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "points": 510,
+      "comments": 249,
+      "by": "DeepLogin"
+    },
+    {
+      "id": 51072336,
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "points": 449,
+      "comments": 179,
+      "by": "hjun1052"
+    },
+    {
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "points": 448,
+      "comments": 86,
+      "by": "matthewmatthew"
+    },
+    {
+      "id": 51073273,
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": null,
+      "points": 363,
+      "comments": 375,
+      "by": "joddystreet"
+    },
+    {
+      "id": 51073598,
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "points": 346,
+      "comments": 276,
+      "by": "acossta"
+    },
+    {
+      "id": 51035710,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "points": 344,
+      "comments": 97,
+      "by": "kugurerdem"
+    },
+    {
+      "id": 51073734,
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "points": 322,
+      "comments": 65,
+      "by": "_mpn_"
+    },
+    {
+      "id": 51072509,
+      "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "points": 303,
+      "comments": 152,
+      "by": "bryanrasmussen"
+    },
+    {
+      "id": 51076855,
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "points": 258,
+      "comments": 93,
+      "by": "brandonb"
+    },
+    {
+      "id": 51071146,
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "points": 257,
+      "comments": 53,
+      "by": "ksec"
+    },
+    {
+      "id": 51070087,
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "points": 224,
+      "comments": 446,
+      "by": "gmays"
+    },
+    {
+      "id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "points": 221,
+      "comments": 98,
+      "by": "sebastian_z"
+    },
+    {
+      "id": 51070142,
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "points": 191,
+      "comments": 49,
+      "by": "droidjj"
+    },
+    {
+      "id": 51035138,
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "points": 175,
+      "comments": 83,
+      "by": "luu"
+    },
+    {
+      "id": 51077249,
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "points": 171,
+      "comments": 97,
+      "by": "cs702"
+    },
+    {
+      "id": 51075782,
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "points": 152,
+      "comments": 30,
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 51023882,
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "points": 141,
+      "comments": 13,
+      "by": "NordStreamYacht"
+    },
+    {
+      "id": 51036693,
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "points": 124,
+      "comments": 38,
+      "by": "gigatexal"
+    },
+    {
+      "id": 51045308,
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "points": 115,
+      "comments": 32,
+      "by": "u1hcw9nx"
+    },
+    {
+      "id": 51075346,
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "points": 78,
+      "comments": 10,
+      "by": "freelaptops"
+    },
+    {
+      "id": 51078422,
+      "title": "Everything Wrong With Anubis's default configuration",
+      "url": "https://hackerdude.tech/vault/Anubis/",
+      "points": 55,
+      "comments": 28,
+      "by": "Tiberium"
+    },
+    {
+      "id": 51024725,
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "points": 53,
+      "comments": 12,
+      "by": "renehsz"
+    },
+    {
+      "id": 51076992,
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "points": 50,
+      "comments": 6,
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 51042938,
+      "title": "Frequency Modulation Synthesis",
+      "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+      "points": 37,
+      "comments": 0,
+      "by": "DesaiAshu"
+    },
+    {
+      "id": 51018813,
+      "title": "The Vindication of Ernst Mach?",
+      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "points": 25,
+      "comments": 7,
+      "by": "Hooke"
+    },
+    {
+      "id": 51050428,
+      "title": "MASS: Music Assistant Shelf Selector",
+      "url": "https://beyondtheveg.co.uk/mass/",
+      "points": 22,
+      "comments": 5,
+      "by": "zdw"
+    },
+    {
+      "id": 51053626,
+      "title": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
+      "url": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
+      "points": 14,
+      "comments": 0,
+      "by": "gslin"
+    }
+  ]
+}
