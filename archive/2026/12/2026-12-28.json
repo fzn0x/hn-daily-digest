@@ -1,15 +1,39 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T01:08:47+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-28T11:34:21+00:00",
+  "snapshots": 2,
   "stories": [
     {
+      "id": 51080837,
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "points": 1587,
+      "comments": 451,
+      "by": "stefan_"
+    },
+    {
       "id": 51074546,
-      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "points": 982,
-      "comments": 455,
+      "points": 1518,
+      "comments": 630,
       "by": "joshstrange"
+    },
+    {
+      "id": 51083345,
+      "title": "I'm Exhausted",
+      "url": null,
+      "points": 707,
+      "comments": 300,
+      "by": "eayurt"
+    },
+    {
+      "id": 51072633,
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "points": 621,
+      "comments": 187,
+      "by": "quantumauditlab"
     },
     {
       "id": 51065904,
@@ -20,12 +44,28 @@
       "by": "ndr"
     },
     {
-      "id": 51072633,
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "points": 544,
-      "comments": 169,
-      "by": "quantumauditlab"
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "points": 586,
+      "comments": 103,
+      "by": "matthewmatthew"
+    },
+    {
+      "id": 51080048,
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "points": 555,
+      "comments": 284,
+      "by": "cwaffles"
+    },
+    {
+      "id": 51072336,
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "points": 525,
+      "comments": 207,
+      "by": "hjun1052"
     },
     {
       "id": 51072023,
@@ -36,20 +76,28 @@
       "by": "DeepLogin"
     },
     {
-      "id": 51072336,
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "points": 449,
-      "comments": 179,
-      "by": "hjun1052"
+      "id": 51081074,
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "points": 463,
+      "comments": 109,
+      "by": "pavel_lishin"
     },
     {
-      "id": 51075712,
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "points": 448,
-      "comments": 86,
-      "by": "matthewmatthew"
+      "id": 51073598,
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "points": 411,
+      "comments": 321,
+      "by": "acossta"
+    },
+    {
+      "id": 51073734,
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "points": 395,
+      "comments": 81,
+      "by": "_mpn_"
     },
     {
       "id": 51073273,
@@ -60,14 +108,6 @@
       "by": "joddystreet"
     },
     {
-      "id": 51073598,
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "points": 346,
-      "comments": 276,
-      "by": "acossta"
-    },
-    {
       "id": 51035710,
       "title": "I spent 4 days trying to fake a human mouse",
       "url": "https://sylvestre.dev/blog/human-mouse-movement",
@@ -76,12 +116,12 @@
       "by": "kugurerdem"
     },
     {
-      "id": 51073734,
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "points": 322,
-      "comments": 65,
-      "by": "_mpn_"
+      "id": 51084326,
+      "title": "U.S. Has Launched Military Strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "points": 308,
+      "comments": 220,
+      "by": "illidan1000"
     },
     {
       "id": 51072509,
@@ -90,6 +130,14 @@
       "points": 303,
       "comments": 152,
       "by": "bryanrasmussen"
+    },
+    {
+      "id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "points": 278,
+      "comments": 130,
+      "by": "sebastian_z"
     },
     {
       "id": 51076855,
@@ -116,20 +164,20 @@
       "by": "gmays"
     },
     {
-      "id": 51074580,
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "points": 221,
-      "comments": 98,
-      "by": "sebastian_z"
-    },
-    {
       "id": 51070142,
       "title": "Dither is a programming language for creative coding",
       "url": "https://dither-lang.netlify.app/",
       "points": 191,
       "comments": 49,
       "by": "droidjj"
+    },
+    {
+      "id": 51045308,
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "points": 182,
+      "comments": 47,
+      "by": "u1hcw9nx"
     },
     {
       "id": 51035138,
@@ -148,12 +196,28 @@
       "by": "cs702"
     },
     {
+      "id": 51079983,
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "points": 160,
+      "comments": 65,
+      "by": "geerlingguy"
+    },
+    {
       "id": 51075782,
       "title": "Windows 3.1 source code leaked",
       "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
       "points": 152,
       "comments": 30,
       "by": "todsacerdoti"
+    },
+    {
+      "id": 51079804,
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "points": 142,
+      "comments": 84,
+      "by": "andsoitis"
     },
     {
       "id": 51023882,
@@ -164,6 +228,14 @@
       "by": "NordStreamYacht"
     },
     {
+      "id": 51080177,
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": null,
+      "points": 138,
+      "comments": 358,
+      "by": "cookiengineer"
+    },
+    {
       "id": 51036693,
       "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
       "url": "https://github.com/LewisOrton/tailremote",
@@ -172,12 +244,44 @@
       "by": "gigatexal"
     },
     {
-      "id": 51045308,
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "points": 115,
-      "comments": 32,
-      "by": "u1hcw9nx"
+      "id": 51080492,
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "points": 120,
+      "comments": 53,
+      "by": "kakedadaba"
+    },
+    {
+      "id": 51081476,
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "points": 108,
+      "comments": 9,
+      "by": "ircompute"
+    },
+    {
+      "id": 51081936,
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "points": 103,
+      "comments": 8,
+      "by": "mindracer"
+    },
+    {
+      "id": 51080911,
+      "title": "My Little Software Factory",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "points": 96,
+      "comments": 42,
+      "by": "jacobobryant"
+    },
+    {
+      "id": 51079811,
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "points": 90,
+      "comments": 28,
+      "by": "maplet"
     },
     {
       "id": 51075346,
@@ -188,12 +292,28 @@
       "by": "freelaptops"
     },
     {
+      "id": 51083908,
+      "title": "Playing Chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "points": 75,
+      "comments": 28,
+      "by": "NigelTufnel"
+    },
+    {
       "id": 51078422,
       "title": "Everything Wrong With Anubis's default configuration",
       "url": "https://hackerdude.tech/vault/Anubis/",
       "points": 55,
       "comments": 28,
       "by": "Tiberium"
+    },
+    {
+      "id": 51084032,
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "points": 54,
+      "comments": 13,
+      "by": "gwgundersen"
     },
     {
       "id": 51024725,
@@ -210,6 +330,30 @@
       "points": 50,
       "comments": 6,
       "by": "todsacerdoti"
+    },
+    {
+      "id": 51085372,
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "points": 48,
+      "comments": 22,
+      "by": "Fraterkes"
+    },
+    {
+      "id": 51058395,
+      "title": "The Fate of Classics",
+      "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+      "points": 44,
+      "comments": 14,
+      "by": "jdjxicndkso"
+    },
+    {
+      "id": 51027024,
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "points": 42,
+      "comments": 3,
+      "by": "jethronethro"
     },
     {
       "id": 51042938,
@@ -242,6 +386,38 @@
       "points": 14,
       "comments": 0,
       "by": "gslin"
+    },
+    {
+      "id": 51050531,
+      "title": "Got a New Phone? Here's How to Melt Your Old One with Thermite",
+      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+      "points": 14,
+      "comments": 4,
+      "by": "zdw"
+    },
+    {
+      "id": 51085152,
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "points": 9,
+      "comments": 0,
+      "by": "dalvrosa"
+    },
+    {
+      "id": 51084462,
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "points": 9,
+      "comments": 0,
+      "by": "paraiuspau"
+    },
+    {
+      "id": 51085572,
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "points": 8,
+      "comments": 0,
+      "by": "agos"
     }
   ]
 }

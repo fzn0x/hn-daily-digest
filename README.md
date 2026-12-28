@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-28](archive/2026/12/2026-12-28.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-28 01:08 UTC. **60** days archived.
+Top 10 of 52 stories so far, last updated 2026-12-28 11:34 UTC. **60** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) <sub>joshstrange.com</sub> | 982 | [455](https://news.ycombinator.com/item?id=51074546) |
-| 2 | [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) <sub>media.mit.edu</sub> | 592 | [46](https://news.ycombinator.com/item?id=51065904) |
-| 3 | [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) <sub>eprint.iacr.org</sub> | 544 | [169](https://news.ycombinator.com/item?id=51072633) |
-| 4 | [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) <sub>nippon.com</sub> | 510 | [249](https://news.ycombinator.com/item?id=51072023) |
-| 5 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) <sub>asahilinux.org</sub> | 449 | [179](https://news.ycombinator.com/item?id=51072336) |
-| 6 | [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) <sub>chunkofcoal.com</sub> | 448 | [86](https://news.ycombinator.com/item?id=51075712) |
-| 7 | [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273) <sub>news.ycombinator.com</sub> | 363 | [375](https://news.ycombinator.com/item?id=51073273) |
-| 8 | [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) <sub>epoch.ai</sub> | 346 | [276](https://news.ycombinator.com/item?id=51073598) |
-| 9 | [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement) <sub>sylvestre.dev</sub> | 344 | [97](https://news.ycombinator.com/item?id=51035710) |
-| 10 | [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) <sub>tinyapps.org</sub> | 322 | [65](https://news.ycombinator.com/item?id=51073734) |
+| 1 | [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) <sub>twitter.com</sub> | 1587 | [451](https://news.ycombinator.com/item?id=51080837) |
+| 2 | [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) <sub>joshstrange.com</sub> | 1518 | [630](https://news.ycombinator.com/item?id=51074546) |
+| 3 | [I'm Exhausted](https://news.ycombinator.com/item?id=51083345) <sub>news.ycombinator.com</sub> | 707 | [300](https://news.ycombinator.com/item?id=51083345) |
+| 4 | [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) <sub>eprint.iacr.org</sub> | 621 | [187](https://news.ycombinator.com/item?id=51072633) |
+| 5 | [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) <sub>media.mit.edu</sub> | 592 | [46](https://news.ycombinator.com/item?id=51065904) |
+| 6 | [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) <sub>chunkofcoal.com</sub> | 586 | [103](https://news.ycombinator.com/item?id=51075712) |
+| 7 | [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) <sub>axxzywastaken.github.io</sub> | 555 | [284](https://news.ycombinator.com/item?id=51080048) |
+| 8 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) <sub>asahilinux.org</sub> | 525 | [207](https://news.ycombinator.com/item?id=51072336) |
+| 9 | [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) <sub>nippon.com</sub> | 510 | [249](https://news.ycombinator.com/item?id=51072023) |
+| 10 | [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) <sub>historians.org</sub> | 463 | [109](https://news.ycombinator.com/item?id=51081074) |
 <!-- digest:end -->
