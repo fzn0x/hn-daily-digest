@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T07:08:23+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "points": 1562,
+      "comments": 341,
+      "by": "hdjY28"
+    },
+    {
+      "id": 51083354,
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "points": 1002,
+      "comments": 2139,
+      "by": "flexie"
+    },
+    {
+      "id": 51093851,
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "points": 885,
+      "comments": 305,
+      "by": "prototo3"
+    },
+    {
+      "id": 51090336,
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "points": 780,
+      "comments": 134,
+      "by": "_doctor_love"
+    },
+    {
+      "id": 51093501,
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "points": 742,
+      "comments": 355,
+      "by": "LawnGnome"
+    },
+    {
+      "id": 51090466,
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "points": 533,
+      "comments": 138,
+      "by": "geerlingguy"
+    },
+    {
+      "id": 51093131,
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "points": 482,
+      "comments": 247,
+      "by": "airhangerf15"
+    },
+    {
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "points": 404,
+      "comments": 121,
+      "by": "ChrisArchitect"
+    },
+    {
+      "id": 51097445,
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "points": 395,
+      "comments": 269,
+      "by": "matthieu_bl"
+    },
+    {
+      "id": 51089265,
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "points": 251,
+      "comments": 97,
+      "by": "mysterydip"
+    },
+    {
+      "id": 51098769,
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "points": 240,
+      "comments": 127,
+      "by": "razorbeamz"
+    },
+    {
+      "id": 51095312,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "points": 183,
+      "comments": 39,
+      "by": "WaluigiBSOD"
+    },
+    {
+      "id": 51092939,
+      "title": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "points": 171,
+      "comments": 93,
+      "by": "bookofjoe"
+    },
+    {
+      "id": 51097400,
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "points": 159,
+      "comments": 67,
+      "by": "jxmorris12"
+    },
+    {
+      "id": 51097527,
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "points": 138,
+      "comments": 65,
+      "by": "mmh0000"
+    },
+    {
+      "id": 51093092,
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "points": 118,
+      "comments": 38,
+      "by": "hakunin"
+    },
+    {
+      "id": 51069475,
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "points": 116,
+      "comments": 21,
+      "by": "ibobev"
+    },
+    {
+      "id": 51094636,
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "points": 100,
+      "comments": 30,
+      "by": "Reubend"
+    },
+    {
+      "id": 51097345,
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "points": 78,
+      "comments": 42,
+      "by": "1659447091"
+    },
+    {
+      "id": 51096845,
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "points": 69,
+      "comments": 11,
+      "by": "jruohonen"
+    },
+    {
+      "id": 51096046,
+      "title": "Progress in the slow removal of high memory",
+      "url": "https://lwn.net/Articles/1111617/",
+      "points": 57,
+      "comments": 7,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51071582,
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "points": 53,
+      "comments": 17,
+      "by": "jaypatelani"
+    },
+    {
+      "id": 51078317,
+      "title": "DOS64SMP \u2013 x86-64 DOS Extender",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp",
+      "points": 48,
+      "comments": 1,
+      "by": "userbinator"
+    },
+    {
+      "id": 51099356,
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "points": 46,
+      "comments": 6,
+      "by": "frostbyte64"
+    },
+    {
+      "id": 51099528,
+      "title": "AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "points": 44,
+      "comments": 20,
+      "by": "the-mitr"
+    },
+    {
+      "id": 51098599,
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "points": 39,
+      "comments": 6,
+      "by": "zdw"
+    },
+    {
+      "id": 51098063,
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "points": 28,
+      "comments": 5,
+      "by": "ChrisArchitect"
+    },
+    {
+      "id": 51067945,
+      "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+      "url": "https://github.com/swipt-automation/Swipterm",
+      "points": 14,
+      "comments": 3,
+      "by": "polyrand"
+    },
+    {
+      "id": 51084377,
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
+      "points": 12,
+      "comments": 0,
+      "by": "oersted"
+    },
+    {
+      "id": 51079151,
+      "title": "Show HN: gpucc \u2013 A C compiler that runs on the GPU",
+      "url": "https://github.com/kklemon/gpucc",
+      "points": 5,
+      "comments": 0,
+      "by": "kklemon"
+    }
+  ]
+}

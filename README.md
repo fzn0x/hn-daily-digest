@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-28](archive/2026/12/2026-12-28.md)
+### Latest: [2026-12-29](archive/2026/12/2026-12-29.md)
 
-Top 10 of 80 stories so far, last updated 2026-12-28 22:38 UTC. **60** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-29 07:08 UTC. **61** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) <sub>twitter.com</sub> | 2753 | [736](https://news.ycombinator.com/item?id=51080837) |
-| 2 | [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) <sub>twitter.com</sub> | 1662 | [504](https://news.ycombinator.com/item?id=51086611) |
-| 3 | [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) <sub>joshstrange.com</sub> | 1518 | [630](https://news.ycombinator.com/item?id=51074546) |
-| 4 | [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) <sub>apnews.com</sub> | 766 | [1820](https://news.ycombinator.com/item?id=51083354) |
-| 5 | [I'm Exhausted](https://news.ycombinator.com/item?id=51083345) <sub>news.ycombinator.com</sub> | 707 | [300](https://news.ycombinator.com/item?id=51083345) |
-| 6 | [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) <sub>eprint.iacr.org</sub> | 621 | [187](https://news.ycombinator.com/item?id=51072633) |
-| 7 | [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) <sub>media.mit.edu</sub> | 592 | [46](https://news.ycombinator.com/item?id=51065904) |
-| 8 | [Time to DeClaude](https://de-claude.net/) <sub>de-claude.net</sub> | 588 | [109](https://news.ycombinator.com/item?id=51093837) |
-| 9 | [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) <sub>chunkofcoal.com</sub> | 586 | [103](https://news.ycombinator.com/item?id=51075712) |
-| 10 | [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) <sub>axxzywastaken.github.io</sub> | 555 | [284](https://news.ycombinator.com/item?id=51080048) |
+| 1 | [Time to DeClaude](https://de-claude.net/) <sub>de-claude.net</sub> | 1562 | [341](https://news.ycombinator.com/item?id=51093837) |
+| 2 | [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) <sub>apnews.com</sub> | 1002 | [2139](https://news.ycombinator.com/item?id=51083354) |
+| 3 | [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) <sub>github.com</sub> | 885 | [305](https://news.ycombinator.com/item?id=51093851) |
+| 4 | [Claymation with Three.js](https://github.com/fournarin/claymation) <sub>github.com</sub> | 780 | [134](https://news.ycombinator.com/item?id=51090336) |
+| 5 | [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) <sub>lwn.net</sub> | 742 | [355](https://news.ycombinator.com/item?id=51093501) |
+| 6 | [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) <sub>lava.security</sub> | 533 | [138](https://news.ycombinator.com/item?id=51090466) |
+| 7 | [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) <sub>fredgao.com</sub> | 482 | [247](https://news.ycombinator.com/item?id=51093131) |
+| 8 | [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) <sub>publicdomainreview.org</sub> | 404 | [121](https://news.ycombinator.com/item?id=51092981) |
+| 9 | [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) <sub>support.claude.com</sub> | 395 | [269](https://news.ycombinator.com/item?id=51097445) |
+| 10 | [QBasically](https://www.qbasically.com/) <sub>qbasically.com</sub> | 251 | [97](https://news.ycombinator.com/item?id=51089265) |
 <!-- digest:end -->
