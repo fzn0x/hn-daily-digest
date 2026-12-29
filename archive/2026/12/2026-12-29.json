@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T17:17:32+00:00",
-  "snapshots": 2,
+  "updated_at": "2026-12-29T23:46:23+00:00",
+  "snapshots": 3,
   "stories": [
     {
       "id": 51093837,
@@ -10,6 +10,14 @@
       "points": 1562,
       "comments": 341,
       "by": "hdjY28"
+    },
+    {
+      "id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "points": 1458,
+      "comments": 739,
+      "by": "acossta"
     },
     {
       "id": 51097445,
@@ -60,14 +68,6 @@
       "by": "LawnGnome"
     },
     {
-      "id": 51104011,
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "points": 735,
-      "comments": 411,
-      "by": "acossta"
-    },
-    {
       "id": 51097527,
       "title": "OpenRouter for Uncensored Models",
       "url": "https://openuncensored.com",
@@ -84,6 +84,14 @@
       "by": "ChrisArchitect"
     },
     {
+      "id": 51109070,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "points": 537,
+      "comments": 193,
+      "by": "MrFinch"
+    },
+    {
       "id": 51090466,
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
@@ -92,12 +100,28 @@
       "by": "geerlingguy"
     },
     {
+      "id": 51106419,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "points": 529,
+      "comments": 221,
+      "by": "plurby"
+    },
+    {
       "id": 51102198,
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "points": 490,
       "comments": 262,
       "by": "g0xA52A2A"
+    },
+    {
+      "id": 51105330,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "points": 416,
+      "comments": 110,
+      "by": "CostasSarantino"
     },
     {
       "id": 51101985,
@@ -132,6 +156,22 @@
       "by": "jxmorris12"
     },
     {
+      "id": 51104263,
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "points": 309,
+      "comments": 102,
+      "by": "cainxinth"
+    },
+    {
+      "id": 51102377,
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "points": 280,
+      "comments": 195,
+      "by": "eab-"
+    },
+    {
       "id": 51089265,
       "title": "QBasically",
       "url": "https://www.qbasically.com/",
@@ -148,12 +188,28 @@
       "by": "razorbeamz"
     },
     {
+      "id": 51106023,
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "points": 228,
+      "comments": 24,
+      "by": "freelaptops"
+    },
+    {
       "id": 51101836,
       "title": "Times the US military tried to shoot down the planet Venus",
       "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
       "points": 221,
       "comments": 48,
       "by": "vincengomes"
+    },
+    {
+      "id": 51109767,
+      "title": "Ask HN: Best short but information dense books?",
+      "url": null,
+      "points": 191,
+      "comments": 144,
+      "by": "ex-aws-dude"
     },
     {
       "id": 51098599,
@@ -172,20 +228,20 @@
       "by": "bookofjoe"
     },
     {
-      "id": 51102377,
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "url": "https://github.com/constantterm/gln",
-      "points": 157,
-      "comments": 105,
-      "by": "eab-"
+      "id": 51107070,
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "points": 127,
+      "comments": 13,
+      "by": "kpdyer"
     },
     {
-      "id": 51105330,
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
+      "id": 51110905,
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "points": 124,
-      "comments": 34,
-      "by": "CostasSarantino"
+      "comments": 42,
+      "by": "chungusman"
     },
     {
       "id": 51063549,
@@ -196,12 +252,28 @@
       "by": "tosh"
     },
     {
+      "id": 51109304,
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "points": 120,
+      "comments": 21,
+      "by": "agusnicco"
+    },
+    {
       "id": 51093092,
       "title": "Old cRPGs on a Cheap Plastic Handheld",
       "url": "https://max.engineer/miyoo-flip-crpgs",
       "points": 118,
       "comments": 38,
       "by": "hakunin"
+    },
+    {
+      "id": 51108394,
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "points": 118,
+      "comments": 48,
+      "by": "layer8"
     },
     {
       "id": 51069475,
@@ -228,6 +300,14 @@
       "by": "saretup"
     },
     {
+      "id": 51106581,
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "points": 107,
+      "comments": 9,
+      "by": "giuliomagnifico"
+    },
+    {
       "id": 51094636,
       "title": "Show HN: Stem Fission, a new music source separation model",
       "url": "https://github.com/facebookresearch/stem-fission",
@@ -250,6 +330,14 @@
       "points": 87,
       "comments": 35,
       "by": "userbinator"
+    },
+    {
+      "id": 51099258,
+      "title": "EWM \u2013 Emacs Wayland Manager",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "points": 87,
+      "comments": 7,
+      "by": "long____cat"
     },
     {
       "id": 51097345,
@@ -284,12 +372,20 @@
       "by": "jruohonen"
     },
     {
-      "id": 51104263,
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-      "points": 68,
-      "comments": 18,
-      "by": "cainxinth"
+      "id": 51108351,
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "points": 64,
+      "comments": 15,
+      "by": "usdogu"
+    },
+    {
+      "id": 51109261,
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "points": 61,
+      "comments": 21,
+      "by": "marklit"
     },
     {
       "id": 51096046,
@@ -316,12 +412,36 @@
       "by": "bookofjoe"
     },
     {
+      "id": 51099219,
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "points": 51,
+      "comments": 28,
+      "by": "imshuhao"
+    },
+    {
       "id": 51078317,
       "title": "DOS64SMP \u2013 x86-64 DOS Extender",
       "url": "https://github.com/TheWhiteAmbit/dos64smp",
       "points": 48,
       "comments": 1,
       "by": "userbinator"
+    },
+    {
+      "id": 51105149,
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "points": 48,
+      "comments": 13,
+      "by": "theanonymousone"
+    },
+    {
+      "id": 51098273,
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "url": "https://blog.magnolia-ca.eu/signer/",
+      "points": 47,
+      "comments": 2,
+      "by": "todsacerdoti"
     },
     {
       "id": 51099356,
@@ -356,12 +476,52 @@
       "by": "thunderbong"
     },
     {
+      "id": 51098506,
+      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "points": 41,
+      "comments": 8,
+      "by": "titusblair"
+    },
+    {
+      "id": 51110347,
+      "title": "String operations are evil, pick a better data structure instead",
+      "url": "https://boppreh.com/strings",
+      "points": 38,
+      "comments": 13,
+      "by": "BoppreH"
+    },
+    {
       "id": 51104172,
       "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
       "url": null,
       "points": 37,
       "comments": 39,
       "by": "go_elmo"
+    },
+    {
+      "id": 51106701,
+      "title": "TexFont: A font that typesets LaTeX",
+      "url": "https://theblazehen.github.io/texfont/",
+      "points": 36,
+      "comments": 7,
+      "by": "behnamoh"
+    },
+    {
+      "id": 51094921,
+      "title": "NTP Pool: Overserved and underserved countries",
+      "url": "https://news.ntppool.org/2026/12/country-capacity/",
+      "points": 31,
+      "comments": 5,
+      "by": "geerlingguy"
+    },
+    {
+      "id": 51104864,
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "points": 30,
+      "comments": 6,
+      "by": "JohnLeitch"
     },
     {
       "id": 51098063,
@@ -372,12 +532,36 @@
       "by": "ChrisArchitect"
     },
     {
-      "id": 51106023,
-      "title": "Building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "points": 22,
-      "comments": 3,
-      "by": "freelaptops"
+      "id": 51102137,
+      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "points": 26,
+      "comments": 4,
+      "by": "champike"
+    },
+    {
+      "id": 51109285,
+      "title": "How Postgres Gets Developed",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "points": 19,
+      "comments": 1,
+      "by": "craigkerstiens"
+    },
+    {
+      "id": 51095675,
+      "title": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+      "url": "https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/",
+      "points": 18,
+      "comments": 4,
+      "by": "appropriateask"
+    },
+    {
+      "id": 51103200,
+      "title": "Building a Statically Typed Shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "points": 17,
+      "comments": 1,
+      "by": "crowdhailer"
     },
     {
       "id": 51097277,
@@ -404,6 +588,14 @@
       "by": "oersted"
     },
     {
+      "id": 51098743,
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "points": 9,
+      "comments": 1,
+      "by": "santiagovela"
+    },
+    {
       "id": 51086379,
       "title": "Counting large numbers of events in small floating point registers",
       "url": "https://dotat.at/@/2026-12-02-approx-count.html",
@@ -412,20 +604,20 @@
       "by": "surprisetalk"
     },
     {
+      "id": 51111927,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "points": 6,
+      "comments": 0,
+      "by": "notfried"
+    },
+    {
       "id": 51079151,
       "title": "Show HN: gpucc \u2013 A C compiler that runs on the GPU",
       "url": "https://github.com/kklemon/gpucc",
       "points": 5,
       "comments": 0,
       "by": "kklemon"
-    },
-    {
-      "id": 51106419,
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "points": 3,
-      "comments": 0,
-      "by": "plurby"
     }
   ]
 }
