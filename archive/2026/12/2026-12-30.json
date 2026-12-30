@@ -1,31 +1,55 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T06:32:26+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-30T17:05:25+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 51104011,
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "points": 1622,
-      "comments": 810,
+      "points": 1727,
+      "comments": 859,
       "by": "acossta"
     },
     {
       "id": 51109070,
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "points": 962,
-      "comments": 394,
+      "points": 1321,
+      "comments": 584,
       "by": "MrFinch"
+    },
+    {
+      "id": 51114459,
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "points": 1099,
+      "comments": 481,
+      "by": "fireflysentinel"
     },
     {
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
-      "points": 653,
-      "comments": 274,
+      "points": 852,
+      "comments": 395,
       "by": "plurby"
+    },
+    {
+      "id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": null,
+      "points": 849,
+      "comments": 566,
+      "by": "amarlearning"
+    },
+    {
+      "id": 51109767,
+      "title": "Ask HN: Best short but information dense books?",
+      "url": null,
+      "points": 736,
+      "comments": 491,
+      "by": "ex-aws-dude"
     },
     {
       "id": 51105330,
@@ -36,14 +60,6 @@
       "by": "CostasSarantino"
     },
     {
-      "id": 51109767,
-      "title": "Ask HN: Best short but information dense books?",
-      "url": null,
-      "points": 462,
-      "comments": 338,
-      "by": "ex-aws-dude"
-    },
-    {
       "id": 51110905,
       "title": "Why is everyone making the same game?",
       "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
@@ -52,12 +68,52 @@
       "by": "chungusman"
     },
     {
+      "id": 51105149,
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "points": 380,
+      "comments": 253,
+      "by": "theanonymousone"
+    },
+    {
       "id": 51106581,
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "points": 259,
-      "comments": 33,
+      "points": 379,
+      "comments": 61,
       "by": "giuliomagnifico"
+    },
+    {
+      "id": 51111927,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "points": 352,
+      "comments": 31,
+      "by": "notfried"
+    },
+    {
+      "id": 51094394,
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "points": 294,
+      "comments": 212,
+      "by": "882542F3884314B"
+    },
+    {
+      "id": 51104864,
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "points": 259,
+      "comments": 112,
+      "by": "JohnLeitch"
+    },
+    {
+      "id": 51117176,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "points": 258,
+      "comments": 157,
+      "by": "hubraumhugo"
     },
     {
       "id": 51106023,
@@ -68,20 +124,20 @@
       "by": "freelaptops"
     },
     {
-      "id": 51111927,
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "points": 225,
-      "comments": 19,
-      "by": "notfried"
+      "id": 51110347,
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "points": 247,
+      "comments": 127,
+      "by": "BoppreH"
     },
     {
-      "id": 51105149,
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "points": 211,
-      "comments": 106,
-      "by": "theanonymousone"
+      "id": 51115249,
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "points": 242,
+      "comments": 84,
+      "by": "piyh"
     },
     {
       "id": 51109304,
@@ -108,6 +164,14 @@
       "by": "ykgoon"
     },
     {
+      "id": 51115843,
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "points": 159,
+      "comments": 53,
+      "by": "matt_d"
+    },
+    {
       "id": 51099258,
       "title": "EWM \u2013 Emacs Wayland Manager",
       "url": "https://codeberg.org/ezemtsov/ewm",
@@ -124,20 +188,12 @@
       "by": "usdogu"
     },
     {
-      "id": 51104864,
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "points": 140,
-      "comments": 68,
-      "by": "JohnLeitch"
-    },
-    {
-      "id": 51110347,
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings",
-      "points": 139,
-      "comments": 65,
-      "by": "BoppreH"
+      "id": 51119124,
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "points": 148,
+      "comments": 80,
+      "by": "cainxinth"
     },
     {
       "id": 51098506,
@@ -156,12 +212,44 @@
       "by": "imshuhao"
     },
     {
+      "id": 51073518,
+      "title": "Ttf.wtf \u2013 Lying with Ligatures",
+      "url": "https://ttf.wtf/",
+      "points": 106,
+      "comments": 45,
+      "by": "beepp"
+    },
+    {
       "id": 51109261,
       "title": "5.4M Solar Panels",
       "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
       "points": 102,
       "comments": 47,
       "by": "marklit"
+    },
+    {
+      "id": 51077779,
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "points": 97,
+      "comments": 58,
+      "by": "bookofjoe"
+    },
+    {
+      "id": 51076195,
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "points": 95,
+      "comments": 23,
+      "by": "mands"
+    },
+    {
+      "id": 51118740,
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "points": 93,
+      "comments": 27,
+      "by": "ryan-c"
     },
     {
       "id": 51106701,
@@ -180,14 +268,6 @@
       "by": "champike"
     },
     {
-      "id": 51114459,
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "points": 90,
-      "comments": 37,
-      "by": "fireflysentinel"
-    },
-    {
       "id": 51114179,
       "title": "France's National Assembly website defaced",
       "url": "https://www.assemblee-nationale.fr/",
@@ -196,12 +276,20 @@
       "by": "LelouBil"
     },
     {
-      "id": 51094394,
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "points": 74,
-      "comments": 141,
-      "by": "882542F3884314B"
+      "id": 51096515,
+      "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+      "url": "https://github.com/jjba23/anansi",
+      "points": 62,
+      "comments": 9,
+      "by": "jjba23"
+    },
+    {
+      "id": 51119282,
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "points": 53,
+      "comments": 34,
+      "by": "pombo"
     },
     {
       "id": 51103200,
@@ -212,6 +300,22 @@
       "by": "crowdhailer"
     },
     {
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "points": 47,
+      "comments": 1,
+      "by": "frabjoused"
+    },
+    {
+      "id": 51104448,
+      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "url": "https://github.com/xorvoid/sectorc",
+      "points": 46,
+      "comments": 4,
+      "by": "gidellav"
+    },
+    {
       "id": 51100388,
       "title": "Building a joyful and extensive font-testing machine",
       "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
@@ -220,12 +324,52 @@
       "by": "chantepierre"
     },
     {
+      "id": 51091612,
+      "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "points": 32,
+      "comments": 8,
+      "by": "worik"
+    },
+    {
+      "id": 51119713,
+      "title": "Who Gets the Moon's Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "points": 29,
+      "comments": 2,
+      "by": "pseudolus"
+    },
+    {
+      "id": 51119693,
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "points": 27,
+      "comments": 5,
+      "by": "amarcheschi"
+    },
+    {
+      "id": 51120164,
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "points": 22,
+      "comments": 10,
+      "by": "danirod"
+    },
+    {
       "id": 51099688,
       "title": "An image diffusion model inside a font",
       "url": "https://glyphs.maxbridgland.com/",
       "points": 18,
       "comments": 3,
       "by": "mortenjorck"
+    },
+    {
+      "id": 51090634,
+      "title": "Finding the Cattle Queen",
+      "url": "https://www.nplusonemag.com/online-only/online-only/finding-the-cattle-queen/",
+      "points": 7,
+      "comments": 0,
+      "by": "NaOH"
     },
     {
       "id": 51074882,
@@ -242,6 +386,14 @@
       "points": 4,
       "comments": 1,
       "by": "ferryth"
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "points": 4,
+      "comments": 0,
+      "by": "jonathanhuang"
     }
   ]
 }
