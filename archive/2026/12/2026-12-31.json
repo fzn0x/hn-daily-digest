@@ -1,8 +1,16 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T17:16:35+00:00",
-  "snapshots": 2,
+  "updated_at": "2026-12-31T23:40:56+00:00",
+  "snapshots": 3,
   "stories": [
+    {
+      "id": 51133672,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "points": 1246,
+      "comments": 447,
+      "by": "ff00rr"
+    },
     {
       "id": 51090202,
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -36,6 +44,14 @@
       "by": "jonathanhuang"
     },
     {
+      "id": 51130763,
+      "title": "Tell HN: Happy New Year",
+      "url": null,
+      "points": 677,
+      "comments": 241,
+      "by": "pranshuchittora"
+    },
+    {
       "id": 51120843,
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
@@ -52,12 +68,20 @@
       "by": "jacobedawson"
     },
     {
-      "id": 51133672,
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "points": 572,
-      "comments": 228,
-      "by": "ff00rr"
+      "id": 51134890,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 565,
+      "comments": 523,
+      "by": "saaaaaam"
+    },
+    {
+      "id": 51138528,
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "points": 517,
+      "comments": 372,
+      "by": "jdoliner"
     },
     {
       "id": 51121362,
@@ -68,12 +92,12 @@
       "by": "speckx"
     },
     {
-      "id": 51130763,
-      "title": "Tell HN: Happy New Year",
-      "url": null,
-      "points": 460,
-      "comments": 163,
-      "by": "pranshuchittora"
+      "id": 51136885,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 439,
+      "comments": 99,
+      "by": "jasondavies"
     },
     {
       "id": 51130327,
@@ -82,6 +106,14 @@
       "points": 402,
       "comments": 412,
       "by": "vrganj"
+    },
+    {
+      "id": 51133483,
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "points": 393,
+      "comments": 252,
+      "by": "cainxinth"
     },
     {
       "id": 51127182,
@@ -124,12 +156,36 @@
       "by": "daniel_j"
     },
     {
+      "id": 51131787,
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "points": 292,
+      "comments": 51,
+      "by": "mfrw"
+    },
+    {
       "id": 51129807,
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "points": 192,
-      "comments": 59,
+      "points": 258,
+      "comments": 80,
       "by": "_ZeD_"
+    },
+    {
+      "id": 51138850,
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "points": 246,
+      "comments": 106,
+      "by": "babelfish"
+    },
+    {
+      "id": 51132881,
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "points": 236,
+      "comments": 144,
+      "by": "nwcs"
     },
     {
       "id": 51118740,
@@ -164,12 +220,20 @@
       "by": "leventhorizon"
     },
     {
-      "id": 51131787,
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "points": 164,
-      "comments": 31,
-      "by": "mfrw"
+      "id": 51133629,
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "points": 167,
+      "comments": 77,
+      "by": "ndr"
+    },
+    {
+      "id": 51132740,
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "points": 154,
+      "comments": 100,
+      "by": "ghuntley"
     },
     {
       "id": 51125212,
@@ -196,6 +260,14 @@
       "by": "Rezo"
     },
     {
+      "id": 51135159,
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "points": 137,
+      "comments": 38,
+      "by": "SJMG"
+    },
+    {
       "id": 51130541,
       "title": "ARTEX attacks and how to stop them",
       "url": "https://stopartex.com/ttps",
@@ -204,12 +276,20 @@
       "by": "charlieekelly"
     },
     {
-      "id": 51133483,
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "points": 123,
-      "comments": 81,
-      "by": "cainxinth"
+      "id": 51103500,
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "points": 126,
+      "comments": 91,
+      "by": "bookofjoe"
+    },
+    {
+      "id": 51088569,
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "points": 119,
+      "comments": 30,
+      "by": "dverlaeckt80"
     },
     {
       "id": 51116563,
@@ -220,14 +300,6 @@
       "by": "ndr"
     },
     {
-      "id": 51132881,
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "points": 116,
-      "comments": 72,
-      "by": "nwcs"
-    },
-    {
       "id": 51133791,
       "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
       "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
@@ -236,28 +308,12 @@
       "by": "saltysalt"
     },
     {
-      "id": 51132740,
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "url": "https://ghuntley.com/quine/",
-      "points": 95,
-      "comments": 64,
-      "by": "ghuntley"
-    },
-    {
       "id": 51132311,
       "title": "Kimi 3.2 Flash (332B)",
       "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
       "points": 90,
       "comments": 41,
       "by": "jamesblonde"
-    },
-    {
-      "id": 51133629,
-      "title": "Niri 26.12 Released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "points": 86,
-      "comments": 33,
-      "by": "ndr"
     },
     {
       "id": 51119713,
@@ -290,6 +346,14 @@
       "points": 81,
       "comments": 29,
       "by": "coloneltcb"
+    },
+    {
+      "id": 51137522,
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "points": 80,
+      "comments": 15,
+      "by": "frabjoused"
     },
     {
       "id": 51125868,
@@ -332,6 +396,14 @@
       "by": "zdw"
     },
     {
+      "id": 51139671,
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": null,
+      "points": 69,
+      "comments": 39,
+      "by": "matt3210"
+    },
+    {
       "id": 51119503,
       "title": "JD.com to train 100k engineers to run robots remotely",
       "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
@@ -346,6 +418,14 @@
       "points": 66,
       "comments": 31,
       "by": "knz42"
+    },
+    {
+      "id": 51139415,
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "points": 63,
+      "comments": 31,
+      "by": "EA-3167"
     },
     {
       "id": 51129158,
@@ -364,14 +444,6 @@
       "by": "surprisetalk"
     },
     {
-      "id": 51103500,
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "points": 50,
-      "comments": 20,
-      "by": "bookofjoe"
-    },
-    {
       "id": 51132170,
       "title": "Goodbye EC-256",
       "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
@@ -388,6 +460,14 @@
       "by": "zdw"
     },
     {
+      "id": 51109911,
+      "title": "Simulation of Gravitation",
+      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "points": 46,
+      "comments": 6,
+      "by": "ibobev"
+    },
+    {
       "id": 51081645,
       "title": "What's Under VLC's Santa Hat?",
       "url": "https://priyavr.at/blog/vlc-santa-hat/",
@@ -396,12 +476,52 @@
       "by": "prvt"
     },
     {
+      "id": 51138194,
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "points": 44,
+      "comments": 9,
+      "by": "Jimmc414"
+    },
+    {
       "id": 51132673,
       "title": "Unrequested \"safety\" changes by Claude",
       "url": "https://claude-safety-audit.hambonethewise.workers.dev",
       "points": 38,
       "comments": 7,
       "by": "Alifatisk"
+    },
+    {
+      "id": 51139409,
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": null,
+      "points": 38,
+      "comments": 15,
+      "by": "Michelangelo11"
+    },
+    {
+      "id": 51139625,
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "points": 34,
+      "comments": 9,
+      "by": "whythismatters"
+    },
+    {
+      "id": 51105134,
+      "title": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
+      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+      "points": 28,
+      "comments": 8,
+      "by": "speckx"
+    },
+    {
+      "id": 51139180,
+      "title": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "points": 28,
+      "comments": 1,
+      "by": "pizlonator"
     },
     {
       "id": 51103957,
@@ -420,12 +540,20 @@
       "by": "znano"
     },
     {
-      "id": 51135159,
-      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "points": 15,
-      "comments": 0,
-      "by": "SJMG"
+      "id": 51138678,
+      "title": "No One Knows What's Coming",
+      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+      "points": 19,
+      "comments": 6,
+      "by": "ingve"
+    },
+    {
+      "id": 51134572,
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "points": 17,
+      "comments": 1,
+      "by": "todsacerdoti"
     },
     {
       "id": 51109237,
@@ -436,12 +564,44 @@
       "by": "mikeshi42"
     },
     {
+      "id": 51099077,
+      "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+      "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+      "points": 13,
+      "comments": 1,
+      "by": "subaelyo"
+    },
+    {
       "id": 51135083,
       "title": "Microsoft's AI Chief: 15 predictions for 2027",
       "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
       "points": 12,
       "comments": 10,
       "by": "uxcolumbo"
+    },
+    {
+      "id": 51139488,
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "points": 10,
+      "comments": 0,
+      "by": "leonidasv"
+    },
+    {
+      "id": 51139410,
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "points": 9,
+      "comments": 0,
+      "by": "gregsadetsky"
+    },
+    {
+      "id": 51102844,
+      "title": "Eliminating Dead Code: Strategies and Risks",
+      "url": "https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/",
+      "points": 7,
+      "comments": 1,
+      "by": "jruohonen"
     },
     {
       "id": 51075048,

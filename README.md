@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-31](archive/2026/12/2026-12-31.md)
 
-Top 10 of 56 stories so far, last updated 2026-12-31 17:16 UTC. **63** days archived.
+Top 10 of 76 stories so far, last updated 2026-12-31 23:40 UTC. **63** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) <sub>news.ycombinator.com</sub> | 1114 | [753](https://news.ycombinator.com/item?id=51090202) |
-| 2 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 1093 | [395](https://news.ycombinator.com/item?id=51130170) |
-| 3 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) <sub>ladybird.org</sub> | 1055 | [489](https://news.ycombinator.com/item?id=51120999) |
-| 4 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) <sub>jonathanlhuang.com</sub> | 909 | [194](https://news.ycombinator.com/item?id=51120884) |
-| 5 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) <sub>github.com</sub> | 675 | [185](https://news.ycombinator.com/item?id=51120843) |
-| 6 | [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) <sub>csrc.nist.gov</sub> | 665 | [420](https://news.ycombinator.com/item?id=51125724) |
-| 7 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) <sub>mooth.ai</sub> | 572 | [228](https://news.ycombinator.com/item?id=51133672) |
-| 8 | [Down the USB-C rabbit hole](https://chuck.is/usb-c/) <sub>chuck.is</sub> | 500 | [298](https://news.ycombinator.com/item?id=51121362) |
-| 9 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) <sub>news.ycombinator.com</sub> | 460 | [163](https://news.ycombinator.com/item?id=51130763) |
-| 10 | [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) <sub>tamilguardian.com</sub> | 402 | [412](https://news.ycombinator.com/item?id=51130327) |
+| 1 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) <sub>mooth.ai</sub> | 1246 | [447](https://news.ycombinator.com/item?id=51133672) |
+| 2 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) <sub>news.ycombinator.com</sub> | 1114 | [753](https://news.ycombinator.com/item?id=51090202) |
+| 3 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 1093 | [395](https://news.ycombinator.com/item?id=51130170) |
+| 4 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) <sub>ladybird.org</sub> | 1055 | [489](https://news.ycombinator.com/item?id=51120999) |
+| 5 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) <sub>jonathanlhuang.com</sub> | 909 | [194](https://news.ycombinator.com/item?id=51120884) |
+| 6 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) <sub>news.ycombinator.com</sub> | 677 | [241](https://news.ycombinator.com/item?id=51130763) |
+| 7 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) <sub>github.com</sub> | 675 | [185](https://news.ycombinator.com/item?id=51120843) |
+| 8 | [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) <sub>csrc.nist.gov</sub> | 665 | [420](https://news.ycombinator.com/item?id=51125724) |
+| 9 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 565 | [523](https://news.ycombinator.com/item?id=51134890) |
+| 10 | [Grok 5](https://spacexsi.com/news/grok-5) <sub>spacexsi.com</sub> | 517 | [372](https://news.ycombinator.com/item?id=51138528) |
 <!-- digest:end -->
