@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-31](archive/2026/12/2026-12-31.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-31 06:25 UTC. **63** days archived.
+Top 10 of 56 stories so far, last updated 2026-12-31 17:16 UTC. **63** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
 | 1 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) <sub>news.ycombinator.com</sub> | 1114 | [753](https://news.ycombinator.com/item?id=51090202) |
-| 2 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) <sub>ladybird.org</sub> | 1055 | [489](https://news.ycombinator.com/item?id=51120999) |
-| 3 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) <sub>jonathanlhuang.com</sub> | 909 | [194](https://news.ycombinator.com/item?id=51120884) |
-| 4 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) <sub>github.com</sub> | 482 | [147](https://news.ycombinator.com/item?id=51120843) |
-| 5 | [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) <sub>csrc.nist.gov</sub> | 476 | [315](https://news.ycombinator.com/item?id=51125724) |
-| 6 | [Down the USB-C rabbit hole](https://chuck.is/usb-c/) <sub>chuck.is</sub> | 383 | [230](https://news.ycombinator.com/item?id=51121362) |
-| 7 | [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) <sub>reddit.com</sub> | 382 | [96](https://news.ycombinator.com/item?id=51127182) |
-| 8 | [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) <sub>chrs.wales</sub> | 374 | [149](https://news.ycombinator.com/item?id=51123718) |
-| 9 | [Vegetables are now half as nutritious than 60 years ago](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) <sub>independent.co.uk</sub> | 310 | [142](https://news.ycombinator.com/item?id=51120890) |
-| 10 | [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color \[video\]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) <sub>media.ccc.de</sub> | 191 | [53](https://news.ycombinator.com/item?id=51118740) |
+| 2 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 1093 | [395](https://news.ycombinator.com/item?id=51130170) |
+| 3 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) <sub>ladybird.org</sub> | 1055 | [489](https://news.ycombinator.com/item?id=51120999) |
+| 4 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) <sub>jonathanlhuang.com</sub> | 909 | [194](https://news.ycombinator.com/item?id=51120884) |
+| 5 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) <sub>github.com</sub> | 675 | [185](https://news.ycombinator.com/item?id=51120843) |
+| 6 | [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) <sub>csrc.nist.gov</sub> | 665 | [420](https://news.ycombinator.com/item?id=51125724) |
+| 7 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) <sub>mooth.ai</sub> | 572 | [228](https://news.ycombinator.com/item?id=51133672) |
+| 8 | [Down the USB-C rabbit hole](https://chuck.is/usb-c/) <sub>chuck.is</sub> | 500 | [298](https://news.ycombinator.com/item?id=51121362) |
+| 9 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) <sub>news.ycombinator.com</sub> | 460 | [163](https://news.ycombinator.com/item?id=51130763) |
+| 10 | [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) <sub>tamilguardian.com</sub> | 402 | [412](https://news.ycombinator.com/item?id=51130327) |
 <!-- digest:end -->

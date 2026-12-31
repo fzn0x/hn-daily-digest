@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T06:25:32+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-31T17:16:35+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 51090202,
@@ -10,6 +10,14 @@
       "points": 1114,
       "comments": 753,
       "by": "amarlearning"
+    },
+    {
+      "id": 51130170,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 1093,
+      "comments": 395,
+      "by": "jacquesm"
     },
     {
       "id": 51120999,
@@ -31,25 +39,49 @@
       "id": 51120843,
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "points": 482,
-      "comments": 147,
+      "points": 675,
+      "comments": 185,
       "by": "idempotent_"
     },
     {
       "id": 51125724,
-      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "title": "Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "points": 476,
-      "comments": 315,
+      "points": 665,
+      "comments": 420,
       "by": "jacobedawson"
+    },
+    {
+      "id": 51133672,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "points": 572,
+      "comments": 228,
+      "by": "ff00rr"
     },
     {
       "id": 51121362,
       "title": "Down the USB-C rabbit hole",
       "url": "https://chuck.is/usb-c/",
-      "points": 383,
-      "comments": 230,
+      "points": 500,
+      "comments": 298,
       "by": "speckx"
+    },
+    {
+      "id": 51130763,
+      "title": "Tell HN: Happy New Year",
+      "url": null,
+      "points": 460,
+      "comments": 163,
+      "by": "pranshuchittora"
+    },
+    {
+      "id": 51130327,
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "points": 402,
+      "comments": 412,
+      "by": "vrganj"
     },
     {
       "id": 51127182,
@@ -76,12 +108,44 @@
       "by": "Tomte"
     },
     {
+      "id": 51127216,
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "points": 304,
+      "comments": 101,
+      "by": "handfuloflight"
+    },
+    {
+      "id": 51131916,
+      "title": "4chan has now banned real pornography site-wide",
+      "url": null,
+      "points": 302,
+      "comments": 413,
+      "by": "daniel_j"
+    },
+    {
+      "id": 51129807,
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "points": 192,
+      "comments": 59,
+      "by": "_ZeD_"
+    },
+    {
       "id": 51118740,
       "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
       "points": 191,
       "comments": 53,
       "by": "ryan-c"
+    },
+    {
+      "id": 51131263,
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "points": 182,
+      "comments": 25,
+      "by": "jeena"
     },
     {
       "id": 51076195,
@@ -100,12 +164,28 @@
       "by": "leventhorizon"
     },
     {
+      "id": 51131787,
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "points": 164,
+      "comments": 31,
+      "by": "mfrw"
+    },
+    {
       "id": 51125212,
       "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
       "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "points": 146,
       "comments": 44,
       "by": "nickdrozd"
+    },
+    {
+      "id": 51129845,
+      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "points": 145,
+      "comments": 33,
+      "by": "sunmodza"
     },
     {
       "id": 51123381,
@@ -116,12 +196,20 @@
       "by": "Rezo"
     },
     {
-      "id": 51127216,
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "points": 127,
-      "comments": 41,
-      "by": "handfuloflight"
+      "id": 51130541,
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "points": 128,
+      "comments": 70,
+      "by": "charlieekelly"
+    },
+    {
+      "id": 51133483,
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "points": 123,
+      "comments": 81,
+      "by": "cainxinth"
     },
     {
       "id": 51116563,
@@ -129,6 +217,46 @@
       "url": "https://blog.ofdisorder.de/blogs/006.html",
       "points": 117,
       "comments": 49,
+      "by": "ndr"
+    },
+    {
+      "id": 51132881,
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "points": 116,
+      "comments": 72,
+      "by": "nwcs"
+    },
+    {
+      "id": 51133791,
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "points": 97,
+      "comments": 92,
+      "by": "saltysalt"
+    },
+    {
+      "id": 51132740,
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "points": 95,
+      "comments": 64,
+      "by": "ghuntley"
+    },
+    {
+      "id": 51132311,
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "points": 90,
+      "comments": 41,
+      "by": "jamesblonde"
+    },
+    {
+      "id": 51133629,
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "points": 86,
+      "comments": 33,
       "by": "ndr"
     },
     {
@@ -188,12 +316,36 @@
       "by": "ndmrs"
     },
     {
+      "id": 51132243,
+      "title": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "points": 73,
+      "comments": 40,
+      "by": "leejo"
+    },
+    {
       "id": 51125610,
       "title": "Running Windows NT on a PlayStation 2",
       "url": "https://rgsilva.com/blog/ps2-nt/",
       "points": 72,
       "comments": 49,
       "by": "zdw"
+    },
+    {
+      "id": 51119503,
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "points": 68,
+      "comments": 65,
+      "by": "ilamont"
+    },
+    {
+      "id": 51133521,
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "points": 66,
+      "comments": 31,
+      "by": "knz42"
     },
     {
       "id": 51129158,
@@ -212,12 +364,52 @@
       "by": "surprisetalk"
     },
     {
+      "id": 51103500,
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "points": 50,
+      "comments": 20,
+      "by": "bookofjoe"
+    },
+    {
+      "id": 51132170,
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "points": 49,
+      "comments": 14,
+      "by": "speckx"
+    },
+    {
+      "id": 51104900,
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "points": 49,
+      "comments": 14,
+      "by": "zdw"
+    },
+    {
       "id": 51081645,
       "title": "What's Under VLC's Santa Hat?",
       "url": "https://priyavr.at/blog/vlc-santa-hat/",
       "points": 44,
       "comments": 20,
       "by": "prvt"
+    },
+    {
+      "id": 51132673,
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "points": 38,
+      "comments": 7,
+      "by": "Alifatisk"
+    },
+    {
+      "id": 51103957,
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "url": "https://foxmot.com/",
+      "points": 26,
+      "comments": 11,
+      "by": "pell"
     },
     {
       "id": 51104151,
@@ -228,12 +420,28 @@
       "by": "znano"
     },
     {
+      "id": 51135159,
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "points": 15,
+      "comments": 0,
+      "by": "SJMG"
+    },
+    {
       "id": 51109237,
       "title": "Rig the Slot Machine",
       "url": "https://michaelshi.me/blog/rig-the-slot-machine",
       "points": 14,
       "comments": 3,
       "by": "mikeshi42"
+    },
+    {
+      "id": 51135083,
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "points": 12,
+      "comments": 10,
+      "by": "uxcolumbo"
     },
     {
       "id": 51075048,
