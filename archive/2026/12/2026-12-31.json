@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T06:25:32+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": null,
+      "points": 1114,
+      "comments": 753,
+      "by": "amarlearning"
+    },
+    {
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "points": 1055,
+      "comments": 489,
+      "by": "frabjoused"
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "points": 909,
+      "comments": 194,
+      "by": "jonathanhuang"
+    },
+    {
+      "id": 51120843,
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "points": 482,
+      "comments": 147,
+      "by": "idempotent_"
+    },
+    {
+      "id": 51125724,
+      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "points": 476,
+      "comments": 315,
+      "by": "jacobedawson"
+    },
+    {
+      "id": 51121362,
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "points": 383,
+      "comments": 230,
+      "by": "speckx"
+    },
+    {
+      "id": 51127182,
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "points": 382,
+      "comments": 96,
+      "by": "devy"
+    },
+    {
+      "id": 51123718,
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "points": 374,
+      "comments": 149,
+      "by": "speckx"
+    },
+    {
+      "id": 51120890,
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "points": 310,
+      "comments": 142,
+      "by": "Tomte"
+    },
+    {
+      "id": 51118740,
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "points": 191,
+      "comments": 53,
+      "by": "ryan-c"
+    },
+    {
+      "id": 51076195,
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "points": 181,
+      "comments": 59,
+      "by": "mands"
+    },
+    {
+      "id": 51128612,
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "points": 170,
+      "comments": 18,
+      "by": "leventhorizon"
+    },
+    {
+      "id": 51125212,
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "points": 146,
+      "comments": 44,
+      "by": "nickdrozd"
+    },
+    {
+      "id": 51123381,
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "points": 144,
+      "comments": 79,
+      "by": "Rezo"
+    },
+    {
+      "id": 51127216,
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "points": 127,
+      "comments": 41,
+      "by": "handfuloflight"
+    },
+    {
+      "id": 51116563,
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "points": 117,
+      "comments": 49,
+      "by": "ndr"
+    },
+    {
+      "id": 51119713,
+      "title": "Who gets the moon's radio spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "points": 85,
+      "comments": 59,
+      "by": "pseudolus"
+    },
+    {
+      "id": 51091612,
+      "title": "The stubborn genius of Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "points": 84,
+      "comments": 13,
+      "by": "worik"
+    },
+    {
+      "id": 51095175,
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "points": 82,
+      "comments": 10,
+      "by": "dverlaeckt80"
+    },
+    {
+      "id": 51122603,
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "points": 81,
+      "comments": 29,
+      "by": "coloneltcb"
+    },
+    {
+      "id": 51125868,
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "points": 79,
+      "comments": 35,
+      "by": "xena"
+    },
+    {
+      "id": 51128534,
+      "title": "We live in a poorly written sci-fi movie",
+      "url": "https://galshaya.com/sci-fi",
+      "points": 78,
+      "comments": 27,
+      "by": "galshaya"
+    },
+    {
+      "id": 51112272,
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "points": 76,
+      "comments": 34,
+      "by": "ndmrs"
+    },
+    {
+      "id": 51125610,
+      "title": "Running Windows NT on a PlayStation 2",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "points": 72,
+      "comments": 49,
+      "by": "zdw"
+    },
+    {
+      "id": 51129158,
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "points": 58,
+      "comments": 4,
+      "by": "sdko"
+    },
+    {
+      "id": 51103003,
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "points": 51,
+      "comments": 23,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 51081645,
+      "title": "What's Under VLC's Santa Hat?",
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "points": 44,
+      "comments": 20,
+      "by": "prvt"
+    },
+    {
+      "id": 51104151,
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "url": "https://github.com/dndx/phantun",
+      "points": 19,
+      "comments": 2,
+      "by": "znano"
+    },
+    {
+      "id": 51109237,
+      "title": "Rig the Slot Machine",
+      "url": "https://michaelshi.me/blog/rig-the-slot-machine",
+      "points": 14,
+      "comments": 3,
+      "by": "mikeshi42"
+    },
+    {
+      "id": 51075048,
+      "title": "Thirteen Waters: Tasting Notes from a Sommelier",
+      "url": "https://www.theparisreview.org/blog/2026/01/06/thirteen-waters-tasting-notes-from-a-sommelier/",
+      "points": 4,
+      "comments": 0,
+      "by": "bookofjoe"
+    }
+  ]
+}

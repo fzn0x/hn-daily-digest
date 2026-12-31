@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-30](archive/2026/12/2026-12-30.md)
+### Latest: [2026-12-31](archive/2026/12/2026-12-31.md)
 
-Top 10 of 70 stories so far, last updated 2026-12-30 23:47 UTC. **62** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-31 06:25 UTC. **63** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) <sub>blog.google</sub> | 1727 | [859](https://news.ycombinator.com/item?id=51104011) |
-| 2 | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) <sub>wakefield.co</sub> | 1321 | [584](https://news.ycombinator.com/item?id=51109070) |
-| 3 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) <sub>twitter.com</sub> | 1099 | [481](https://news.ycombinator.com/item?id=51114459) |
-| 4 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) <sub>news.ycombinator.com</sub> | 1077 | [721](https://news.ycombinator.com/item?id=51090202) |
-| 5 | [Europe's Electricity, Live](https://380kv.eu/) <sub>380kv.eu</sub> | 852 | [395](https://news.ycombinator.com/item?id=51106419) |
-| 6 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) <sub>ladybird.org</sub> | 829 | [418](https://news.ycombinator.com/item?id=51120999) |
-| 7 | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) <sub>news.ycombinator.com</sub> | 736 | [491](https://news.ycombinator.com/item?id=51109767) |
-| 8 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) <sub>jonathanlhuang.com</sub> | 643 | [134](https://news.ycombinator.com/item?id=51120884) |
-| 9 | ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) <sub>washingtonpost.com</sub> | 505 | [270](https://news.ycombinator.com/item?id=51119124) |
-| 10 | [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) <sub>github.com</sub> | 495 | [124](https://news.ycombinator.com/item?id=51105330) |
+| 1 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) <sub>news.ycombinator.com</sub> | 1114 | [753](https://news.ycombinator.com/item?id=51090202) |
+| 2 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) <sub>ladybird.org</sub> | 1055 | [489](https://news.ycombinator.com/item?id=51120999) |
+| 3 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) <sub>jonathanlhuang.com</sub> | 909 | [194](https://news.ycombinator.com/item?id=51120884) |
+| 4 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) <sub>github.com</sub> | 482 | [147](https://news.ycombinator.com/item?id=51120843) |
+| 5 | [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) <sub>csrc.nist.gov</sub> | 476 | [315](https://news.ycombinator.com/item?id=51125724) |
+| 6 | [Down the USB-C rabbit hole](https://chuck.is/usb-c/) <sub>chuck.is</sub> | 383 | [230](https://news.ycombinator.com/item?id=51121362) |
+| 7 | [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) <sub>reddit.com</sub> | 382 | [96](https://news.ycombinator.com/item?id=51127182) |
+| 8 | [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) <sub>chrs.wales</sub> | 374 | [149](https://news.ycombinator.com/item?id=51123718) |
+| 9 | [Vegetables are now half as nutritious than 60 years ago](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) <sub>independent.co.uk</sub> | 310 | [142](https://news.ycombinator.com/item?id=51120890) |
+| 10 | [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color \[video\]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) <sub>media.ccc.de</sub> | 191 | [53](https://news.ycombinator.com/item?id=51118740) |
 <!-- digest:end -->
