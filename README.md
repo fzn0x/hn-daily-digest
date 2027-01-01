@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-31](archive/2026/12/2026-12-31.md)
+### Latest: [2027-01-01](archive/2027/01/2027-01-01.md)
 
-Top 10 of 76 stories so far, last updated 2026-12-31 23:40 UTC. **63** days archived.
+Top 10 of 29 stories so far, last updated 2027-01-01 06:56 UTC. **64** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) <sub>mooth.ai</sub> | 1246 | [447](https://news.ycombinator.com/item?id=51133672) |
-| 2 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) <sub>news.ycombinator.com</sub> | 1114 | [753](https://news.ycombinator.com/item?id=51090202) |
-| 3 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 1093 | [395](https://news.ycombinator.com/item?id=51130170) |
-| 4 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) <sub>ladybird.org</sub> | 1055 | [489](https://news.ycombinator.com/item?id=51120999) |
-| 5 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) <sub>jonathanlhuang.com</sub> | 909 | [194](https://news.ycombinator.com/item?id=51120884) |
-| 6 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) <sub>news.ycombinator.com</sub> | 677 | [241](https://news.ycombinator.com/item?id=51130763) |
-| 7 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) <sub>github.com</sub> | 675 | [185](https://news.ycombinator.com/item?id=51120843) |
-| 8 | [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) <sub>csrc.nist.gov</sub> | 665 | [420](https://news.ycombinator.com/item?id=51125724) |
-| 9 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 565 | [523](https://news.ycombinator.com/item?id=51134890) |
-| 10 | [Grok 5](https://spacexsi.com/news/grok-5) <sub>spacexsi.com</sub> | 517 | [372](https://news.ycombinator.com/item?id=51138528) |
+| 1 | [Grok 5](https://spacexsi.com/news/grok-5) <sub>spacexsi.com</sub> | 896 | [637](https://news.ycombinator.com/item?id=51138528) |
+| 2 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 814 | [601](https://news.ycombinator.com/item?id=51134890) |
+| 3 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) <sub>river.ai</sub> | 774 | [186](https://news.ycombinator.com/item?id=51136885) |
+| 4 | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) <sub>news.ycombinator.com</sub> | 466 | [344](https://news.ycombinator.com/item?id=51139671) |
+| 5 | [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) <sub>news.ycombinator.com</sub> | 274 | [167](https://news.ycombinator.com/item?id=51139409) |
+| 6 | [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) <sub>thelastshelf.org</sub> | 239 | [45](https://news.ycombinator.com/item?id=51137492) |
+| 7 | [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) <sub>science.org</sub> | 177 | [126](https://news.ycombinator.com/item?id=51139415) |
+| 8 | [Home Assistant, beyond the light switch](https://dr-knz.net/ha/) <sub>dr-knz.net</sub> | 152 | [82](https://news.ycombinator.com/item?id=51133521) |
+| 9 | [Open Problems in History](https://historyproblems.com/about) <sub>historyproblems.com</sub> | 147 | [44](https://news.ycombinator.com/item?id=51139625) |
+| 10 | [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html) <sub>aartaka.me</sub> | 111 | [61](https://news.ycombinator.com/item?id=51104900) |
 <!-- digest:end -->
