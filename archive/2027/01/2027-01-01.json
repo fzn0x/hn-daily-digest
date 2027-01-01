@@ -1,8 +1,32 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T06:56:23+00:00",
-  "snapshots": 1,
+  "updated_at": "2027-01-01T17:29:51+00:00",
+  "snapshots": 2,
   "stories": [
+    {
+      "id": 51136885,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 1002,
+      "comments": 253,
+      "by": "jasondavies"
+    },
+    {
+      "id": 51143884,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "points": 947,
+      "comments": 237,
+      "by": "aiunpacks"
+    },
+    {
+      "id": 51137492,
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "points": 920,
+      "comments": 203,
+      "by": "rzk"
+    },
     {
       "id": 51138528,
       "title": "Grok 5",
@@ -10,6 +34,14 @@
       "points": 896,
       "comments": 637,
       "by": "jdoliner"
+    },
+    {
+      "id": 51139671,
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": null,
+      "points": 859,
+      "comments": 599,
+      "by": "matt3210"
     },
     {
       "id": 51134890,
@@ -20,20 +52,28 @@
       "by": "saaaaaam"
     },
     {
-      "id": 51136885,
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "points": 774,
-      "comments": 186,
-      "by": "jasondavies"
+      "id": 51146184,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "points": 510,
+      "comments": 113,
+      "by": "michalc"
     },
     {
-      "id": 51139671,
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "id": 51143406,
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "points": 469,
+      "comments": 155,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51145835,
+      "title": "Tell HN: You can't ever change your Anthropic email",
       "url": null,
-      "points": 466,
-      "comments": 344,
-      "by": "matt3210"
+      "points": 319,
+      "comments": 207,
+      "by": "azalemeth"
     },
     {
       "id": 51139409,
@@ -44,12 +84,20 @@
       "by": "Michelangelo11"
     },
     {
-      "id": 51137492,
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "points": 239,
-      "comments": 45,
-      "by": "rzk"
+      "id": 51144190,
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "points": 257,
+      "comments": 87,
+      "by": "felineflock"
+    },
+    {
+      "id": 51147543,
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "points": 249,
+      "comments": 151,
+      "by": "kordlessagain"
     },
     {
       "id": 51139415,
@@ -58,6 +106,22 @@
       "points": 177,
       "comments": 126,
       "by": "EA-3167"
+    },
+    {
+      "id": 51139122,
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "points": 162,
+      "comments": 26,
+      "by": "momentmaker"
+    },
+    {
+      "id": 51114427,
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "points": 154,
+      "comments": 67,
+      "by": "1659447091"
     },
     {
       "id": 51133521,
@@ -76,6 +140,14 @@
       "by": "whythismatters"
     },
     {
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "points": 126,
+      "comments": 74,
+      "by": "tjansen"
+    },
+    {
       "id": 51104900,
       "title": "Nice Plaintext Formats",
       "url": "https://aartaka.me/plaintext-formats.html",
@@ -92,6 +164,14 @@
       "by": "jxmorris12"
     },
     {
+      "id": 51146010,
+      "title": "How not to release historic source code (2024)",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "points": 85,
+      "comments": 18,
+      "by": "michalpleban"
+    },
+    {
       "id": 51137603,
       "title": "Humans will walk on the moon again before HS2 is finished",
       "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
@@ -100,12 +180,36 @@
       "by": "speckx"
     },
     {
+      "id": 51147603,
+      "title": "We exposed customer account details on December 30",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "points": 76,
+      "comments": 23,
+      "by": "tortilla"
+    },
+    {
+      "id": 51147592,
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "points": 75,
+      "comments": 12,
+      "by": "contact9879"
+    },
+    {
       "id": 51137210,
       "title": "Optimus Gen 3 plays soccer [video]",
       "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "points": 73,
       "comments": 55,
       "by": "holler"
+    },
+    {
+      "id": 51145206,
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "points": 73,
+      "comments": 26,
+      "by": "anchit555"
     },
     {
       "id": 51141224,
@@ -132,12 +236,12 @@
       "by": "saikatsg"
     },
     {
-      "id": 51139122,
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "id": 51114742,
+      "title": "Lisp Interpreter in SQL (2025)",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
       "points": 53,
       "comments": 0,
-      "by": "momentmaker"
+      "by": "turtleyacht"
     },
     {
       "id": 51139410,
@@ -148,12 +252,36 @@
       "by": "gregsadetsky"
     },
     {
+      "id": 51147917,
+      "title": "What If the Bottleneck Is Software Demand, Not Supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "points": 42,
+      "comments": 24,
+      "by": "lokicik"
+    },
+    {
       "id": 51142878,
       "title": "The Joy of Kintsugi",
       "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
       "points": 36,
       "comments": 5,
       "by": "Curiositry"
+    },
+    {
+      "id": 51148479,
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "points": 35,
+      "comments": 8,
+      "by": "zdw"
+    },
+    {
+      "id": 51148099,
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "points": 34,
+      "comments": 14,
+      "by": "todsacerdoti"
     },
     {
       "id": 51132961,
@@ -172,12 +300,28 @@
       "by": "thunderbong"
     },
     {
+      "id": 51118325,
+      "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+      "url": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
+      "points": 31,
+      "comments": 9,
+      "by": "frostbyte7"
+    },
+    {
       "id": 51128948,
       "title": "Espix: A small Unix-like operating system for the ESP32",
       "url": "https://github.com/RoanBrand/espix",
       "points": 29,
       "comments": 6,
       "by": "sohkamyung"
+    },
+    {
+      "id": 51148392,
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "points": 27,
+      "comments": 5,
+      "by": "atom058"
     },
     {
       "id": 51081370,
@@ -212,6 +356,14 @@
       "by": "todsacerdoti"
     },
     {
+      "id": 51096376,
+      "title": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
+      "url": "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
+      "points": 21,
+      "comments": 7,
+      "by": "sxzygz"
+    },
+    {
       "id": 51130998,
       "title": "The Art of Spying",
       "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
@@ -220,12 +372,28 @@
       "by": "jger15"
     },
     {
-      "id": 51114427,
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "id": 51147927,
+      "title": "Alternative Firmware for Oasis Mini Sand Tables",
+      "url": "https://thrl.ing/",
       "points": 18,
-      "comments": 0,
-      "by": "1659447091"
+      "comments": 1,
+      "by": "igneo676"
+    },
+    {
+      "id": 51147777,
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "url": "https://github.com/dimentary/dino-mp4",
+      "points": 15,
+      "comments": 2,
+      "by": "reqo"
+    },
+    {
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "points": 12,
+      "comments": 1,
+      "by": "lasajar"
     },
     {
       "id": 51143447,
@@ -234,6 +402,38 @@
       "points": 11,
       "comments": 0,
       "by": "photofold3d"
+    },
+    {
+      "id": 51088624,
+      "title": "A New \"Grammar of Ornament\"",
+      "url": "https://sarahconstantin.substack.com/p/a-new-grammar-of-ornament",
+      "points": 7,
+      "comments": 0,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 51148908,
+      "title": "A list of disposable email domains",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "points": 6,
+      "comments": 1,
+      "by": "alimoezzi"
+    },
+    {
+      "id": 51148597,
+      "title": "Rambling About Solar Flux Cycles",
+      "url": "https://doctorsensei.com/rambling-about-solar-flux-cycles.html",
+      "points": 3,
+      "comments": 0,
+      "by": "tsumnia"
+    },
+    {
+      "id": 51148557,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "points": 3,
+      "comments": 0,
+      "by": "ModelForge"
     }
   ]
 }

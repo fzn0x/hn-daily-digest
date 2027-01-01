@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2027-01-01](archive/2027/01/2027-01-01.md)
 
-Top 10 of 29 stories so far, last updated 2027-01-01 06:56 UTC. **64** days archived.
+Top 10 of 54 stories so far, last updated 2027-01-01 17:29 UTC. **64** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Grok 5](https://spacexsi.com/news/grok-5) <sub>spacexsi.com</sub> | 896 | [637](https://news.ycombinator.com/item?id=51138528) |
-| 2 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 814 | [601](https://news.ycombinator.com/item?id=51134890) |
-| 3 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) <sub>river.ai</sub> | 774 | [186](https://news.ycombinator.com/item?id=51136885) |
-| 4 | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) <sub>news.ycombinator.com</sub> | 466 | [344](https://news.ycombinator.com/item?id=51139671) |
-| 5 | [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) <sub>news.ycombinator.com</sub> | 274 | [167](https://news.ycombinator.com/item?id=51139409) |
-| 6 | [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) <sub>thelastshelf.org</sub> | 239 | [45](https://news.ycombinator.com/item?id=51137492) |
-| 7 | [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) <sub>science.org</sub> | 177 | [126](https://news.ycombinator.com/item?id=51139415) |
-| 8 | [Home Assistant, beyond the light switch](https://dr-knz.net/ha/) <sub>dr-knz.net</sub> | 152 | [82](https://news.ycombinator.com/item?id=51133521) |
-| 9 | [Open Problems in History](https://historyproblems.com/about) <sub>historyproblems.com</sub> | 147 | [44](https://news.ycombinator.com/item?id=51139625) |
-| 10 | [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html) <sub>aartaka.me</sub> | 111 | [61](https://news.ycombinator.com/item?id=51104900) |
+| 1 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) <sub>river.ai</sub> | 1002 | [253](https://news.ycombinator.com/item?id=51136885) |
+| 2 | [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) <sub>github.com</sub> | 947 | [237](https://news.ycombinator.com/item?id=51143884) |
+| 3 | [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) <sub>thelastshelf.org</sub> | 920 | [203](https://news.ycombinator.com/item?id=51137492) |
+| 4 | [Grok 5](https://spacexsi.com/news/grok-5) <sub>spacexsi.com</sub> | 896 | [637](https://news.ycombinator.com/item?id=51138528) |
+| 5 | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) <sub>news.ycombinator.com</sub> | 859 | [599](https://news.ycombinator.com/item?id=51139671) |
+| 6 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 814 | [601](https://news.ycombinator.com/item?id=51134890) |
+| 7 | [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) <sub>charemza.name</sub> | 510 | [113](https://news.ycombinator.com/item?id=51146184) |
+| 8 | [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) <sub>floodlightnews.org</sub> | 469 | [155](https://news.ycombinator.com/item?id=51143406) |
+| 9 | [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) <sub>news.ycombinator.com</sub> | 319 | [207](https://news.ycombinator.com/item?id=51145835) |
+| 10 | [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) <sub>news.ycombinator.com</sub> | 274 | [167](https://news.ycombinator.com/item?id=51139409) |
 <!-- digest:end -->
