@@ -18,7 +18,7 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2027-01-01](archive/2027/01/2027-01-01.md)
 
-Top 10 of 54 stories so far, last updated 2027-01-01 17:29 UTC. **64** days archived.
+Top 10 of 77 stories so far, last updated 2027-01-01 23:42 UTC. **64** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
@@ -27,9 +27,9 @@ Top 10 of 54 stories so far, last updated 2027-01-01 17:29 UTC. **64** days arch
 | 3 | [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) <sub>thelastshelf.org</sub> | 920 | [203](https://news.ycombinator.com/item?id=51137492) |
 | 4 | [Grok 5](https://spacexsi.com/news/grok-5) <sub>spacexsi.com</sub> | 896 | [637](https://news.ycombinator.com/item?id=51138528) |
 | 5 | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) <sub>news.ycombinator.com</sub> | 859 | [599](https://news.ycombinator.com/item?id=51139671) |
-| 6 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 814 | [601](https://news.ycombinator.com/item?id=51134890) |
-| 7 | [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) <sub>charemza.name</sub> | 510 | [113](https://news.ycombinator.com/item?id=51146184) |
-| 8 | [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) <sub>floodlightnews.org</sub> | 469 | [155](https://news.ycombinator.com/item?id=51143406) |
-| 9 | [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) <sub>news.ycombinator.com</sub> | 319 | [207](https://news.ycombinator.com/item?id=51145835) |
-| 10 | [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) <sub>news.ycombinator.com</sub> | 274 | [167](https://news.ycombinator.com/item?id=51139409) |
+| 6 | [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) <sub>charemza.name</sub> | 833 | [191](https://news.ycombinator.com/item?id=51146184) |
+| 7 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) <sub>github.com</sub> | 814 | [601](https://news.ycombinator.com/item?id=51134890) |
+| 8 | [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) <sub>microsoft.github.io</sub> | 616 | [207](https://news.ycombinator.com/item?id=51148915) |
+| 9 | [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) <sub>floodlightnews.org</sub> | 469 | [155](https://news.ycombinator.com/item?id=51143406) |
+| 10 | [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) <sub>codemanship.wordpress.com</sub> | 417 | [419](https://news.ycombinator.com/item?id=51147917) |
 <!-- digest:end -->

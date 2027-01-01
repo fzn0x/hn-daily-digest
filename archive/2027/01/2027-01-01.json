@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T17:29:51+00:00",
-  "snapshots": 2,
+  "updated_at": "2027-01-01T23:42:54+00:00",
+  "snapshots": 3,
   "stories": [
     {
       "id": 51136885,
@@ -44,6 +44,14 @@
       "by": "matt3210"
     },
     {
+      "id": 51146184,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "points": 833,
+      "comments": 191,
+      "by": "michalc"
+    },
+    {
       "id": 51134890,
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
@@ -52,12 +60,12 @@
       "by": "saaaaaam"
     },
     {
-      "id": 51146184,
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "points": 510,
-      "comments": 113,
-      "by": "michalc"
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "points": 616,
+      "comments": 207,
+      "by": "lasajar"
     },
     {
       "id": 51143406,
@@ -68,6 +76,22 @@
       "by": "Jimmc414"
     },
     {
+      "id": 51147917,
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "points": 417,
+      "comments": 419,
+      "by": "lokicik"
+    },
+    {
+      "id": 51146328,
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": null,
+      "points": 362,
+      "comments": 775,
+      "by": "DGAP"
+    },
+    {
       "id": 51145835,
       "title": "Tell HN: You can't ever change your Anthropic email",
       "url": null,
@@ -76,12 +100,28 @@
       "by": "azalemeth"
     },
     {
+      "id": 51150413,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": null,
+      "points": 281,
+      "comments": 78,
+      "by": "smsm42"
+    },
+    {
       "id": 51139409,
       "title": "Ask HN: Good alternatives to Claude?",
       "url": null,
       "points": 274,
       "comments": 167,
       "by": "Michelangelo11"
+    },
+    {
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "points": 260,
+      "comments": 165,
+      "by": "tjansen"
     },
     {
       "id": 51144190,
@@ -100,12 +140,36 @@
       "by": "kordlessagain"
     },
     {
+      "id": 51148557,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "points": 236,
+      "comments": 82,
+      "by": "ModelForge"
+    },
+    {
+      "id": 51148479,
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "points": 190,
+      "comments": 48,
+      "by": "zdw"
+    },
+    {
       "id": 51139415,
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "points": 177,
       "comments": 126,
       "by": "EA-3167"
+    },
+    {
+      "id": 51147592,
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "points": 168,
+      "comments": 31,
+      "by": "contact9879"
     },
     {
       "id": 51139122,
@@ -140,12 +204,28 @@
       "by": "whythismatters"
     },
     {
-      "id": 51147905,
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
+      "id": 51146566,
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
       "points": 126,
-      "comments": 74,
-      "by": "tjansen"
+      "comments": 87,
+      "by": "mattgodbolt"
+    },
+    {
+      "id": 51111830,
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "points": 119,
+      "comments": 17,
+      "by": "mottiden"
+    },
+    {
+      "id": 51151577,
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "points": 116,
+      "comments": 30,
+      "by": "ChrisArchitect"
     },
     {
       "id": 51104900,
@@ -154,6 +234,14 @@
       "points": 111,
       "comments": 61,
       "by": "zdw"
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "points": 91,
+      "comments": 20,
+      "by": "freelaptops"
     },
     {
       "id": 51140829,
@@ -172,6 +260,14 @@
       "by": "michalpleban"
     },
     {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": null,
+      "points": 84,
+      "comments": 114,
+      "by": "newswangerd"
+    },
+    {
       "id": 51137603,
       "title": "Humans will walk on the moon again before HS2 is finished",
       "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
@@ -186,14 +282,6 @@
       "points": 76,
       "comments": 23,
       "by": "tortilla"
-    },
-    {
-      "id": 51147592,
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "points": 75,
-      "comments": 12,
-      "by": "contact9879"
     },
     {
       "id": 51137210,
@@ -228,6 +316,14 @@
       "by": "downbad_"
     },
     {
+      "id": 51149801,
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": null,
+      "points": 57,
+      "comments": 83,
+      "by": "hentrep"
+    },
+    {
       "id": 51136895,
       "title": "Bliss lies on the other side of boredom",
       "url": "https://www.henrikkarlsson.xyz/p/boredom",
@@ -244,6 +340,14 @@
       "by": "turtleyacht"
     },
     {
+      "id": 51151467,
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "points": 52,
+      "comments": 2,
+      "by": "pizlonator"
+    },
+    {
       "id": 51139410,
       "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
       "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
@@ -252,12 +356,12 @@
       "by": "gregsadetsky"
     },
     {
-      "id": 51147917,
-      "title": "What If the Bottleneck Is Software Demand, Not Supply?",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "points": 42,
-      "comments": 24,
-      "by": "lokicik"
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "points": 40,
+      "comments": 7,
+      "by": "wondersky"
     },
     {
       "id": 51142878,
@@ -268,12 +372,20 @@
       "by": "Curiositry"
     },
     {
-      "id": 51148479,
-      "title": "Chongqing on Cyberpunk 35mm",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "points": 35,
-      "comments": 8,
-      "by": "zdw"
+      "id": 51144935,
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": null,
+      "points": 36,
+      "comments": 86,
+      "by": "philbo"
+    },
+    {
+      "id": 51150548,
+      "title": "2026 Letter",
+      "url": "https://danwang.co/2026-letter/",
+      "points": 36,
+      "comments": 3,
+      "by": "tangled"
     },
     {
       "id": 51148099,
@@ -282,6 +394,22 @@
       "points": 34,
       "comments": 14,
       "by": "todsacerdoti"
+    },
+    {
+      "id": 51148415,
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "points": 33,
+      "comments": 34,
+      "by": "edward"
+    },
+    {
+      "id": 51153027,
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "points": 33,
+      "comments": 24,
+      "by": "bcaulfield"
     },
     {
       "id": 51132961,
@@ -308,6 +436,14 @@
       "by": "frostbyte7"
     },
     {
+      "id": 51125096,
+      "title": "How to squeeze a ballet into 64KiB",
+      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+      "points": 30,
+      "comments": 2,
+      "by": "zoenolan"
+    },
+    {
       "id": 51128948,
       "title": "Espix: A small Unix-like operating system for the ESP32",
       "url": "https://github.com/RoanBrand/espix",
@@ -316,12 +452,36 @@
       "by": "sohkamyung"
     },
     {
+      "id": 51148809,
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "points": 29,
+      "comments": 0,
+      "by": "titusblair"
+    },
+    {
+      "id": 51142435,
+      "title": "We got a copy of a scammer's computer drive",
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "points": 28,
+      "comments": 8,
+      "by": "the-mitr"
+    },
+    {
       "id": 51148392,
       "title": "Crusader Kings III and AI Use",
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
       "points": 27,
       "comments": 5,
       "by": "atom058"
+    },
+    {
+      "id": 51147904,
+      "title": "Italian Radio 1983: A technical discussion",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "points": 27,
+      "comments": 3,
+      "by": "nihilarity"
     },
     {
       "id": 51081370,
@@ -364,12 +524,36 @@
       "by": "sxzygz"
     },
     {
+      "id": 51148106,
+      "title": "Show HN: Big Dill \u2013 Pickleball in the browser",
+      "url": "https://playbigdill.com/",
+      "points": 21,
+      "comments": 7,
+      "by": "zhengmingw"
+    },
+    {
+      "id": 51152947,
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "points": 21,
+      "comments": 6,
+      "by": "bananaboy"
+    },
+    {
       "id": 51130998,
       "title": "The Art of Spying",
       "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
       "points": 20,
       "comments": 0,
       "by": "jger15"
+    },
+    {
+      "id": 51148101,
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "points": 19,
+      "comments": 8,
+      "by": "vunderba"
     },
     {
       "id": 51147927,
@@ -380,20 +564,20 @@
       "by": "igneo676"
     },
     {
+      "id": 51147715,
+      "title": "BigTime \u2013 Characterizing Large Time Service Providers",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3856960",
+      "points": 16,
+      "comments": 0,
+      "by": "Bender"
+    },
+    {
       "id": 51147777,
       "title": "DINO.mp4: A tiny vision model compiled to H.264",
       "url": "https://github.com/dimentary/dino-mp4",
       "points": 15,
       "comments": 2,
       "by": "reqo"
-    },
-    {
-      "id": 51148915,
-      "title": "TRELLIS.3",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "points": 12,
-      "comments": 1,
-      "by": "lasajar"
     },
     {
       "id": 51143447,
@@ -428,12 +612,12 @@
       "by": "tsumnia"
     },
     {
-      "id": 51148557,
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "points": 3,
+      "id": 51152127,
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "points": 0,
       "comments": 0,
-      "by": "ModelForge"
+      "by": "oabudayyeh"
     }
   ]
 }
