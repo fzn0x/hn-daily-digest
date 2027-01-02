@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T06:22:29+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 51136885,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 1096,
+      "comments": 267,
+      "by": "jasondavies"
+    },
+    {
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "points": 759,
+      "comments": 243,
+      "by": "lasajar"
+    },
+    {
+      "id": 51147917,
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "points": 552,
+      "comments": 494,
+      "by": "lokicik"
+    },
+    {
+      "id": 51146328,
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": null,
+      "points": 490,
+      "comments": 987,
+      "by": "DGAP"
+    },
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": null,
+      "points": 445,
+      "comments": 408,
+      "by": "newswangerd"
+    },
+    {
+      "id": 51150413,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": null,
+      "points": 370,
+      "comments": 97,
+      "by": "smsm42"
+    },
+    {
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "points": 348,
+      "comments": 212,
+      "by": "tjansen"
+    },
+    {
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "points": 312,
+      "comments": 51,
+      "by": "loganfrederick"
+    },
+    {
+      "id": 51148557,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "points": 289,
+      "comments": 105,
+      "by": "ModelForge"
+    },
+    {
+      "id": 51155182,
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "points": 216,
+      "comments": 122,
+      "by": "p-s-v"
+    },
+    {
+      "id": 51146566,
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "points": 210,
+      "comments": 101,
+      "by": "mattgodbolt"
+    },
+    {
+      "id": 51151577,
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "points": 203,
+      "comments": 67,
+      "by": "ChrisArchitect"
+    },
+    {
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "points": 201,
+      "comments": 52,
+      "by": "wondersky"
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "points": 198,
+      "comments": 32,
+      "by": "freelaptops"
+    },
+    {
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "points": 154,
+      "comments": 75,
+      "by": "simonw"
+    },
+    {
+      "id": 51144935,
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": null,
+      "points": 141,
+      "comments": 317,
+      "by": "philbo"
+    },
+    {
+      "id": 51149801,
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": null,
+      "points": 105,
+      "comments": 158,
+      "by": "hentrep"
+    },
+    {
+      "id": 51153027,
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "points": 83,
+      "comments": 137,
+      "by": "bcaulfield"
+    },
+    {
+      "id": 51148809,
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "points": 78,
+      "comments": 7,
+      "by": "titusblair"
+    },
+    {
+      "id": 51130128,
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "points": 73,
+      "comments": 7,
+      "by": "suvirb"
+    },
+    {
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "points": 69,
+      "comments": 19,
+      "by": "virgilvox"
+    },
+    {
+      "id": 51152947,
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "points": 68,
+      "comments": 22,
+      "by": "bananaboy"
+    },
+    {
+      "id": 51154626,
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "points": 63,
+      "comments": 31,
+      "by": "lousando"
+    },
+    {
+      "id": 51153896,
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "points": 61,
+      "comments": 28,
+      "by": "fredric-cover"
+    },
+    {
+      "id": 51130998,
+      "title": "The Art of Spying",
+      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "points": 35,
+      "comments": 0,
+      "by": "jger15"
+    },
+    {
+      "id": 51122560,
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "points": 26,
+      "comments": 9,
+      "by": "_____k"
+    },
+    {
+      "id": 51156396,
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "points": 19,
+      "comments": 5,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51156718,
+      "title": "Stewart Brand Has Died",
+      "url": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
+      "points": 16,
+      "comments": 1,
+      "by": "notfried"
+    },
+    {
+      "id": 51156393,
+      "title": "How Many Units Should Be in the Metric System? Even NIST Experts Disagree",
+      "url": "https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree",
+      "points": 9,
+      "comments": 5,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51152127,
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "points": 0,
+      "comments": 0,
+      "by": "oabudayyeh"
+    }
+  ]
+}
