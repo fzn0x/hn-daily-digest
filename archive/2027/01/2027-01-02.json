@@ -1,31 +1,47 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T06:22:29+00:00",
-  "snapshots": 1,
+  "updated_at": "2027-01-02T13:49:56+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 51136885,
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "points": 1096,
-      "comments": 267,
+      "points": 1130,
+      "comments": 270,
       "by": "jasondavies"
     },
     {
       "id": 51148915,
       "title": "TRELLIS.3",
       "url": "https://microsoft.github.io/TRELLIS.3/",
-      "points": 759,
-      "comments": 243,
+      "points": 834,
+      "comments": 257,
       "by": "lasajar"
+    },
+    {
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "points": 658,
+      "comments": 118,
+      "by": "loganfrederick"
     },
     {
       "id": 51147917,
       "title": "What if the bottleneck is software demand, not supply?",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "points": 552,
-      "comments": 494,
+      "points": 648,
+      "comments": 555,
       "by": "lokicik"
+    },
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": null,
+      "points": 628,
+      "comments": 547,
+      "by": "newswangerd"
     },
     {
       "id": 51146328,
@@ -36,12 +52,20 @@
       "by": "DGAP"
     },
     {
-      "id": 51147014,
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": null,
-      "points": 445,
-      "comments": 408,
-      "by": "newswangerd"
+      "id": 51156787,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "points": 448,
+      "comments": 165,
+      "by": "ai_critic"
+    },
+    {
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "points": 421,
+      "comments": 247,
+      "by": "tjansen"
     },
     {
       "id": 51150413,
@@ -52,20 +76,20 @@
       "by": "smsm42"
     },
     {
-      "id": 51147905,
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "points": 348,
-      "comments": 212,
-      "by": "tjansen"
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "points": 332,
+      "comments": 165,
+      "by": "simonw"
     },
     {
-      "id": 51155532,
-      "title": "Stewart Brand has died",
-      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-      "points": 312,
-      "comments": 51,
-      "by": "loganfrederick"
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "points": 294,
+      "comments": 78,
+      "by": "wondersky"
     },
     {
       "id": 51148557,
@@ -76,6 +100,46 @@
       "by": "ModelForge"
     },
     {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "points": 266,
+      "comments": 49,
+      "by": "freelaptops"
+    },
+    {
+      "id": 51152617,
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "points": 264,
+      "comments": 50,
+      "by": "cwal37"
+    },
+    {
+      "id": 51146566,
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "points": 262,
+      "comments": 110,
+      "by": "mattgodbolt"
+    },
+    {
+      "id": 51151577,
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "points": 239,
+      "comments": 76,
+      "by": "ChrisArchitect"
+    },
+    {
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "points": 237,
+      "comments": 79,
+      "by": "virgilvox"
+    },
+    {
       "id": 51155182,
       "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
       "url": "https://www.petervijeh.com/projects/iran-strike",
@@ -84,60 +148,68 @@
       "by": "p-s-v"
     },
     {
-      "id": 51146566,
-      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "url": "https://ooopsie.dev/",
-      "points": 210,
-      "comments": 101,
-      "by": "mattgodbolt"
-    },
-    {
-      "id": 51151577,
-      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "points": 203,
-      "comments": 67,
-      "by": "ChrisArchitect"
-    },
-    {
-      "id": 51092557,
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-      "points": 201,
-      "comments": 52,
-      "by": "wondersky"
-    },
-    {
-      "id": 51152038,
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "points": 198,
-      "comments": 32,
-      "by": "freelaptops"
-    },
-    {
-      "id": 51154827,
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "points": 154,
-      "comments": 75,
-      "by": "simonw"
-    },
-    {
       "id": 51144935,
       "title": "Ask HN: What hidden gems did you ship in 2026?",
       "url": null,
-      "points": 141,
-      "comments": 317,
+      "points": 213,
+      "comments": 473,
       "by": "philbo"
+    },
+    {
+      "id": 51122560,
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "points": 196,
+      "comments": 90,
+      "by": "_____k"
+    },
+    {
+      "id": 51130128,
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "points": 166,
+      "comments": 16,
+      "by": "suvirb"
     },
     {
       "id": 51149801,
       "title": "Ask HN: Print magazines worth supporting?",
       "url": null,
-      "points": 105,
-      "comments": 158,
+      "points": 152,
+      "comments": 214,
       "by": "hentrep"
+    },
+    {
+      "id": 51157653,
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "points": 144,
+      "comments": 43,
+      "by": "gpessia"
+    },
+    {
+      "id": 51126426,
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "points": 127,
+      "comments": 16,
+      "by": "beala"
+    },
+    {
+      "id": 51159124,
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "points": 111,
+      "comments": 85,
+      "by": "wiradikusuma"
+    },
+    {
+      "id": 51130398,
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "points": 100,
+      "comments": 49,
+      "by": "AFF87"
     },
     {
       "id": 51153027,
@@ -154,22 +226,6 @@
       "points": 78,
       "comments": 7,
       "by": "titusblair"
-    },
-    {
-      "id": 51130128,
-      "title": "Turn your Mermaid architecture into claymotion",
-      "url": "https://suvirbhargav.github.io/claymaid/",
-      "points": 73,
-      "comments": 7,
-      "by": "suvirb"
-    },
-    {
-      "id": 51156201,
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "url": "https://ghost.hack.build",
-      "points": 69,
-      "comments": 19,
-      "by": "virgilvox"
     },
     {
       "id": 51152947,
@@ -196,6 +252,30 @@
       "by": "fredric-cover"
     },
     {
+      "id": 51156396,
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "points": 57,
+      "comments": 28,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51159201,
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
+      "points": 43,
+      "comments": 14,
+      "by": "NKosmatos"
+    },
+    {
+      "id": 51120632,
+      "title": "Fonts Can Do What?",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "points": 40,
+      "comments": 1,
+      "by": "Bluestein"
+    },
+    {
       "id": 51130998,
       "title": "The Art of Spying",
       "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
@@ -204,20 +284,20 @@
       "by": "jger15"
     },
     {
-      "id": 51122560,
-      "title": "3D printing: How we print our own server parts",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "points": 26,
-      "comments": 9,
-      "by": "_____k"
+      "id": 51159069,
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "points": 33,
+      "comments": 25,
+      "by": "nemoniac"
     },
     {
-      "id": 51156396,
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-      "points": 19,
-      "comments": 5,
-      "by": "Jimmc414"
+      "id": 51159838,
+      "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "points": 21,
+      "comments": 1,
+      "by": "zerof1l"
     },
     {
       "id": 51156718,
@@ -226,6 +306,30 @@
       "points": 16,
       "comments": 1,
       "by": "notfried"
+    },
+    {
+      "id": 51120015,
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "url": "https://hellojomp.com/sdf/",
+      "points": 15,
+      "comments": 2,
+      "by": "hellojomp"
+    },
+    {
+      "id": 51137544,
+      "title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+      "url": "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
+      "points": 11,
+      "comments": 2,
+      "by": "NaOH"
+    },
+    {
+      "id": 51159712,
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+      "points": 10,
+      "comments": 7,
+      "by": "mlapeter"
     },
     {
       "id": 51156393,

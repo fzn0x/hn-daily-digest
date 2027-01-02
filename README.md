@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2027-01-02](archive/2027/01/2027-01-02.md)
 
-Top 10 of 30 stories so far, last updated 2027-01-02 06:22 UTC. **65** days archived.
+Top 10 of 43 stories so far, last updated 2027-01-02 13:49 UTC. **65** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) <sub>river.ai</sub> | 1096 | [267](https://news.ycombinator.com/item?id=51136885) |
-| 2 | [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) <sub>microsoft.github.io</sub> | 759 | [243](https://news.ycombinator.com/item?id=51148915) |
-| 3 | [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) <sub>codemanship.wordpress.com</sub> | 552 | [494](https://news.ycombinator.com/item?id=51147917) |
-| 4 | [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328) <sub>news.ycombinator.com</sub> | 490 | [987](https://news.ycombinator.com/item?id=51146328) |
-| 5 | [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) <sub>news.ycombinator.com</sub> | 445 | [408](https://news.ycombinator.com/item?id=51147014) |
-| 6 | [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413) <sub>news.ycombinator.com</sub> | 370 | [97](https://news.ycombinator.com/item?id=51150413) |
-| 7 | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) <sub>timjansen.id</sub> | 348 | [212](https://news.ycombinator.com/item?id=51147905) |
-| 8 | [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) <sub>nytimes.com</sub> | 312 | [51](https://news.ycombinator.com/item?id=51155532) |
-| 9 | [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) <sub>lesswrong.com</sub> | 289 | [105](https://news.ycombinator.com/item?id=51148557) |
-| 10 | [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike) <sub>petervijeh.com</sub> | 216 | [122](https://news.ycombinator.com/item?id=51155182) |
+| 1 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) <sub>river.ai</sub> | 1130 | [270](https://news.ycombinator.com/item?id=51136885) |
+| 2 | [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/) <sub>microsoft.github.io</sub> | 834 | [257](https://news.ycombinator.com/item?id=51148915) |
+| 3 | [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) <sub>nytimes.com</sub> | 658 | [118](https://news.ycombinator.com/item?id=51155532) |
+| 4 | [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) <sub>codemanship.wordpress.com</sub> | 648 | [555](https://news.ycombinator.com/item?id=51147917) |
+| 5 | [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) <sub>news.ycombinator.com</sub> | 628 | [547](https://news.ycombinator.com/item?id=51147014) |
+| 6 | [Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328) <sub>news.ycombinator.com</sub> | 490 | [987](https://news.ycombinator.com/item?id=51146328) |
+| 7 | [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) <sub>gist.github.com</sub> | 448 | [165](https://news.ycombinator.com/item?id=51156787) |
+| 8 | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) <sub>timjansen.id</sub> | 421 | [247](https://news.ycombinator.com/item?id=51147905) |
+| 9 | [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413) <sub>news.ycombinator.com</sub> | 370 | [97](https://news.ycombinator.com/item?id=51150413) |
+| 10 | [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) <sub>simonwillison.net</sub> | 332 | [165](https://news.ycombinator.com/item?id=51154827) |
 <!-- digest:end -->
